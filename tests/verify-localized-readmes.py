@@ -19,6 +19,12 @@ navigation = (
 expected_files = {"README.md", *(f"README.{locale}.md" for locale, _ in navigation)}
 assert {p.name for p in root.glob("README*.md")} == expected_files
 assert source == (root / "README.en.md").read_text(), "Default homepage must match English"
+b3_boundaries = (root / "skills/directing-stickman-videos/references/mode-execution-boundaries.md").read_text()
+assert "Follow its Bodi voice" not in b3_boundaries, "B3 sample voice must not become a provider requirement"
+assert all(phrase in b3_boundaries for phrase in (
+    "Preserve its television finish", "Bodi is the sample voice credit",
+    "not a required service or voice", "the user's selected available voice route takes priority",
+)), "B3 television finish and configurable voice boundary must remain explicit"
 assert "# 🎬 Stickman Video Director" in source
 english_hero = source.split("</div>", 1)[0]
 assert "**Turn any script into viral, multi-style animated stickman videos for Faceless YouTube Channels.**" in english_hero
@@ -39,10 +45,33 @@ def anchors(text):
 def section(text, start, end):
     return text.split(f'<a id="{start}"></a>', 1)[1].split(end, 1)[0]
 
+def verify_next_style_teasers(text, name, gallery_styles, label):
+    """Each series ends with one localized teaser after its published cards."""
+    card_ids = ["a5" if style == "style-5" else style for style in gallery_styles]
+    for series in ("A", "B"):
+        published = sorted(int(style[1:]) for style in card_ids if style[0] == series.lower())
+        assert published == list(range(1, len(published) + 1)), (name, series, "published cards are sequential")
+        next_number = len(published) + 1
+        entries = list(re.finditer(rf"^### {series}(\d+)\s*[:：]\s*(.+)$", text, re.M))
+        assert [int(entry[1]) for entry in entries] == list(range(1, next_number + 1)), (name, series, "retain and advance the next-style teaser")
+        assert [entry[2] for entry in entries].count(label) == 1 and entries[-1][2] == label, (name, series, "one localized Coming Soon teaser at the end")
+        assert f'<a id="{series.lower()}{next_number}"></a>' in text, (name, series, "next-style teaser anchor")
+        teaser = re.split(r"^#{1,3} ", text[entries[-1].end():], maxsplit=1, flags=re.M)[0]
+        assert teaser.strip() and not images(teaser) and ".mp4" not in teaser, (name, series, "teaser is not a published sample")
+        assert teaser.count("](#road-to-10000-stars--creator-ecosystem)") == 1, (name, series, "retain the teaser roadmap link")
+        visible_teaser = re.sub(r"\]\([^)]*\)", "]", teaser)
+        assert not re.search(r"\b\d[\d,.\s]*\s*Stars?\b", visible_teaser, re.I), (name, series, "next-style teaser has no numeric Star unlock promise")
+
 expected_images = images(cn)
-assert len(expected_images) == 43 and len(set(expected_images)) == 33
+assert len(expected_images) == 49 and len(set(expected_images)) == 37
 pinned = "https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@"
+b6_previews = [
+    pinned + "7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/" + filename
+    for filename in ("b6-dynamic-meme-eiffel-16x9.gif", "b6-dynamic-meme-hong-kong-v90-20s.gif")
+]
 local_a6_previews = {
+    "assets/readme/previews/style-7-rubber-hose.gif",
+    "assets/readme/previews/style-7-rubber-hose-2.gif",
     "assets/readme/previews/style-6-amber-noir-mcp.gif",
     "assets/readme/previews/style-6-amber-noir-flow.gif",
     "assets/readme/previews/b2-colorful-sleep.gif",
@@ -125,12 +154,25 @@ for name in selected:
     roadmap, planned, community = ecosystem_sections[1:4]
     assert not re.search(r"^(?:### |---\s*$)", ecosystem, re.M), (name, "consistent section headings, no extra thick rules")
     assert planned.startswith("🔮 ") and community.startswith("💬 "), (name, "semantic icons match peer section headings")
+    assert "20,000 Stars" in roadmap.splitlines()[0], (name, "current 20,000-Star roadmap heading")
     milestones = re.findall(r"^- \[([x ])\] \*\*(?:🔥 )?([0-9,]+) Stars\*\*", roadmap, re.M)
-    assert milestones == [("x", "1,000"), ("x", "3,000"), (" ", "5,000"), (" ", "7,500"), (" ", "10,000")], (name, "approved milestone states")
-    assert len(re.findall(r"^  - ", roadmap, re.M)) == 4, (name, "four nested milestone deliverables")
+    assert milestones == [("x", "1,000"), ("x", "3,000"), ("x", "6,000"), (" ", "10,000"), (" ", "20,000")], (name, "approved milestone states")
+    assert "- [ ] **🔥 10,000 Stars**" in roadmap, (name, "current highlighted 10,000-Star milestone")
+    milestone_blocks = re.split(r"(?=^- \[[x ]\] \*\*)", roadmap, flags=re.M)[1:]
+    assert [len(re.findall(r"^  - ", block, re.M)) for block in milestone_blocks] == [0, 0, 0, 2, 2], (name, "two 10,000-Star and two 20,000-Star deliverables")
     mode_names = ("导演模式", "全自动模式") if name == "README.zh-CN.md" else ("Director", "AutoPilot")
-    for token in (*mode_names, "5–10", "1,000", "200", "YouTube Shorts", "TikTok", "Content", "Web Studio"):
+    for token in mode_names:
         assert token in roadmap, (name, "roadmap deliverable", token)
+    for token in ("1,000", "774", "31", "85"):
+        assert token in milestone_blocks[3], (name, "10,000-Star deliverable", token)
+    shared_deliverables = re.findall(r"^  - (.+)$", milestone_blocks[3], re.M)
+    assert all(mode in shared_deliverables[0] for mode in ("A", "B")), (name, "script prompts shared by A and B")
+    assert "B" in shared_deliverables[1], (name, "SFX and sound transitions scoped to B")
+    assert "](skills/directing-stickman-videos/references/b-audio-library.md)" in shared_deliverables[1], (name, "bundled sound library guide")
+    assert not re.match(r"\[[xX ]\]\s", shared_deliverables[1]), (name, "no redundant nested sound-library checkbox")
+    assert "Content" not in shared_deliverables[1], (name, "no unconditional Content ID guarantee")
+    studio_name = "Stickman AI 视频工作台" if name == "README.zh-CN.md" else "Stickman AI Studio"
+    assert studio_name in milestone_blocks[4], (name, "20,000-Star studio deliverable")
     assert "api.star-history.com/svg" in roadmap, (name, "chart after roadmap and before styles")
     assert '<a id="whats-next"></a>' in roadmap, (name, "retained navigation anchor before planned styles")
     assert len(re.findall(r"^- \*\*.*?\*\* — ", planned, re.M)) == 6, (name, "six planned visual styles")
@@ -163,9 +205,8 @@ for name in selected:
     hero = text.split('<table width="100%">', 1)[1].split("</table>", 1)[0]
     rows = re.findall(r"<tr>(.*?)</tr>", hero, re.S)
     gallery_styles = re.findall(r'href="#([^"]+)"><img', hero)
-    assert gallery_styles == ["a1", "a2", "a3", "a4", "style-5", "b1", "a6", "b2", "b3", "b4", "b5"], name
-    # Owner rule: two columns, odd last card left + Coming Soon right;
-    # even card counts fill the grid without a placeholder. No spanning rows.
+    assert gallery_styles == ['a1', 'b1', 'a2', 'b2', 'a3', 'b3', 'a4', 'b4', 'style-5', 'b5', 'a6', 'b6', 'a7'], name
+    # Owner rule: A1–A7 left, B1–B6 right; final B cell stays empty. No spanning rows.
     assert len(rows) == (len(gallery_styles) + 1) // 2, name
     assert all(row.count('<td width="50%"') == 2 for row in rows), name
     assert "colspan" not in hero and "rowspan" not in hero, name
@@ -174,11 +215,24 @@ for name in selected:
     assert len(placeholders) == len(gallery_styles) % 2, (name, "placeholder only for odd gallery count")
     if placeholders:
         assert placeholders == [cells[-1]] and "<img" in cells[-2], name
-        assert re.search(r'<a href="#a7"><strong>[^<]+</strong></a>', cells[-1]), name
-    assert text.count('width="90%"') == 11 and text.count('width="360"') == 22, name
+        assert not cells[-1].strip(), (name, "last B cell is empty")
+    assert text.count('width="90%"') == 13 and text.count('width="360"') == 26, name
     # French typography separates a heading label from its colon with a space.
     style_ids = re.findall(r"^### ([AB]\d+)\s*[:：]", text, re.M)
-    assert style_ids == ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "B1", "B2", "B3", "B4", "B5"], (name, "published style catalog plus A7 teaser")
+    card_ids = ["a5" if style == "style-5" else style for style in gallery_styles]
+    expected_style_ids = [
+        f"{series}{number}"
+        for series in ("A", "B")
+        for number in range(1, sum(style.startswith(series.lower()) for style in card_ids) + 2)
+    ]
+    assert style_ids == expected_style_ids, (name, "published style catalog plus one next-style teaser per series")
+    teaser_labels = {"en": "Coming soon…", "zh-CN": "待更新…", "ja": "近日公開…", "ko": "곧 공개…", "fr": "Bientôt disponible…", "pt-BR": "Em breve…", "tr": "Yakında…", "id": "Segera hadir…"}
+    verify_next_style_teasers(text, name, gallery_styles, teaser_labels[active])
+    a7 = section(text, "a7", '<a id="a8"></a>')
+    assert len(re.findall(r"^- \*\*", a7, re.M)) == 2, (name, "A7 highlights and use cases")
+    a7_videos = ["assets/readme/style-7-rubber-hose.mp4", "assets/readme/style-7-rubber-hose-2.mp4"]
+    assert re.findall(r'<a href="([^"]+\.mp4)">', a7) == a7_videos, (name, "A7 approved showcase pair")
+    assert all((root / video).is_file() for video in a7_videos), (name, "A7 videos exist")
     a6 = section(text, "a6", '<a id="a7"></a>')
     assert len(re.findall(r"^- \*\*", a6, re.M)) == 2, (name, "A6 advantages and use cases")
     assert re.findall(r'<a href="([^"]+\.mp4)">', a6) == list(a6_videos), name
@@ -186,10 +240,10 @@ for name in selected:
     assert "Tested Flow workflow:" not in text and "Click either GIF" not in text, name
     assert "Veo 3.1 Fast" not in a6, (name, "operational model guidance stays in Skill")
     assert "Omni" not in a6, (name, "A6 does not inherit the legacy model")
-    assert re.search(r"\*\*10[^\n]+\*\*", text) and "11 visual options" not in text, (name, "eleven A+B visual styles")
-    placeholder = section(text, "a7", '<a id="b-styles"></a>')
-    assert placeholder.count("](#road-to-10000-stars--creator-ecosystem)") == 1 and "5,000" in placeholder, (name, "A7 roadmap CTA retained")
-    assert text.count("](#road-to-10000-stars--creator-ecosystem)") == 2, (name, "A7 unlock link plus roadmap navigation")
+    assert re.search(r"\*\*13[^\n]+\*\*", text), (name, "thirteen A+B visual styles")
+    placeholder = section(text, "a8", '<a id="b-styles"></a>')
+    assert placeholder.count("](#road-to-10000-stars--creator-ecosystem)") == 1, (name, "A8 roadmap CTA retained")
+    assert text.count("](#road-to-10000-stars--creator-ecosystem)") == 3, (name, "A8 and B7 update links plus roadmap navigation")
     b2 = section(text, "b2", '<!-- b3:section:start -->')
     assert len(re.findall(r"^- \*\*", b2, re.M)) == 2, (name, "B2 advantages and use cases")
     assert re.findall(r'<a href="([^"]+\.mp4)">', b2) == ["assets/readme/b2-colorful-sleep.mp4", "assets/readme/b2-colorful-phone-weather.mp4"], (name, "approved B2 pair in requested order")
@@ -210,7 +264,6 @@ for name in selected:
     assert re.findall(r'<a href="([^"]+\.mp4)">', b4) == ["assets/readme/b4-dispatch.mp4", "assets/readme/b4-death-clock.mp4"], name
     assert all(token in b4 for token in ("Brian", "@BeanieSurvives")), (name, "B4 identity, voice and reference")
     assert len(re.findall(r"^- \*\*", b4, re.M)) == 3, (name, "B4 visuals, sound and use cases")
-    assert not re.search(r"^### B[6-9]", text, re.M), (name, "B6+ excluded")
     b5 = section(text, "b5", '<!-- b5:section:end -->')
     assert re.findall(r'<a href="([^"]+\.mp4)">', b5) == ["assets/readme/b5-character-explainer.mp4", "assets/readme/b5-character-explainer-crazymei.mp4"], name
     assert len(re.findall(r"^- \*\*", b5, re.M)) == 3, name
@@ -226,9 +279,44 @@ for name in selected:
     for video in re.findall(r'<a href="([^"]+\.mp4)">', b5):
         assert (root / video).is_file(), (name, video)
     assert "Character Explainer Style" not in text, name
+    b6 = section(text, "b6", '<!-- b6:section:end -->')
+    b6_videos = ["assets/readme/b6-dynamic-meme-eiffel-16x9.mp4", "assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"]
+    assert re.findall(r'<a href="([^"]+\.mp4)">', b6) == b6_videos, (name, "approved B6 landscape pair")
+    assert b6.count('<th width="50%"') == 2 and b6.count('width="360"') == 2, (name, "paired B6 gallery")
+    assert len(re.findall(r"^- \*\*", b6, re.M)) == 3, (name, "B6 visuals, motion and use cases")
+    # The approved gallery uses story titles instead of duration/ratio labels.
+    sample_titles = {
+        "en": ["Example 1: The Man Who Sold the Eiffel Tower", "Example 2: 1990s Hong Kong · Buns and Arcades"],
+        "zh-CN": ["样片 1：卖掉埃菲尔铁塔的人", "样片 2：90 年代香港 · 菠萝包与街机"],
+        "ja": ["作例1：エッフェル塔を売った男", "作例2：90年代の香港 · パイナップルパンとゲームセンター"],
+        "ko": ["샘플 1: 에펠탑을 판 남자", "샘플 2: 1990년대 홍콩 · 파인애플번과 오락실"],
+        "fr": ["Exemple 1 : L’homme qui a vendu la tour Eiffel", "Exemple 2 : Hong Kong des années 1990 · Brioches et arcade"],
+        "pt-BR": ["Exemplo 1: O homem que vendeu a Torre Eiffel", "Exemplo 2: Hong Kong dos anos 1990 · Pães e fliperamas"],
+        "tr": ["Örnek 1: Eyfel Kulesi’ni satan adam", "Örnek 2: 1990’lar Hong Kong’u · Çörek ve atari"],
+        "id": ["Contoh 1: Pria yang menjual Menara Eiffel", "Contoh 2: Hong Kong 1990-an · Roti dan arkade"],
+    }
+    assert re.findall(r'<th\b[^>]*>(.*?)</th>', b6) == sample_titles[active], (name, "localized B6 sample titles")
+    assert re.findall(r'<img\b[^>]*\balt="([^"]+)"', b6) == sample_titles[active], (name, "localized B6 sample alt text")
+    # The portrait preference now lives in the visuals bullet, with approved localized wording.
+    portrait_terms = {
+        "en": "with better results in portrait",
+        "zh-CN": "竖屏效果更好",
+        "ja": "縦型でよりよい仕上がりに",
+        "ko": "세로형에서 효과가 더 좋습니다",
+        "fr": "pour un meilleur rendu en format vertical",
+        "pt-BR": "com melhor resultado no formato vertical",
+        "tr": "dikey formatta daha iyi sonuç verir",
+        "id": "hasilnya lebih baik dalam format vertikal",
+    }
+    assert portrait_terms[active] in b6, (name, "localized portrait preference")
+    assert images(hero)[-2] == b6_previews[0], (name, "B6 homepage preview uses immutable CDN")
+    assert images(b6) == b6_previews, (name, "B6 sample previews use immutable CDN")
+    for video in b6_videos:
+        assert (root / video).is_file(), (name, video)
     if is_english:
         teasers = {
-            "A": "New specialized director styles are currently in training. [Star the project](#road-to-10000-stars--creator-ecosystem) to unlock them at 5,000 Stars!",
+            "A": "New specialized director styles are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.",
+            "B": "New Autopilot styles and procedural animations are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.",
         }
         for series, teaser in teasers.items():
             assert text.count(teaser) == 1, (name, series, "one approved workflow-specific roadmap CTA")
@@ -238,7 +326,7 @@ for name in selected:
             next_id, _, title = entries[-1]
             assert title == "Coming soon…", (name, series, "placeholder follows the latest released style")
             assert f"### {next_id}: Coming soon…\n\n{teaser}" in text, (name, series, "approved placeholder copy")
-        assert re.findall(r"^### (B\d+): (.+)$", text, re.M) == [("B1", "Minimal Line Art"), ("B2", "Colorful Hand-Drawn"), ("B3", "Retro TV"), ("B4", "Survival Thriller"), ("B5", "Character Explainer")], (name, "approved B style names")
+        assert re.findall(r"^### (B\d+): (.+)$", text, re.M) == [("B1", "Minimal Line Art"), ("B2", "Colorful Hand-Drawn"), ("B3", "Retro TV"), ("B4", "Survival Thriller"), ("B5", "Character Explainer"), ("B6", "Dynamic Meme Animation"), ("B7", "Coming soon…")], (name, "approved B style names plus the next-style teaser")
         assert "<strong>Retro TV</strong><br>" in hero and "Retro TV Style" not in text, (name, "concise English B3 name in gallery and section")
     for variant in ("A1.1", "A1.2", "A2.1", "A2.2"):
         assert variant in text, (name, variant)
@@ -263,7 +351,7 @@ for name in selected:
             ("$30–$60/month", "zero subscription fees", "third-party API usage"),
             ("code-driven", "image assets", "reference image"),
             ("recommend Codex", "created and tested", "GPT's built-in model", "without a separate image-generation API"),
-            ("shower thought", "3-second hook", "tight 6-scene narrative arc"),
+            ("shower thought", "3-second hook", "story and shots", "topic, target length, and chosen style"),
             ("**visual storytelling psychology**", "**The 3-Second Hook**", "**Visual Metaphors**", "**Pacing & Comic Pauses**"),
             ("completely original", "YouTube Partner Program (YPP)"),
             ("RTX", "**Director Mode**", "**Autopilot Mode**", "cloud APIs or procedural rendering"),
@@ -274,7 +362,48 @@ for name in selected:
         assert [len(re.findall(r"^- ", answer, re.M)) for answer in faq_answers] == [0, 0, 0, 0, 3, 0, 2], (name, "approved FAQ list formatting")
     faq_answers = re.split(r"^### Q\d+\. .+\n", faq, flags=re.M)[1:]
     assert [len(re.findall(r"^- ", answer, re.M)) for answer in faq_answers] == [0, 0, 0, 0, 3, 0, 2], (name, "localized FAQ bullet parity")
-    for answer, tokens in zip(faq_answers, (("MIT", "API"), ("B", "A"), ("Codex", "GPT"), ("3", "6"), ("SFX", "Casually Explained"), ("YouTube", "YPP"), ("Codex", "Claude Code", "Cursor"))):
+    # Model neutrality and real local motion must not disappear in translation.
+    production_copy = {
+        "en": ("Other agents", "available image tools", "B5", "not code-drawn substitutes", "not a required provider", "local animation", "prop movement", "alone do not count"),
+        "zh-CN": ("其他 Agent", "可用的生图工具", "B5", "不能用代码头像替代", "不绑定服务商", "局部动画", "道具动作", "不算画面微动画"),
+        "ja": ("他のエージェント", "使える画像生成ツール", "B5", "コードで描いた代用の顔は使いません", "サービスの指定ではありません", "部分アニメーション", "小道具の動き", "だけでは"),
+        "ko": ("다른 에이전트", "이미지 도구", "B5", "코드로 그린 대체 얼굴은 허용하지 않습니다", "특정 서비스를 요구하지 않습니다", "부분 애니메이션", "소품 움직임", "만으로는"),
+        "fr": ("autre agent", "outils d’image disponibles", "B5", "pas un visage de remplacement dessiné par code", "n’imposent aucun fournisseur", "animations locales", "mouvements d’objets", "ne comptent pas"),
+        "pt-BR": ("outros agentes", "ferramentas de imagem disponíveis", "B5", "não de rostos substitutos desenhados por código", "sem exigir um fornecedor", "animações locais", "movimentos de objetos", "não conta"),
+        "tr": ("Diğer ajanlarda", "görsel araçlarını", "B5", "kodla çizilmiş genel bir yüzle değiştirilemez", "sağlayıcıyı zorunlu kılmaz", "yerel animasyon", "nesne hareketleri", "sayılmaz"),
+        "id": ("Agen lain", "alat gambar yang tersedia", "B5", "bukan wajah pengganti yang digambar dengan kode", "bukan layanan yang wajib", "animasi lokal", "gerakan objek", "tidak dihitung"),
+    }
+    neutrality, motion_copy = production_copy[active][:5], production_copy[active][5:]
+    assert all(token in faq_answers[2] for token in neutrality), (name, "localized model/voice neutrality")
+    typography_copy = {
+        "en": ("defaults, not restrictions", "fonts, text effects, or the video language", "adapt the layout"),
+        "zh-CN": ("画风预设不是限制", "字体、文字动效或视频语言", "适配排版"),
+        "ja": ("初期設定であり、制限ではありません", "フォント、文字の演出、動画の言語", "レイアウトを調整"),
+        "ko": ("기본값이지 제한이 아닙니다", "글꼴, 텍스트 효과, 영상 언어", "레이아웃을 맞출"),
+        "fr": ("points de départ, pas des restrictions", "polices, les effets de texte ou la langue", "adapter la mise en page"),
+        "pt-BR": ("pontos de partida, não restrições", "fontes, efeitos de texto ou o idioma", "adaptar o layout"),
+        "tr": ("başlangıç noktasıdır, kısıtlama değildir", "yazı tiplerini, metin efektlerini veya video dilini", "yerleşimi isteğinize göre"),
+        "id": ("titik awal, bukan batasan", "font, efek teks, atau bahasa video", "menyesuaikan tata letaknya"),
+    }
+    assert all(token in faq_answers[2] for token in typography_copy[active]), (name, "localized typography/language customization")
+    visual_rows = [line for line in section(text, "creation-modes", '<a id="quick-start"></a>').splitlines() if line.startswith("|")]
+    assert any(all(token in row for token in motion_copy) for row in visual_rows), (name, "local animation is not camera/text-only")
+    for style_id, next_marker, voice in (("b1", '<a id="b2"></a>', "Bodi"), ("b2", '<a id="b3"></a>', "Fola"), ("b3", '<!-- b3:section:end -->', "Bodi")):
+        style_section = section(text, style_id, next_marker)
+        assert re.search(r'<td align="center">Google Gemini · [^<]*' + voice, style_section), (name, style_id, "verified sample platform and voice")
+    story_plan_copy = {
+        "en": ("story and shots", "topic", "target length", "chosen style"),
+        "zh-CN": ("故事与分镜", "主题", "目标时长", "所选画风"),
+        "ja": ("物語とカット", "題材", "目標の長さ", "選んだスタイル"),
+        "ko": ("이야기와 장면", "주제", "목표 길이", "선택한 스타일"),
+        "fr": ("récit et les plans", "sujet", "durée visée", "style choisi"),
+        "pt-BR": ("história e os planos", "tema", "duração desejada", "estilo escolhido"),
+        "tr": ("hikâyeyi ve çekimleri", "konuya", "hedef süreye", "seçilen stile"),
+        "id": ("cerita dan pengambilan gambar", "topik", "durasi target", "gaya pilihan"),
+    }
+    assert all(token in faq_answers[3] for token in story_plan_copy[active]), (name, "story and shot structure scales with topic, length and style")
+    assert not re.search(r"6(?:[- ]scene| 幕|シーン|개 장면| scènes| cenas| sahne| adegan)", faq_answers[3]), (name, "no fixed six-scene FAQ promise")
+    for answer, tokens in zip(faq_answers, (("MIT", "API"), ("B", "A"), ("Codex", "GPT"), ("3",), ("SFX", "Casually Explained"), ("YouTube", "YPP"), ("Codex", "Claude Code", "Cursor"))):
         assert all(token in answer for token in tokens), (name, "localized FAQ topic parity", tokens)
     assert "MIT" in faq and "API" in faq and "YouTube" in faq and "Codex" in faq and "Claude Code" in faq, name
     code = re.findall(r"```text\n(.*?)```", text, re.S)
@@ -327,7 +456,7 @@ for name in selected:
     if is_english:
         approved_mode_intro = (
             '<div align="center">\n\n'
-            '**11 visual styles · Tested examples · Free and open source**\n\n'
+            '**13 visual styles · Tested examples · Free and open source**\n\n'
             '⭐ **Star the project to catch the next style drop and feature unlocks.**\n\n'
             '[Get started](#quick-start) · [Styles & Demos](#style-gallery) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)\n\n'
             '</div>\n\n'
@@ -365,3 +494,4 @@ for name in selected:
     print(f"{name}: navigation, A/B structure, 7 FAQs, media, links and examples passed.")
 
 print("Eight languages share the approved A/B layout; French follows Korean.")
+

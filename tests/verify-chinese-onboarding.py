@@ -31,13 +31,14 @@ assert "### A · 导演模式：逐段生成分镜提示词" in cn
 assert "### B · 全自动模式：一句话生成长片" in cn
 
 sections = ("## 🎬 两种视频制作模式", "## 🧭 开始使用", "## 🎨 A · 导演模式画风一览",
-            "## 🤖 B · 全自动模式画风一览", "## ❓ 常见问题解答 (FAQ)", "## ⭐ 迈向 10,000 Stars 与创作者生态",
+            "## 🤖 B · 全自动模式画风一览", "## ❓ 常见问题解答 (FAQ)", "## ⭐ 迈向 20,000 Stars 与创作者生态",
             "## 🔮 计划中的画风", "## 💬 社区与投稿", "## 📄 许可证")
 assert [cn.index(s) for s in sections] == sorted(cn.index(s) for s in sections)
 assert "## 接下来做什么" not in cn, "Keep the removed next-steps heading out of the footer"
 assert "## Star 增长曲线" not in cn, "Use a reader-focused footer heading; retain the chart itself"
-footer = cn.split("## ⭐ 迈向 10,000 Stars 与创作者生态", 1)[1].split("## 📄 许可证", 1)[0]
-footer_items = ("**每一颗 Star", "- [x] **1,000 Stars**", "- [ ] **10,000 Stars**",
+footer = cn.split("## ⭐ 迈向 20,000 Stars 与创作者生态", 1)[1].split("## 📄 许可证", 1)[0]
+footer_items = ("**每一颗 Star", "- [x] **1,000 Stars**", "- [x] **3,000 Stars**",
+                "- [x] **6,000 Stars**", "- [ ] **🔥 10,000 Stars**", "- [ ] **20,000 Stars**",
                 '<div align="center">', '<a id="whats-next"></a>', "## 🔮 计划中的画风",
                 "## 💬 社区与投稿", "🔔 *在 X 上关注")
 assert [footer.index(s) for s in footer_items] == sorted(footer.index(s) for s in footer_items), "Place roadmap before the unchanged chart, then styles, submissions and the X follow link"
@@ -48,7 +49,8 @@ assert mode_rows[0] == '|  | <div align="center">A · 导演模式</div> | <div 
 assert mode_rows[1] == "|:---:|:---|:---|", "Keep explanatory columns left-aligned"
 assert len(mode_rows) == 7 and mode_rows[-1].startswith('| **产出** |'), "Keep five explanatory rows without the redundant Start row"
 assert all('align="center"' not in row for row in mode_rows[2:]), "Do not center the explanatory body text"
-assert "插画分镜＋微动画" in mode_comparison and "插画轮播" not in mode_comparison, "Describe B as illustrated scenes rather than a slideshow; do not impose B1's drawing style on every B style"
+assert "插画分镜＋局部动画" in mode_comparison and "插画轮播" not in mode_comparison, "Describe B as illustrated scenes rather than a slideshow; do not impose B1's drawing style on every B style"
+assert "仅有镜头移动或文字入场，不算画面微动画" in mode_comparison
 assert "一次安装，按需选择" not in cn, "Keep the removed mode-selection sentence out of the introduction"
 quick_start_intro = cn.split('<a id="quick-start"></a>', 1)[1].split('<a id="director-start"></a>', 1)[0]
 assert "想尽可能接近展示案例，建议优先使用 Codex。" in quick_start_intro
@@ -98,8 +100,8 @@ faq_answers = re.split(r"^### Q\d+\. .+\n", faq, flags=re.M)[1:]
 required_copy = (
     ("MIT 开源协议", "$30–$60", "没有任何订阅费", "按需支付官方 API 费用"),
     ("**B · 全自动模式**", "代码驱动", "人物素材图", "不同场景中复用", "**A · 导演模式**", "火柴人角色参考图"),
-    ("**推荐使用 Codex，以尽可能接近案例效果。**", "制作和测试", "其他 Agent", "GPT 内置模型", "没有额外配置生图 API"),
-    ("公众号长文", "前 3 秒爆款黄金钩子", "6 幕式标准分镜"),
+    ("**推荐使用 Codex，以尽可能接近案例效果。**", "制作和测试", "其他 Agent", "GPT 内置生图模型", "没有额外配置生图 API", "不能用代码头像替代", "不绑定服务商"),
+    ("公众号长文", "前 3 秒爆款黄金钩子", "根据主题、目标时长和所选画风安排故事与分镜"),
     ("**视觉叙事心理学**", "**黄金 3 秒钩子**", "**爆款视觉隐喻**", "**卡点与节奏留白**", "Casually Explained"),
     ("搬运重复内容（Reused Content）", "高价值原创内容", "YouTube 创作者收益计划（YPP）", "TikTok 创作者基金"),
     ("专业独立显卡", "**分镜导演模式（Director Mode）**", "**全自动模式（Autopilot Mode）**", "云端 API 或轻量级渲染"),
@@ -130,20 +132,21 @@ for requirement in ("AI 助手会根据内容设计分镜", "配好字幕和音�
                     "只调整对应片段，保留已经确认的部分"):
     assert requirement in autopilot_notes, requirement
 for label in ("A1：经典黑白风", "A2：现代潮酷风", "A3：史前洞穴风",
-              "A4：治愈故事风", "A5：历史卡通风", "A6：暖金暗影风", "A7：待更新…", "B1：极简线稿风", "B2：彩色手绘风", "B3：复古电视风", "B4：求生短剧风", "B5：角色解说风"):
+              "A4：治愈故事风", "A5：历史卡通风", "A6：暖金暗影风", "A7：橡皮管动画风 · Rubber Hose Animation", "A8：待更新…", "B1：极简线稿风", "B2：彩色手绘风", "B3：复古电视风", "B4：求生短剧风", "B5：角色解说风", "B6：动感 Meme 风"):
     assert f"### {label}\n" in cn, label
 hero = cn.split('<table width="100%">', 1)[1].split("</table>", 1)[0]
-style_names = ("经典黑白风", "现代潮酷风", "史前洞穴风", "治愈故事风", "历史卡通风", "暖金暗影风")
+style_names = ("经典黑白风", "现代潮酷风", "史前洞穴风", "治愈故事风", "历史卡通风", "暖金暗影风", "橡皮管动画风")
 b_style_names = [name for name in re.findall(r"^### B\d+：([^\n]+)$", cn, re.M)
                  if not name.startswith("待更新")]
-assert re.findall(r"<strong>([^<]+)</strong><br>", hero) == list(style_names[:5]) + b_style_names[:1] + list(style_names[5:]) + b_style_names[1:], "Preserve existing gallery order and append new B styles"
+assert re.findall(r"<strong>([^<]+)</strong><br>", hero) == [item for pair in zip(list(style_names), b_style_names + [None]) for item in pair if item is not None], "A1–A7 left, B1–B6 right, final right cell empty"
 assert "<strong>极简线稿风</strong><br>" in hero, "Use the approved B1 preview in the sixth cell"
-assert re.findall(r'<a href="#([^"]+)"><img', hero)[:4] == ["a1", "a2", "a3", "a4"], "Link the first four previews directly to their style details"
+assert re.findall(r'<a href="#([^"]+)"><img', hero)[:4] == ["a1", "b1", "a2", "b2"], "Link the first four previews directly to their style details"
 assert f"**{len(style_names) + len(b_style_names)} 种画风 · 实测样片 · 免费开源**" in cn
 assert "种视觉方案" not in cn, "Count A+B styles once, not variants as a separate metric"
 assert re.search(r'<a href="#b1"><img src="([^"]+/b1-minimal-handdrawn\.gif)"[^>]+width="90%"></a>', hero), "Use B1 example 1 in the top gallery and keep its detail-section link"
 for number, name in enumerate(style_names, 1):
-    assert f"### A{number}：{name}\n" in cn, "Keep preview and detail names aligned"
+    detail_name = name + (" · Rubber Hose Animation" if number == 7 else "")
+    assert f"### A{number}：{detail_name}\n" in cn, "Keep preview and detail names aligned"
 assert "史前黑色幽默" not in cn and "史前手绘 / 黑色幽默" not in cn
 assert "采用 A3「史前洞穴风」" in director_example
 assert "按需确认人物三视图" in director_start, "Keep character references optional for ordinary A use"
@@ -167,9 +170,11 @@ for link in re.findall(r"\]\(([^)]+)\)", cn):
         assert (root / link.split("#")[0]).is_file(), link
 
 previews = sorted(set(re.findall(r'src="(?:https://cdn\.jsdelivr\.net/gh/kaomei/stickman-video-director@[0-9a-f]{40}/)?(assets/readme/previews/[^" ]+\.gif)"', cn)))
-assert len(previews) == 23, "Keep all 22 published previews and append the approved second B5 preview"
+assert len(previews) == 27, "Keep the 25 published previews and append the approved A7 pair"
 assert "assets/readme/previews/b5-character-explainer.gif" in previews
 assert "assets/readme/previews/b5-character-explainer-crazymei.gif" in previews
+assert "assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" in previews
+assert "assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" in previews
 for name in ("b4-dispatch", "b4-death-clock"):
     assert f"assets/readme/previews/{name}.gif" in previews
 for a6_name in ("flow", "mcp"):
@@ -180,7 +185,9 @@ for preview in previews:
     assert header[:6] in (b"GIF87a", b"GIF89a")
     width, height = struct.unpack("<HH", header[6:10])
     assert width <= 640 and height <= 360
-    assert file.stat().st_size < 4_000_000
+    # Preserve the approved A7 GIFs (4.42 MB / 4.02 MB); older preview budgets stay unchanged.
+    a7_previews = {"assets/readme/previews/style-7-rubber-hose.gif", "assets/readme/previews/style-7-rubber-hose-2.gif"}
+    assert file.stat().st_size < (5_000_000 if preview in a7_previews else 4_000_000)
 b1 = cn.split('<a id="b1"></a>', 1)[1].split('<a id="b2"></a>', 1)[0]
 assert "点击动图，查看或下载有声样片。" not in cn, "Owner requested no repeated GIF-click helper copy"
 assert re.search(r'src="([^"]+/b1-minimal-handdrawn\.gif)"', hero).group(1) == re.search(r'src="([^"]+/b1-minimal-handdrawn\.gif)"', b1).group(1), "Reuse the immutable B1 example 1 preview in the top gallery"

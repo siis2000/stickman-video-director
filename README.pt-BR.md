@@ -24,8 +24,18 @@ Estilos visuais sempre atualizados para canais de **divulgação científica, ps
 <a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="Animação clássica com bonecos de palito brancos sobre fundo preto" width="90%"></a>
 </td>
 <td width="50%" align="center">
+<strong>Traço minimalista</strong><br>
+<a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="Vídeo em desenho à mão minimalista com bonecos expressivos, texto em destaque e microanimações" width="90%"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
 <strong>Pop moderno</strong><br>
 <a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="Boneco de palito de gorro vermelho em cenário tecnológico moderno" width="90%"></a>
+</td>
+<td width="50%" align="center">
+<strong>Desenho à Mão Colorido</strong><br>
+<a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="Vídeo de bonecos de palito em desenho colorido: um quarto tranquilo e um pensamento seguindo o rio" width="90%"></a>
 </td>
 </tr>
 <tr>
@@ -34,8 +44,18 @@ Estilos visuais sempre atualizados para canais de **divulgação científica, ps
 <a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-demo.gif" alt="História pré-histórica com bonecos de palito e uma virada cômica" width="90%"></a>
 </td>
 <td width="50%" align="center">
+<strong>Estilo TV retrô</strong><br>
+<a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="Mistério fictício da TV às 3 da manhã com personagens brancos arredondados" width="90%"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
 <strong>Histórias acolhedoras</strong><br>
 <a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="Personagens expressivos em um cenário cotidiano colorido" width="90%"></a>
+</td>
+<td width="50%" align="center">
+<strong>Suspense de sobrevivência</strong><br>
+<a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · Suspense de sobrevivência" width="90%"></a>
 </td>
 </tr>
 <tr>
@@ -44,8 +64,8 @@ Estilos visuais sempre atualizados para canais de **divulgação científica, ps
 <a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="Animação histórica com bonecos de palito no Japão do período Edo" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Traço minimalista</strong><br>
-<a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="Vídeo em desenho à mão minimalista com bonecos expressivos, texto em destaque e microanimações" width="90%"></a>
+<strong>Explicação com personagem</strong><br>
+<a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 sobre pedir ajuda, com apresentador animado e bonecos-palito expressivos" width="90%"></a>
 </td>
 </tr>
 <tr>
@@ -54,36 +74,22 @@ Estilos visuais sempre atualizados para canais de **divulgação científica, ps
 <a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Animação stickman Amber Noir: personagem de moletom laranja em uma cidade com luz quente e sombras profundas" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Desenho à Mão Colorido</strong><br>
-<a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="Vídeo de bonecos de palito em desenho colorido: um quarto tranquilo e um pensamento seguindo o rio" width="90%"></a>
+<strong>Dynamic Meme Animation</strong><br>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Dynamic Meme Animation" width="90%"></a>
 </td>
 </tr>
-<!-- b3:hero:start -->
 <tr>
 <td width="50%" align="center">
-<strong>Estilo TV retrô</strong><br>
-<a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="Mistério fictício da TV às 3 da manhã com personagens brancos arredondados" width="90%"></a>
+<strong>Rubber Hose Animation</strong><br>
+<a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Rubber Hose Animation" width="90%"></a>
 </td>
-<td width="50%" align="center">
-<strong>Suspense de sobrevivência</strong><br>
-<a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · Suspense de sobrevivência" width="90%"></a>
-</td>
+<td width="50%" align="center"></td>
 </tr>
-<!-- b3:hero:end -->
-<!-- b5:hero:start -->
-<tr>
-<td width="50%" align="center">
-<strong>Explicação com personagem</strong><br>
-<a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 sobre pedir ajuda, com apresentador animado e bonecos-palito expressivos" width="90%"></a>
-</td>
-<td width="50%" align="center"><a href="#a7"><strong>Em breve…</strong></a></td>
-</tr>
-<!-- b5:hero:end -->
 </table>
 
 <div align="center">
 
-**11 estilos visuais · Exemplos testados · Grátis e de código aberto**
+**13 estilos visuais · Exemplos testados · Grátis e de código aberto**
 
 ⭐ **Dê uma estrela ao projeto para acompanhar os próximos estilos e novos recursos.**
 
@@ -102,7 +108,7 @@ Estilos visuais sempre atualizados para canais de **divulgação científica, ps
 | **Proposta** | **Você controla a produção, a IA cuida da direção:** recebe storyboard e prompts e decide como gerar e editar os clipes. | **Passe um tema ou pedido e receba o vídeo pronto:** ilustrações, narração, legendas, microanimações e montagem automática. |
 | **Duração** | **Pensado primeiro para vídeos curtos**, como 30 segundos a 3 minutos; também permite produzir vídeos maiores por trechos. | **Pensado primeiro para vídeos longos**, especialmente narrados de **10 minutos ou mais**; também faz vídeos curtos e histórias em episódios. |
 | **Ferramentas** | Planeje com um assistente de IA compatível com Skills, gere os clipes no seu gerador de vídeo preferido (Google Flow, Runway, Luma, Kling etc.) e depois monte tudo no CapCut ou Premiere. | Roda em agentes como **Codex e Claude Code**, capazes de ler e gravar arquivos, usar ferramentas e executar comandos para conectar a geração de materiais à montagem local. |
-| **Visual** | **Animação gerada por trecho:** foco em ações, direção de câmera e interação entre personagens. | **Cenas ilustradas + microanimações:** cortes, aproximações e movimentos de câmera acompanham a narração, sem precisar gerar uma animação completa para cada trecho. |
+| **Visual** | **Animação gerada por trecho:** foco em ações, direção de câmera e interação entre personagens. | **Cenas ilustradas + animações locais:** expressões, reações dos personagens e movimentos de objetos acompanham a narração, com cortes, aproximações e movimentos de câmera. Apenas mover a câmera ou fazer o texto aparecer não conta como animação da cena. |
 | **Entrega** | Proposta de direção, storyboard, prompts de vídeo por trecho e design de som. | **Arquivo de vídeo completo, com narração, legendas e microanimações.** |
 
 Os dois fluxos podem começar com um tema inicial, um link da web ou um roteiro completo. Escolha livremente a proporção de tela (9:16, 16:9, 1:1), o idioma da narração e a voz. As durações acima são recomendações, não limites rígidos.
@@ -155,6 +161,8 @@ Dê exemplos de pedidos que eu possa adaptar.
 Com base no que quero criar, diga o que falta configurar
 e qual é o próximo passo.
 ```
+
+A instalação excedeu o tempo limite? Veja a [solução de problemas de instalação](skills/directing-stickman-videos/references/installation-troubleshooting.md) para macOS/Linux e Windows.
 
 <a id="director-start"></a>
 
@@ -317,11 +325,26 @@ E se você acordasse e tudo custasse dez mil vezes menos? A inspiração visual 
 
 <a id="a7"></a>
 
-### A7: Em breve…
+### A7: Rubber Hose Animation
 
-Novos estilos especializados para o modo Director estão em treinamento. [Dê uma estrela ao projeto](#road-to-10000-stars--creator-ecosystem) para desbloqueá-los ao chegar a 5,000 Stars!
+Um boneco de traços finos entra em cenários retrô desenhados com cuidado. Gestos elásticos, expressões marcantes e atuação contínua transformam pequenos contratempos em comédia teatral. Verde-sálvia, marfim e discretos detalhes em vermelho desbotado preservam o charme de época.
+
+- **Destaques visuais**：Rosto branco circular, duas mechas curvas e corpo de linhas finas consistentes; contornos a tinta, pintura fosca, interação com objetos e montagem expressiva.
+- **Ideal para**：Comédia absurda, fábulas do cotidiano, histórias com reviravoltas e curtas guiados pela música.
+
+| Exemplo 1: Perseguido por uma nuvem | Exemplo 2: Uma rua chuvosa |
+|:---:|:---:|
+| <a href="assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Rubber Hose Animation · Exemplo 1: Perseguido por uma nuvem" width="360"></a> | <a href="assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · Rubber Hose Animation · Exemplo 2: Uma rua chuvosa" width="360"></a> |
+| Ruas retrô desenhadas à mão · Atuação elástica | Atmosfera de chuva · Interação com objetos e cortes de reação |
 
 ---
+
+<a id="a8"></a>
+
+### A8: Em breve…
+
+Novos estilos especializados para o modo Director estão em preparação. [Dê uma estrela ao projeto](#road-to-10000-stars--creator-ecosystem) e acompanhe as próximas atualizações!
+
 
 <a id="b-styles"></a>
 
@@ -349,7 +372,7 @@ Como um amigo desenhando enquanto explica. Rostos expressivos, linhas pretas e p
   </tr>
   <tr>
     <td align="center">Personagens à mão · Texto em destaque · Microanimações</td>
-    <td align="center">Narração Bodi · Expressões marcantes · Microanimações</td>
+    <td align="center">Google Gemini · Narração Bodi · Expressões marcantes · Microanimações</td>
   </tr>
 </table>
 
@@ -375,7 +398,7 @@ Por que a mente faz mais barulho quando você tenta dormir? Inspirado no [@Psych
   </tr>
   <tr>
     <td align="center">Pensamentos antes de dormir · Cortes de cenário · Movimentos suaves</td>
-    <td align="center">Distrações cotidianas · Cenários coloridos · Narração Fola</td>
+    <td align="center">Google Gemini · Distrações cotidianas · Cenários coloridos · Narração Fola</td>
   </tr>
 </table>
 
@@ -402,10 +425,12 @@ Como encontrar uma transmissão curiosa de madrugada. Inspirados no [@Bradikinin
   </tr>
   <tr>
     <td align="center">Suspense fictício · Mudanças de cena · Textura de TV</td>
-    <td align="center">Comportamento animal · Reações locais · Narração Bodi</td>
+    <td align="center">Google Gemini · Comportamento animal · Reações locais · Narração Bodi</td>
   </tr>
 </table>
 <!-- b3:section:end -->
+
+---
 
 <!-- b4:section:start -->
 <a id="b4"></a>
@@ -429,11 +454,13 @@ Uma contagem regressiva. Uma ligação de madrugada. Uma regra que você nunca d
   </tr>
   <tr>
     <td align="center">Narração Brian · Efeitos sincronizados à história · Escolha final em suspense</td>
-    <td align="center">Narração Brian · Abertura visual arrepiante · Texto animado de impacto</td>
+    <td align="center">Abertura visual arrepiante · Texto animado de impacto</td>
   </tr>
 </table>
 
 <!-- b4:section:end -->
+
+---
 
 <!-- b5:section:start -->
 <a id="b5"></a>
@@ -463,8 +490,43 @@ Transforme seu avatar favorito no apresentador do canal; o uso de personagens co
 
 <!-- b5:section:end -->
 
+---
+
+<!-- b6:section:start -->
+<a id="b6"></a>
+
+### B6: Dynamic Meme Animation
+
+Expressões de meme, traços soltos à mão e cores suaves transformam histórias curiosas em animações curtas e vivas. Cenários amplos dão espaço aos personagens, objetos e movimentos de câmera.
+
+- **Visual**: Traços de tinta de espessura variável, pintura fosca e luz suave mantêm a cabeça, o corpo e o cenário no mesmo estilo desenhado à mão, **com melhor resultado no formato vertical**.
+- **Movimento**: Travellings laterais, profundidade em camadas, entrega de objetos e closes de reação acompanham a história, com pausas para entender cada gag.
+- **Ideal para**: Curiosidades históricas, golpes, comédia absurda e histórias curtas com reviravolta.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Exemplo 1: O homem que vendeu a Torre Eiffel</th>
+    <th width="50%" align="center">Exemplo 2: Hong Kong dos anos 1990 · Pães e fliperamas</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Exemplo 1: O homem que vendeu a Torre Eiffel" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Exemplo 2: Hong Kong dos anos 1990 · Pães e fliperamas" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Expressões exageradas · Animação de personagens desenhados à mão · Reviravoltas</td>
+    <td align="center">Narração The Pharaoh 3 · Interação entre personagens · Mudanças de cena</td>
+  </tr>
+</table>
+
+<!-- b6:section:end -->
 
 ---
+
+<a id="b7"></a>
+
+### B7: Em breve…
+
+Novos estilos Autopilot e animações por código estão em preparação. [Dê uma estrela ao projeto](#road-to-10000-stars--creator-ecosystem) e acompanhe as próximas atualizações!
 
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
@@ -550,11 +612,11 @@ Sim. O Stickman Video Director é 100% gratuito e de código aberto sob a licen�
 
 **Para chegar o mais perto possível dos exemplos, recomendo o Codex.** Foi nele que produzi e testei os vídeos de demonstração do modo B; você não precisa programar. O Skill também pode ser instalado em outros agentes, mas diferenças nos modelos, na configuração das ferramentas e na execução podem alterar o resultado.
 
-Para as imagens, uso o modelo integrado ao GPT, sem configurar uma API adicional. Faça primeiro uma amostra curta para conferir o estilo e o resultado antes de produzir o vídeo completo.
+Meus exemplos usam o modelo de imagem integrado ao GPT, sem configurar uma API adicional. Em outros agentes, use as ferramentas de imagem disponíveis no ambiente. Apresentadores B5 baseados em pessoas reais ou personagens complexos precisam de imagens geradas ou aprovadas, não de rostos substitutos desenhados por código. Os créditos de voz identificam os exemplos, sem exigir um fornecedor. Se necessário, peça ao agente para configurar o serviço escolhido e confira uma amostra curta antes de produzir o vídeo completo. Os estilos predefinidos são pontos de partida, não restrições: peça ao agente para mudar fontes, efeitos de texto ou o idioma do vídeo e adaptar o layout ao seu pedido.
 
 ### Q4. Posso fazer um vídeo sem ter um roteiro pronto?
 
-Sim. Você pode colar uma ideia inicial, um pensamento espontâneo, um link de notícia ou um post de blog inteiro. O diretor de IA extrai o conflito central, escreve um gancho atraente de 3 segundos e organiza o tema em um arco narrativo enxuto de 6 cenas, com timing cômico e indicações de narração.
+Sim. Você pode colar uma ideia inicial, um pensamento espontâneo, um link de notícia ou um post de blog inteiro. O diretor de IA extrai o conflito central, escreve um gancho atraente de 3 segundos e organiza a história e os planos conforme o tema, a duração desejada e o estilo escolhido, com timing cômico e indicações de narração.
 
 ### Q5. Como a IA mantém a retenção do público sem deixar o vídeo chato?
 
@@ -579,19 +641,19 @@ Não. Você não precisa de uma placa RTX de ponta nem de conhecimentos de progr
 
 <a id="road-to-10000-stars--creator-ecosystem"></a>
 
-## ⭐ Rumo a 10,000 Stars e a um ecossistema de criadores
+## ⭐ Rumo a 20,000 Stars e a um ecossistema de criadores
 
 **Cada Star impulsiona a próxima novidade!** Juntos, estamos construindo um estúdio 100% gratuito e de código aberto para ajudar criadores solo a tocar canais sem aparecer, sem assinaturas SaaS de US$ 50/mês.
 
 - [x] **1,000 Stars**: lançamento do modo Director + 5 estilos visuais principais
 - [x] **3,000 Stars**: lançamento do modo AutoPilot para gerar vídeos em um clique
-- [ ] **🔥 5,000 Stars**:
-  - Lançamento de 5–10 novos estilos visuais
-  - Editor em lote com um clique para YouTube Shorts e TikTok
-- [ ] **7,500 Stars**:
-  - Biblioteca com mais de 1,000 prompts de roteiros virais para YouTube
-  - Mais de 200 efeitos sonoros e transições livres de royalties e seguros para Content ID
-- [ ] **10,000 Stars**: lançamento do Web Studio oficial completo e integrado
+- [x] **6,000 Stars**: Mais de 10 novos estilos visuais de alta qualidade já disponíveis
+- [ ] **🔥 10,000 Stars**:
+  - Mais de 1,000 prompts de roteiros para YouTube compartilhados pelos modos A e B
+  - [Biblioteca de áudio B](skills/directing-stickman-videos/references/b-audio-library.md): 774 SFX/transições + 31 músicas + 85 jingles curtos, com sugestões por estilo B/cena, exportação offline, licenças por item e créditos obrigatórios
+- [ ] **20,000 Stars**:
+  - lançamento do Stickman AI Studio — da ideia ao vídeo pronto, no piloto automático
+  - Mais surpresas vêm por aí — vamos descobrir juntos
 
 <div align="center">
 <a href="https://www.star-history.com/?repos=kaomei%2Fstickman-video-director&amp;type=date">
