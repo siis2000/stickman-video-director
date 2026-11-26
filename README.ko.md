@@ -10,13 +10,13 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>
-대본·내레이션·자막·사운드까지 한 번에 · 검증된 14가지 스타일 · Claude Code, Codex 등 지원
+대본·내레이션·자막·사운드까지 한 번에 · 검증된 16가지 스타일 · Claude Code, Codex 등 지원
 
 💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상
 
 **복잡한 모션 그래픽 작업 불필요. 매달 50달러의 SaaS 구독료도 제로. 지치지 않고 매일 업로드.**
 
-[빠른 시작](#quick-start) · [쇼케이스](#style-gallery) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)
+[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)
 
 *⭐ 저장소를 Star하고 다음 스타일 업데이트와 새로운 기능을 가장 먼저 확인하세요.*
 
@@ -25,66 +25,66 @@
 <table width="100%">
 <tr>
 <td width="50%" align="center">
-<strong>클래식 흑백 스타일</strong><br>
+<b>A1-</b><strong>클래식 흑백 스타일</strong><br>
 <a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="클래식 흑백 스틱맨 애니메이션: 검은 배경과 흰 선으로 전달하는 지식·정보" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>미니멀 라인 아트</strong><br>
+<b>B1-</b><strong>미니멀 라인 아트</strong><br>
 <a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="미니멀 손그림 스틱맨 영상: 생생한 표정, 핵심 문구, 부분 애니메이션" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>모던 팝 스타일</strong><br>
+<b>A2-</b><strong>모던 팝 스타일</strong><br>
 <a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="모던 팝 스틱맨 애니메이션: 빨간 비니 캐릭터와 테크 조명 연출" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>컬러 손그림</strong><br>
+<b>B2-</b><strong>컬러 손그림</strong><br>
 <a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="컬러 손그림 스틱맨 영상: 조용한 침실과 강을 따라 떠가는 생각" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>선사시대 동굴 스타일</strong><br>
+<b>A3-</b><strong>선사시대 동굴 스타일</strong><br>
 <a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="선사시대 동굴 스틱맨 애니메이션: 동굴을 배경으로 한 반전 이야기" width="90%"></a>
 </td>
 <!-- b3:hero:start -->
 <td width="50%" align="center">
-<strong>레트로 TV 스타일</strong><br>
+<b>B3-</b><strong>레트로 TV 스타일</strong><br>
 <a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="둥근 흰색 캐릭터로 표현한 새벽 3시 TV 미스터리" width="90%"></a>
 </td>
 <!-- b3:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>따뜻한 일상 이야기 스타일</strong><br>
+<b>A4-</b><strong>따뜻한 일상 이야기 스타일</strong><br>
 <a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="따뜻한 일상 스틱맨 애니메이션: 다채로운 배경과 공감 가는 순간" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>서바이벌 스릴러</strong><br>
+<b>B4-</b><strong>서바이벌 스릴러</strong><br>
 <a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · 서바이벌 스릴러" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>역사 카툰 스타일</strong><br>
+<b>A5-</b><strong>역사 카툰 스타일</strong><br>
 <a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="역사 카툰 스틱맨 애니메이션: 에도 시대 사무라이 이야기" width="90%"></a>
 </td>
 <!-- b5:hero:start -->
 <td width="50%" align="center">
-<strong>캐릭터 해설</strong><br>
+<b>B5-</b><strong>캐릭터 해설</strong><br>
 <a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="도움 요청의 심리를 설명하는 B5 영상: 애니메이션 진행자와 표정이 풍부한 스틱맨" width="90%"></a>
 </td>
 <!-- b5:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Amber Noir</strong><br>
+<b>A6-</b><strong>Amber Noir</strong><br>
 <a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir 스틱맨 애니메이션: 따뜻한 조명과 깊은 그림자의 도시 속 주황색 후드티 캐릭터" width="90%"></a>
 </td>
 <!-- b6:hero:start -->
 <td width="50%" align="center">
-<strong>Meme Story Animation</strong><br>
+<b>B6-</b><strong>Meme Story Animation</strong><br>
 <a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
@@ -92,16 +92,30 @@
 <tr>
 <!-- a7:hero:start -->
 <td width="50%" align="center">
-<strong>러버 호스 애니메이션</strong><br>
+<b>A7-</b><strong>러버 호스 애니메이션</strong><br>
 <a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 러버 호스 애니메이션" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
 <td width="50%" align="center">
-<strong>픽셀 시어터</strong><br>
+<b>B7-</b><strong>픽셀 시어터</strong><br>
 <a href="#b7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · 픽셀 시어터" width="90%"></a>
 </td>
 <!-- b7:hero:end -->
+</tr>
+<tr>
+<!-- a8:hero:start -->
+<td width="50%" align="center">
+<b>A8-</b><strong>지브리풍</strong><br>
+<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 지브리풍" width="90%"></a>
+</td>
+<!-- a8:hero:end -->
+<!-- b8:hero:start -->
+<td width="50%" align="center">
+<b>B8-</b><strong>그리스 신화</strong><br>
+<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · 그리스 신화" width="90%"></a>
+</td>
+<!-- b8:hero:end -->
 </tr>
 </table>
 
@@ -218,8 +232,8 @@ Model Engine(A 모드)을 사용해 다음 주제/원고를 스틱맨 영상으�
 제가 승인한 후, 장면별로 독립적으로 사용할 수 있는 영상 생성 프롬프트를 제공해 주세요.
 ```
 
-- **제작 과정:** 스토리보드 승인 후 직접 생성하거나, 에이전트가 내장 브라우저로 조작하도록 할 수 있습니다. 먼저 저해상도로 테스트하고, 결과가 만족스러우면 제작과 편집을 이어갑니다.
-- **추천 플랫폼:** 샘플과 비슷한 결과를 원한다면 Google Flow를 권장합니다. 처음 제작할 때는 [X 상세 튜토리얼](https://x.com/CrazyKaomei/status/2102311241046008268)을 참고하세요.
+- **제작 과정:** 스토리보드 승인 후 직접 생성하거나, 에이전트가 내장 브라우저로 조작하도록 할 수 있습니다. 먼저 저해상도로 테스트하고, 결과가 만족스러우면 제작과 편집을 이어갑니다. 생성한 클립은 편집에 사용할 영상 소스이므로 완성본의 한 쇼트와 일대일로 대응할 필요는 없습니다. 이야기와 모델의 기능에 맞춰 길이를 정하고, 편집 과정에서 필요한 부분을 잘라 나누거나 이어 붙입니다.
+- **추천 플랫폼:** 샘플과 비슷한 결과를 원한다면 Google Flow를 권장합니다. 처음 제작할 때는 [X 상세 튜토리얼](https://x.com/AveryRunsAI/status/2124444676937621723?a=ONRkcoLggSVni_b78rQ&s=20)을 참고하세요.
 
 <a id="autopilot-start"></a>
 
@@ -375,7 +389,23 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 <a id="a8"></a>
 
-### A8: 곧 공개…
+### A8: 지브리풍
+
+짙푸른 하늘과 바다, 높이 솟은 뭉게구름, 햇볕에 데워진 돌담이 밝은 손그림 세계를 펼쳐 보입니다. 바닷바람이 빨래를 흔들고 길가의 차양을 들추더니, 배달원의 어깨 가방에서 편지 한 통을 날려 버립니다. 이런 일상의 작은 순간에서 모험이 시작됩니다.
+
+- **시각적 특징**: 섬세한 과슈 배경과 선명한 색면, 햇빛이 만드는 또렷한 그림자가 셀 애니메이션처럼 평면적으로 채색한 인물을 돋보이게 합니다. 스틱맨은 단순한 둥근 얼굴에 눈은 점으로, 팔다리는 가는 선으로 그립니다.
+- **추천 소재**: 여행 이야기, 일상의 작은 모험, 일터 이야기, 상상력을 더한 생활 우화.
+
+| 예시 1: 산속 공방 | 예시 2: 해안가의 배달원 |
+|:---:|:---:|
+| <a href="assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · 지브리풍 · 예시 1: 산속 공방" width="360"></a> | <a href="assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 지브리풍 · 예시 2: 해안가의 배달원" width="360"></a> |
+| 넓은 산 풍경 · 바람과 밧줄 당기기 | 손으로 그린 해안 거리 · 자전거와 편지 잡기 |
+
+---
+
+<a id="a9"></a>
+
+### A9: 곧 공개…
 
 새로운 Model Engine 특화 스타일을 준비하고 있습니다. [프로젝트에 Star를 누르고](#road-to-10000-stars--creator-ecosystem) 앞으로의 업데이트를 확인해 주세요!
 
@@ -586,9 +616,39 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 <!-- b7:section:end -->
 
+<!-- b8:section:start -->
 <a id="b8"></a>
 
-### B8: 곧 공개…
+### B8: 그리스 신화
+
+나뭇가지가 황금으로 변하고, 저녁 식사는 위기가 됩니다. 이 화풍은 YouTube [@HeyHistorically](https://www.youtube.com/@HeyHistorically)(**구독자 약 165만 명**)에서 영감을 받았습니다. 신전과 정원, 궁전을 배경으로 신의 힘과 인간의 욕망, 운명의 대가를 눈앞에서 펼쳐지는 이야기로 만듭니다.
+
+- **화면의 특징**: 표정이 풍부한 하얀 얼굴, 개성 뚜렷한 신들의 모습, 선명한 셀 셰이딩 명암으로 깊이 있는 신화 세계를 만듭니다.
+- **이야기를 움직이는 연출**: 캐릭터·소품·배경을 독립 레이어로 나누고, 부분 동작과 공간의 깊이를 드러내는 연출, 목적 있는 카메라 움직임으로 이야기를 이끕니다.
+- **추천 콘텐츠**: 그리스 신화, 전설, 권력·운명·선택을 다루는 짧은 이야기.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">예시 1: 미다스와 황금의 손길</th>
+    <th width="50%" align="center">예시 2: 새벽이 없는 왕국</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="예시 1: 미다스와 황금의 손길" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="예시 2: 새벽이 없는 왕국" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Myrrdin 내레이션 · 만화풍 캐릭터 애니메이션 · 이야기에 맞춘 효과음</td>
+    <td align="center">캐릭터 보이스 · 공간의 깊이를 살린 연출 · 이야기에 맞춘 효과음</td>
+  </tr>
+</table>
+
+<!-- b8:section:end -->
+
+---
+
+<a id="b9"></a>
+
+### B9: 곧 공개…
 
 새로운 Code Engine 스타일과 코드 애니메이션을 준비하고 있습니다. [프로젝트에 Star를 누르고](#road-to-10000-stars--creator-ecosystem) 앞으로의 업데이트를 확인해 주세요!
 

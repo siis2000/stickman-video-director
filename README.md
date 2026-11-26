@@ -10,13 +10,13 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Send your AI agent one message — get back a finished stickman video.**<br>
-Script, voiceover, captions & sound · 14 battle-tested styles · For Claude Code, Codex & more
+Script, voiceover, captions & sound · 16 battle-tested styles · For Claude Code, Codex & more
 
 💬 One message → ✅ Approve script & preview → 🎬 Finished video
 
 **No After Effects. No $50/mo SaaS tax. Ship daily without burnout.**
 
-[Quickstart](#quick-start) · [Showcase](#style-gallery) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)
+[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)
 
 ⭐ *Star the project to catch the next style drop and feature unlocks.*
 
@@ -25,66 +25,66 @@ Script, voiceover, captions & sound · 14 battle-tested styles · For Claude Cod
 <table width="100%">
 <tr>
 <td width="50%" align="center">
-<strong>Classic Black & White</strong><br>
+<b>A1-</b><strong>Classic Black & White</strong><br>
 <a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="Classic black-and-white stickman animation: white lines on black for dynamic explainers" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Minimal Line Art</strong><br>
+<b>B1-</b><strong>Minimal Line Art</strong><br>
 <a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="Minimal hand-drawn stickman video: expressive characters, key text, and subtle animation" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Modern Pop</strong><br>
+<b>A2-</b><strong>Modern Pop</strong><br>
 <a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="Modern pop stickman animation: red-beanie character with tech lighting" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Colorful Hand-Drawn</strong><br>
+<b>B2-</b><strong>Colorful Hand-Drawn</strong><br>
 <a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="Colorful hand-drawn stickman video: a quiet bedroom and a thought drifting along a river" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Prehistoric Cave</strong><br>
+<b>A3-</b><strong>Prehistoric Cave</strong><br>
 <a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="Prehistoric cave stickman animation: short cave stories with a twist" width="90%"></a>
 </td>
 <!-- b3:hero:start -->
 <td width="50%" align="center">
-<strong>Retro TV</strong><br>
+<b>B3-</b><strong>Retro TV</strong><br>
 <a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="retro TV-style fictional 3 AM television mystery with rounded white characters" width="90%"></a>
 </td>
 <!-- b3:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Cozy Storytelling</strong><br>
+<b>A4-</b><strong>Cozy Storytelling</strong><br>
 <a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="Cozy stickman storytelling: colorful everyday scenes and relatable moments" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Survival Thriller</strong><br>
+<b>B4-</b><strong>Survival Thriller</strong><br>
 <a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · Survival Thriller" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Historical Cartoon</strong><br>
+<b>A5-</b><strong>Historical Cartoon</strong><br>
 <a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="Historical stickman cartoon: a samurai story in Edo Japan" width="90%"></a>
 </td>
 <!-- b5:hero:start -->
 <td width="50%" align="center">
-<strong>Avatar Explainer</strong><br>
+<b>B5-</b><strong>Avatar Explainer</strong><br>
 <a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 explainer about asking for help, with a distinctive presenter and expressive stickmen" width="90%"></a>
 </td>
 <!-- b5:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Amber Noir</strong><br>
+<b>A6-</b><strong>Amber Noir</strong><br>
 <a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir stickman animation: an orange-hoodie character in a warm-lit city with deep shadows" width="90%"></a>
 </td>
 <!-- b6:hero:start -->
 <td width="50%" align="center">
-<strong>Meme Story Animation</strong><br>
+<b>B6-</b><strong>Meme Story Animation</strong><br>
 <a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
@@ -92,16 +92,30 @@ Script, voiceover, captions & sound · 14 battle-tested styles · For Claude Cod
 <tr>
 <!-- a7:hero:start -->
 <td width="50%" align="center">
-<strong>Rubber Hose Animation</strong><br>
+<b>A7-</b><strong>Rubber Hose Animation</strong><br>
 <a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Rubber Hose Animation" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
 <td width="50%" align="center">
-<strong>Pixel Theater</strong><br>
+<b>B7-</b><strong>Pixel Theater</strong><br>
 <a href="#b7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · Pixel Theater" width="90%"></a>
 </td>
 <!-- b7:hero:end -->
+</tr>
+<tr>
+<!-- a8:hero:start -->
+<td width="50%" align="center">
+<b>A8-</b><strong>Studio Ghibli</strong><br>
+<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Studio Ghibli" width="90%"></a>
+</td>
+<!-- a8:hero:end -->
+<!-- b8:hero:start -->
+<td width="50%" align="center">
+<b>B8-</b><strong>Greek Mythology</strong><br>
+<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · Greek Mythology" width="90%"></a>
+</td>
+<!-- b8:hero:end -->
 </tr>
 </table>
 
@@ -218,8 +232,8 @@ First, give me a story outline, an audio plan, and a storyboard.
 After I approve them, provide self-contained video generation prompts for each scene.
 ```
 
-- **Production workflow:** After approving the storyboard, you can generate the clips manually or ask your agent to generate them using its browser tools. Start with a low-resolution test. Once you approve the result, your agent can handle the remaining clips and assemble the full video, adding captions and audio as needed.
-- **Recommended platform:** Use Google Flow to get closer to the sample results. For your first video, see the [detailed tutorial on X](https://x.com/CrazyKaomei/status/2102311241046008268).
+- **Production workflow:** After approving the storyboard, you can generate the clips manually or ask your agent to generate them using its browser tools. Start with a low-resolution test. Once you approve the result, your agent can handle the remaining clips and assemble the full video, adding captions and audio as needed. A generated clip is source footage, not necessarily one finished shot. Choose its length to suit the story and the model’s capabilities, then trim, split, and combine clips in the edit.
+- **Recommended platform:** Use Google Flow to get closer to the sample results. For your first video, see the [detailed tutorial on X](https://x.com/AveryRunsAI/status/2124444676937621723?a=ONRkcoLggSVni_b78rQ&s=20).
 
 <a id="autopilot-start"></a>
 
@@ -375,7 +389,23 @@ A fine-line stickman steps into richly drawn vintage scenery, turning everyday m
 
 <a id="a8"></a>
 
-### A8: Coming soon…
+### A8: Studio Ghibli
+
+Deep blue skies and seas, towering clouds, and sun-warmed stone walls set the scene for these hand-painted adventures. A sea breeze ripples the laundry and lifts the awnings. When a letter flies out of a messenger’s satchel, an ordinary ride turns into a little adventure.
+
+- **The look**: Textured gouache backgrounds, rich blocks of color, and crisp shadows frame stick figures drawn in the flat colors of traditional cel animation. Round heads, dot eyes, and thin ink-line limbs keep the figures simple.
+- **Made for**: Travel stories, everyday adventures, stories about working life, and fables with a touch of whimsy.
+
+| Example 1: Mountain Workshop | Example 2: Seaside Messenger |
+|:---:|:---:|
+| <a href="assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · Studio Ghibli · Example 1: Mountain Workshop" width="360"></a> | <a href="assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Studio Ghibli · Example 2: Seaside Messenger" width="360"></a> |
+| Wide mountain views · Wind and rope work | Painted coastal streets · Cycling and catching a letter |
+
+---
+
+<a id="a9"></a>
+
+### A9: Coming soon…
 
 New Model Engine styles are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.
 
@@ -586,9 +616,39 @@ Small pixels, big consequences. A white stick-figure cast turns everyday choices
 
 <!-- b7:section:end -->
 
+<!-- b8:section:start -->
 <a id="b8"></a>
 
-### B8: Coming soon…
+### B8: Greek Mythology
+
+A branch turns to gold, and dinner becomes a crisis. The visual style is inspired by YouTube's [@HeyHistorically](https://www.youtube.com/@HeyHistorically) (**about 1.65M subscribers**). Step into temples, courtyards, and palaces, where divine power, human desire, and the price of fate become stories you can see unfold.
+
+- **Visual identity**: A consistent 2D cartoon cast, painterly settings, and warm golden light. Costumes, architecture, and props bring the world of ancient myth to life.
+- **Story in motion**: Natural touches lead to visible changes and character reactions. Wide shots, close-ups, and small details follow the story as the wonder of divine power gives way to its cost.
+- **Best for**: Greek myths, legends, and short stories about power, fate, and difficult choices.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Example 1: Midas and the Golden Touch</th>
+    <th width="50%" align="center">Example 2: Kingdom Without Dawn</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="Example 1: Midas and the Golden Touch" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="Example 2: Kingdom Without Dawn" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Myrrdin narration · Cartoon character animation · Story-driven SFX</td>
+    <td align="center">Character voices · Depth reveals · Story-driven SFX</td>
+  </tr>
+</table>
+
+<!-- b8:section:end -->
+
+---
+
+<a id="b9"></a>
+
+### B9: Coming soon…
 
 New Code Engine styles and procedural animations are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.
 

@@ -2,6 +2,8 @@
 
 ## Installation handoff and first invocation
 
+**B8 local selection:** when the user names [B8 · 希腊神画风](b8-greek-mythology.md), honor it directly and load its [approved default standard](b8-approved-standard.md) plus bundled drawing/motion references. Do not send the user back to a catalog, ask them to restate the drawing style, or fall back to B1. B8 remains local only and unpublished; its [installed workflow](b8-installed-workflow.md) provides shared `init --style B8`, a dedicated whole-cel renderer, a portable approved replay, drawing prompts and proposal/keypose boards. Author and review story-specific artwork; bundled examples do not approve a new story. Confirm the story/cast/shot proposal, reusing known choices and valid approvals. This does not change any other style.
+
 If installation fails while cloning the repository, follow [installation troubleshooting](installation-troubleshooting.md) before continuing the handoff.
 
 A standalone Skill is loaded when invoked; its files do not provide a universal post-install execution hook. When the assistant performs installation, verify it and then read the installed `SKILL.md` and present the introduction in that same conversation. If the user installed through a terminal or another host, present it on the first invocation. Do not add an npm install hook, background task, second Skill or plugin just to display a welcome. Say "installed" only after installation has actually been verified.
@@ -117,7 +119,7 @@ These are stage handoffs, not per-command logs or recurring reminders. When no u
 
 For sound planning, apply the [independent A audio timeline and listening contract](a-audio-timeline-and-review.md); for joins, apply [action and camera continuity](a-production-and-review.md#action-and-camera-continuity), including insert entry and return.
 
-All A1–A7 styles follow the [shared A workflow](mode-execution-boundaries.md#a-unified-workflow) and [production/review contract](a-production-and-review.md). Use the selected style’s visual, prompt and acceptance rules within that workflow: A6 adds [its production guidance](amber-noir.md), and A7 adds [production](rubber-hose.md), [frozen prompts](a7-prompt-contract.md) and [acceptance](a7-acceptance.md); sample lyrics remain optional. Do not ask users to choose a delivery route upfront or replay the generic welcome after selection.
+All A1–A8 styles follow the [shared A workflow](mode-execution-boundaries.md#a-unified-workflow) and [production/review contract](a-production-and-review.md). Within that workflow, use the selected style's visual, prompt and acceptance rules. A6 has [its own production guidance](amber-noir.md), and A7 has [production](rubber-hose.md), [frozen prompts](a7-prompt-contract.md) and [acceptance](a7-acceptance.md); sample lyrics remain optional. A8 has [character consistency and source-footage checks](a8-production-guide.md). Do not ask users to choose a delivery route upfront or replay the generic welcome after selection.
 
 | Stage | What to explain / next action |
 |---|---|
