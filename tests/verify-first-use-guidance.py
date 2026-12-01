@@ -41,7 +41,8 @@ a_routes = (direction, boundaries, production,
             skill / "references/a7-prompt-contract.md",
             skill / "references/a7-acceptance.md",
             skill / "references/a8-production-guide.md",
-            skill / "references/a8-summer-two-roles-prompts.md")
+            skill / "references/a8-summer-two-roles-prompts.md",
+            skill / "references/a9-voxel-sandbox.md")
 for source in (skill / "SKILL.md", guide, *a_routes):
     assert source.is_file(), f"Missing installed A contract: {source}"
     for target in re.findall(r"\]\(([^)#]+\.(?:md|json))(?:#[^)]*)?\)", source.read_text()):
@@ -51,10 +52,10 @@ for source in (skill / "SKILL.md", guide, *a_routes):
             if linked.suffix == ".json":
                 json.loads(linked.read_text())
 
-# Routing changes must not collapse A1–A8 into one style or import B's renderer.
+# Routing changes must not collapse A1–A9 into one style or import B's renderer.
 for target in ("a1-a5-direction.md", "amber-noir.md", "rubber-hose.md",
                "a7-prompt-contract.md", "a7-acceptance.md",
-               "a8-production-guide.md", "a8-summer-two-roles-prompts.md"):
+               "a8-production-guide.md", "a8-summer-two-roles-prompts.md", "a9-voxel-sandbox.md"):
     assert f"(references/{target})" in entry, f"Missing A style route: {target}"
 for source in (entry, guide_text, direction_text):
     assert "(references/mode-execution-boundaries.md#a-unified-workflow)" in source or \
@@ -83,12 +84,35 @@ for target in ("assets/a7/reference-manifest.json", "assets/a7/validated-workflo
 assert len(entry.encode()) <= 20000, "Keep the new workflow detail in references"
 assert "(references/mode-execution-boundaries.md)" in entry and boundaries.is_file()
 assert "Before planning" in entry
-assert "Published B choices are B1, B2, B3, B4, B5 and B6" in guide_text
+assert "(references/style-selection.md)" in entry
+assert "(style-selection.md)" in guide_text
+picker = (skill / "references/style-selection.md").read_text()
+for engine in ("a", "b"):
+    for language in ("en", "zh-CN"):
+        chart = f"assets/style-previews/{engine}.{language}.jpg"
+        assert f"(../{chart})" in picker, f"Missing style chart route: {chart}"
+        assert (skill / chart).stat().st_size > 0, f"Empty style chart: {chart}"
+choices = re.findall(r"^\| ([AB]\d+)" + r" \| ([^|]+)" * 6 + r" \|$", picker, re.M)
+assert [style for style, *_ in choices] == [
+    *(f"A{i}" for i in range(1, 10)),
+    *(f"B{i}" for i in range(1, 9)),
+]
+for style, english, chinese, *guidance in choices:
+    assert all(field.strip() for field in guidance), style
+    thumbnail = skill / "assets/style-previews" / f"{style.lower()}.jpg"
+    assert thumbnail.is_file() and thumbnail.stat().st_size > 0, style
+    for filename, separator, title in (
+        ("README.en.md", ": ", english),
+        ("README.zh-CN.md", "：", chinese),
+    ):
+        assert f"### {style}{separator}{title.strip()}" in (root / filename).read_text().splitlines(), style
 assert "scripts/character-explainer.mjs" in guide_text
 assert "B1–B4 use the bundled manifest runtime" in guide_text
 assert "not an accepted `style: B4` CLI value" not in guide_text
 assert "B4 and B5 remain local development only" not in guide_text
 assert "Only B1 is currently available" not in guide_text
+assert "B8 remains local only" not in guide_text
+assert "[B8 · 希腊神话风](b8-greek-mythology.md)" in guide_text
 frontmatter = entry.split("---\n", 2)[1]
 name = re.search(r"^name: (.+)$", frontmatter, re.M).group(1)
 description = json.loads(re.search(r"^description: (.+)$", frontmatter, re.M).group(1))
@@ -124,7 +148,7 @@ assert {language: filename for language, filename, _ in catalog_rows} == expecte
 for language, filename, url in catalog_rows:
     assert url == f"https://github.com/kaomei/stickman-video-director/blob/main/{filename}", language
     readme = (root / filename).read_text()
-    for catalog in ("a-styles", "b-styles"):
+    for catalog in ("style-gallery", "a-styles", "b-styles"):
         assert f'<a id="{catalog}"></a>' in readme, (language, catalog)
 for requirement in ("en-GB", "fr-CA", "pt-PT", "Do not use the host locale instead of a clear conversation language",
                     "An explicit request to view a particular README edition", "For an unsupported language",
@@ -160,7 +184,7 @@ assert "稳定男声默认" not in welcome, "Do not misstate A's source-appropri
 a_handoff = section(guide_text, "## A · Model Engine（模型引擎） handoffs")
 stages = re.findall(r"^\| (Brief|Proposal|Prompt package|Optional trial|Full production) \|", a_handoff, re.M)
 assert stages == ["Brief", "Proposal", "Prompt package", "Optional trial", "Full production"]
-for requirement in ("All A1–A8 styles follow", "sample lyrics remain optional",
+for requirement in ("All A1–A9 styles follow", "sample lyrics remain optional",
                     "Do not ask users to choose a delivery route upfront",
                     "Do not round it to a fixed clip multiple",
                     "topic approval is not storyboard approval",
@@ -218,9 +242,16 @@ assert "Google Gemini **Bodi**" in b1 and "Google Gemini **Sadaltager**" in b1
 assert "Voice reference only" in b1 and "rather than requiring Gemini" in b1
 assert "native rate and default treatment" in b1
 assert "showcase voices are references, not mandatory providers or voices" in guide_text
-print("Unified A onboarding, A1–A8 style routes, reference/package integrity and single-Skill identity passed.")
+print("Unified A onboarding, A1–A9 style routes, reference/package integrity and single-Skill identity passed.")
 print("Prompt-only delivery, authorized Flow trial, runtime/edit mapping, recovery and scoped repair guidance passed.")
 print("Optional A references and proactive, non-blocking A5 guidance passed; visual/voice byte protection remains in verify-ab-preservation.py.")
 print("Independent B-style settings, defaults precedence and unchanged demo-voice policy passed.")
 print("Eight-language catalog destinations, shared anchors and English fallback instruction checks passed.")
 print("Static checks only; fresh-host conversational acceptance remains a separate test.")
+
+# Old public names still bypass the picker and route directly to the same IDs.
+for name, current in (
+    ("Character Explainer", "B5 Avatar Explainer"),
+    ("Dynamic Meme Animation", "B6 Meme Story Animation"),
+):
+    assert f"**{name}** as **{current}**" in (skill / "references/style-selection.md").read_text()
