@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Mande uma mensagem para seu agente de IA e receba um vídeo de boneco-palito pronto.**<br>
-Roteiro, locução, legendas e som · 17 estilos testados · Para Claude Code, Codex e mais
+Roteiro, locução, legendas e som · 18 estilos testados · Para Claude Code, Codex e mais
 
 💬 Uma mensagem → ✅ Aprove o roteiro e a prévia → 🎬 Vídeo pronto
 
@@ -124,7 +124,12 @@ Roteiro, locução, legendas e som · 17 estilos testados · Para Claude Code, C
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Sandbox Voxel" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -186,6 +191,10 @@ Ainda não escolheu um estilo? Veja abaixo a apresentação detalhada de cada um
 #### Parceiros de API · [Apoie este projeto ↗](https://telegram.me/CrazyKaomei)
 
 <table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="Logo DeepTime" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>A DeepTime oferece acesso via API por uso aos principais modelos de IA chineses: gere clipes animados e de bonecos palito com Seedance (a partir de US$ 0,028/s em 480p) ou MiniMax H3, além de DeepSeek, GLM, Kimi e Qwen.</p><p>Oferta por tempo limitado: bônus 1:1 em recargas elegíveis — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">ganhe até US$ 15 em créditos de API</a>.</p></td>
+</tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>A SJolt reúne modelos de geração de imagem, vídeo e áudio em uma única API. Compare qualidade e custo no Playground e leve o mesmo fluxo de requisições para seu projeto, sem trocar de ferramentas entre os testes e a integração.</p><p>Acompanhe tarefas assíncronas e pague conforme o uso, com um único saldo para os modelos disponíveis. <a href="https://sjolt.ai/">Explore a SJolt</a> para conhecer os modelos e testar o Playground.</p></td>
@@ -662,9 +671,41 @@ Um galho vira ouro, e o jantar se transforma em uma crise. O estilo visual é in
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: Em breve…
+### B9: Whiteboard Animation
+
+Veja uma ideia tomar forma enquanto é explicada. O estilo visual é inspirado no [@abettermind](https://www.youtube.com/@abettermind) do YouTube (**cerca de 40 mil inscritos**). Personagens, objetos, setas e anotações surgem traço a traço em um diagrama que cresce, com seleções, correções de texto e movimentos fáceis de acompanhar.
+
+- **Identidade visual**: Fundo branco limpo, linhas pretas finas desenhadas à mão, poucas cores de destaque e legendas manuscritas cinza em uma única linha.
+- **Diagramas em movimento**: Novos traços se somam aos anteriores para explicar ações, comparações e relações de causa e efeito. Edições com propósito e uma composição própria para cada formato mantêm a leitura clara.
+- **Ideal para**: Explicações educativas, psicologia e hábitos cotidianos, processos, comparações e conceitos que se beneficiam de uma demonstração visual.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Exemplo 1: Completando a ponte</th>
+    <th width="50%" align="center">Exemplo 2: Um guarda-chuva para dois</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="Exemplo 1: Completando a ponte" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="Exemplo 2: Um guarda-chuva para dois" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Copie a tábua, arraste-a sobre o vão e alinhe a emenda com o pilar.</td>
+    <td align="center">Agrupe as partes do guarda-chuva, mova-o e alargue-o para abrigar os dois amigos.</td>
+  </tr>
+</table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: Em breve…
 
 Novos estilos Code Engine e animações por código estão em preparação. [Dê uma estrela ao projeto](#road-to-10000-stars--creator-ecosystem) e acompanhe as próximas atualizações!
 

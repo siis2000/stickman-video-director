@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>
-台本・音声・字幕・効果音までおまかせ · 実戦検証済みの17画風 · Claude Code・Codex 対応
+台本・音声・字幕・効果音までおまかせ · 実戦検証済みの18画風 · Claude Code・Codex 対応
 
 💬 ひと言送る → ✅ 台本とプレビューを確認 → 🎬 完成動画
 
@@ -124,7 +124,12 @@
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · ボクセルサンドボックス風" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -186,6 +191,10 @@
 #### API パートナー · [このプロジェクトを支援する ↗](https://telegram.me/CrazyKaomei)
 
 <table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 公式ロゴ" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime は中国の主要 AI モデルを従量課金で使える API プラットフォームです。Seedance（480p 約 $0.028/秒〜）や MiniMax H3 でのアニメ・棒人間動画生成に加え、DeepSeek・GLM・Kimi・Qwen なども利用できます。</p><p>期間限定特典：対象チャージで 1:1 の同額クレジットを付与 — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">最大 $15 のボーナス API クレジットを受け取る</a>。</p></td>
+</tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>SJolt は、画像・動画・音声の生成モデルを1つの API で利用できるプラットフォームです。Playground で品質とコストを比較してから、同じリクエストの流れをプロジェクトに組み込めるため、試作から開発へスムーズに移れます。</p><p>非同期タスクの状況確認と従量課金に対応し、対応モデルの利用を共通の残高で管理できます。 <a href="https://sjolt.ai/">SJolt 公式サイト</a> でモデルを探し、Playground を試せます。</p></td>
@@ -662,9 +671,41 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: 近日公開…
+### B9: Whiteboard Animation
+
+説明に合わせて、考えが少しずつ絵になります。画風はYouTubeの[@abettermind](https://www.youtube.com/@abettermind)（**登録者約4万人**）に着想を得ています。棒人間、物、矢印、文字を一筆ずつ描き足し、選択、文字の修正、移動や整列も見せながら、一つの図解を組み立てます。
+
+- **映像の特徴**：すっきりした白地、細い黒の手描き線、控えめな差し色、灰色の手書き風一行字幕。人物と物の筆致をそろえます。
+- **図解の見せ方**：描いた内容を残しながら、動作、比較、因果関係を段階的に説明。編集操作にも意味を持たせ、横・縦それぞれの画面に合わせて構図を設計します。
+- **おすすめの題材**：知識の解説、心理や日常の習慣、手順、比較、絵で示すと理解しやすい概念。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">サンプル 1：橋の残り半分をつなぐ</th>
+    <th width="50%" align="center">サンプル 2：ひとつの傘にふたり</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="サンプル 1：橋の残り半分をつなぐ" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="サンプル 2：ひとつの傘にふたり" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">板をコピーして隙間にドラッグし、継ぎ目を橋脚に合わせる。</td>
+    <td align="center">傘のパーツをグループ化して移動し、ふたりが入れる幅まで広げる。</td>
+  </tr>
+</table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: 近日公開…
 
 新しい Code Engine の画風とコードアニメーションを準備中です。[プロジェクトに Star を付けて](#road-to-10000-stars--creator-ecosystem)、今後の更新をチェックしてください！
 

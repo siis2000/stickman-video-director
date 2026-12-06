@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>
-대본·내레이션·자막·사운드까지 한 번에 · 검증된 17가지 스타일 · Claude Code, Codex 등 지원
+대본·내레이션·자막·사운드까지 한 번에 · 검증된 18가지 스타일 · Claude Code, Codex 등 지원
 
 💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상
 
@@ -124,7 +124,12 @@
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -186,6 +191,10 @@
 #### API 파트너 · [이 프로젝트 후원하기 ↗](https://telegram.me/CrazyKaomei)
 
 <table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 로고" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime은 중국 주요 AI 모델을 종량제로 제공하는 API 플랫폼입니다. Seedance(480p 초당 약 $0.028부터)와 MiniMax H3로 애니메이션·스틱맨 영상을 생성하고, DeepSeek, GLM, Kimi, Qwen 등도 함께 활용할 수 있습니다.</p><p>기간 한정 혜택: 조건 충족 충전 시 1:1 동일 크레딧 지급 — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">최대 $15 보너스 API 크레딧 받기</a>.</p></td>
+</tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>SJolt는 이미지·영상·음성 생성 모델을 하나의 API로 제공합니다. Playground에서 결과의 품질과 비용을 비교한 뒤 같은 요청 흐름을 프로젝트에 연결할 수 있어, 실험에서 개발로 넘어가는 과정이 간편합니다.</p><p>비동기 작업 조회와 사용량 기반 결제를 지원하며, 하나의 잔액으로 지원 모델의 사용을 관리합니다. <a href="https://sjolt.ai/">SJolt 공식 사이트</a> 에서 모델을 살펴보고 Playground를 체험해 보세요.</p></td>
@@ -662,9 +671,41 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: 곧 공개…
+### B9: Whiteboard Animation
+
+설명에 맞춰 생각이 그림으로 완성됩니다. 이 화풍은 YouTube [@abettermind](https://www.youtube.com/@abettermind)(**구독자 약 4만 명**)에서 영감을 받았습니다. 스틱맨, 사물, 화살표와 글자를 한 획씩 더하고, 선택·글자 수정·이동·정렬 과정을 읽기 쉽게 보여 주며 하나의 도해를 만듭니다.
+
+- **화면의 특징**: 깨끗한 흰 바탕, 가는 검은 손그림 선, 절제된 강조색과 회색 손글씨 한 줄 자막. 인물과 사물의 필치를 통일합니다.
+- **도해를 전개하는 방식**: 기존 그림에 새 획을 더해 행동, 비교와 인과관계를 설명합니다. 편집 동작에는 목적을 부여하고 가로·세로 화면마다 구도를 새로 설계합니다.
+- **추천 콘텐츠**: 지식 설명, 심리와 일상 습관, 단계별 절차, 비교, 그림으로 보여 주면 이해하기 쉬운 개념.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">샘플 1: 다리의 나머지 반쪽 잇기</th>
+    <th width="50%" align="center">샘플 2: 우산 하나에 두 사람</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="샘플 1: 다리의 나머지 반쪽 잇기" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="샘플 2: 우산 하나에 두 사람" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">널빤지를 복사해 빈 곳으로 끌고 이음매를 교각에 맞춘다.</td>
+    <td align="center">우산의 각 부분을 묶어 옮긴 뒤 두 친구가 함께 쓸 수 있도록 폭을 넓힌다.</td>
+  </tr>
+</table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: 곧 공개…
 
 새로운 Code Engine 스타일과 코드 애니메이션을 준비하고 있습니다. [프로젝트에 Star를 누르고](#road-to-10000-stars--creator-ecosystem) 앞으로의 업데이트를 확인해 주세요!
 

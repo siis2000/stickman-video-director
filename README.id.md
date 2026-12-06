@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Kirim satu pesan ke agen AI Anda, dapatkan video stickman yang sudah jadi.**<br>
-Naskah, voiceover, subtitle & suara · 17 gaya teruji · Untuk Claude Code, Codex & lainnya
+Naskah, voiceover, subtitle & suara · 18 gaya teruji · Untuk Claude Code, Codex & lainnya
 
 💬 Satu pesan → ✅ Setujui naskah & pratinjau → 🎬 Video jadi
 
@@ -124,7 +124,12 @@ Naskah, voiceover, subtitle & suara · 17 gaya teruji · Untuk Claude Code, Code
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Dunia Sandbox Voxel" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -186,6 +191,10 @@ Belum menentukan gaya? Di bawah ini tersedia penjelasan setiap gaya, topik yang 
 #### Mitra API · [Dukung proyek ini ↗](https://telegram.me/CrazyKaomei)
 
 <table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="Logo DeepTime" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime menyediakan akses API bayar-sesuai-pakai ke model AI terkemuka Tiongkok—buat klip animasi dan stickman dengan Seedance (mulai $0,028/detik di 480p) atau MiniMax H3, plus DeepSeek, GLM, Kimi, dan Qwen.</p><p>Penawaran terbatas: bonus kredit 1:1 untuk isi saldo yang memenuhi syarat — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">dapatkan bonus kredit API hingga $15</a>.</p></td>
+</tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>SJolt menyatukan model pembuat gambar, video, dan audio melalui satu API. Bandingkan kualitas hasil dan biaya di Playground, lalu gunakan alur permintaan yang sama di proyek Anda, tanpa berganti alat dari eksperimen ke integrasi.</p><p>Pantau tugas asinkron dan bayar sesuai penggunaan, dengan satu saldo untuk berbagai model yang didukung. <a href="https://sjolt.ai/">Jelajahi SJolt</a> untuk melihat model dan mencoba Playground.</p></td>
@@ -662,9 +671,41 @@ Sebuah ranting berubah menjadi emas, lalu makan malam berubah menjadi krisis. Ga
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: Segera hadir…
+### B9: Whiteboard Animation
+
+Lihat sebuah gagasan terbentuk sambil dijelaskan. Gaya visualnya terinspirasi dari [@abettermind](https://www.youtube.com/@abettermind) di YouTube (**sekitar 40 ribu subscriber**). Karakter, objek, panah, dan catatan digambar goresan demi goresan menjadi diagram yang terus berkembang, dengan proses memilih, mengubah teks, dan menggeser yang mudah diikuti.
+
+- **Identitas visual**: Latar putih bersih, garis hitam tipis buatan tangan, sedikit warna penekanan, dan takarir abu-abu bergaya tulisan tangan dalam satu baris.
+- **Diagram dalam gerak**: Goresan baru melanjutkan gambar sebelumnya untuk menjelaskan tindakan, perbandingan, dan sebab-akibat. Penyuntingan bermakna serta komposisi asli untuk tiap format menjaga hubungan tetap jelas.
+- **Cocok untuk**: Penjelasan pengetahuan, psikologi dan kebiasaan sehari-hari, langkah kerja, perbandingan, dan konsep yang perlu diperagakan.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Contoh 1: Menyambung Jembatan</th>
+    <th width="50%" align="center">Contoh 2: Satu Payung untuk Berdua</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="Contoh 1: Menyambung Jembatan" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="Contoh 2: Satu Payung untuk Berdua" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Salin papan, seret melintasi celah, lalu sejajarkan sambungannya dengan tiang jembatan.</td>
+    <td align="center">Kelompokkan bagian payung, lalu geser dan lebarkan agar kedua teman bisa berteduh.</td>
+  </tr>
+</table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: Segera hadir…
 
 Gaya Code Engine dan animasi berbasis kode yang baru sedang disiapkan. [Beri Star pada proyek ini](#road-to-10000-stars--creator-ecosystem) untuk mengikuti pembaruan selanjutnya!
 

@@ -10,7 +10,7 @@
 ![MIT Lisansı](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Yapay zekâ ajanınıza tek bir mesaj gönderin, bitmiş çöp adam videonuzu alın.**<br>
-Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 17 stil · Claude Code, Codex ve dahası
+Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 18 stil · Claude Code, Codex ve dahası
 
 💬 Tek mesaj → ✅ Senaryoyu ve önizlemeyi onaylayın → 🎬 Hazır video
 
@@ -124,7 +124,12 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 17 stil · Claude Code, 
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voksel Sandbox" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -186,6 +191,10 @@ Hangi stili seçeceğinize henüz karar vermediniz mi? Aşağıda her stilin ayr
 #### API İş Ortakları · [Bu projeyi destekleyin ↗](https://telegram.me/CrazyKaomei)
 
 <table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime logosu" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime, önde gelen Çin yapay zekâ modellerine kullandıkça öde API erişimi sunar: Seedance (480p saniye başı ~0,028 $’dan başlayan fiyatlarla) veya MiniMax H3 ile animasyon ve çöp adam klipleri üretin; DeepSeek, GLM, Kimi ve Qwen modellerini kullanın.</p><p>Sınırlı süreli fırsat: uygun yüklemelerde 1:1 eşleşen kredi — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">15 $’a kadar bonus API kredisi alın</a>.</p></td>
+</tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>SJolt, görsel, video ve ses üretim modellerini tek bir API üzerinden sunar. Playground’da çıktı kalitesini ve maliyeti karşılaştırın, ardından aynı istek akışını projenize taşıyın; denemeden geliştirmeye geçerken araç değiştirmeniz gerekmez.</p><p>Asenkron görevleri takip edin, kullanım bazında ödeme yapın ve desteklenen modelleri tek bir bakiyeyle yönetin. <a href="https://sjolt.ai/">SJolt’u keşfedin</a> ve modelleri inceleyip Playground’u deneyin.</p></td>
@@ -662,9 +671,41 @@ Bir dal altına dönüşür, akşam yemeği ise bir krize. Görsel stil, YouTube
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: Yakında…
+### B9: Whiteboard Animation
+
+Bir fikrin anlatılırken çizime dönüşmesini izleyin. Görsel stil, YouTube’daki [@abettermind](https://www.youtube.com/@abettermind) kanalından (**yaklaşık 40 bin abone**) ilham alır. Çöp adamlar, nesneler, oklar ve notlar çizgi çizgi büyüyen bir şema kurar; seçimler, yazı düzeltmeleri ve sürükleme işlemleri açıkça görülür.
+
+- **Görsel kimlik**: Temiz beyaz zemin, ince siyah el çizgileri, ölçülü vurgu renkleri ve tek satırlık gri el yazısı altyazılar.
+- **Şemanın gelişimi**: Yeni çizgiler öncekileri tamamlayarak hareketleri, karşılaştırmaları ve neden-sonuç ilişkilerini açıklar. Anlamlı düzenlemeler ve her ekran oranına özel kompozisyon, ilişkileri okunur tutar.
+- **Uygun içerikler**: Bilgilendirici anlatımlar, psikoloji ve günlük alışkanlıklar, süreçler, karşılaştırmalar ve görsel gösterimle açıklanan kavramlar.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Örnek 1: Köprünün Eksik Yarısı</th>
+    <th width="50%" align="center">Örnek 2: İki Kişiye Bir Şemsiye</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="Örnek 1: Köprünün Eksik Yarısı" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="Örnek 2: İki Kişiye Bir Şemsiye" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Tahtayı kopyalayın, boşluğa sürükleyin ve ek yerini köprü ayağıyla hizalayın.</td>
+    <td align="center">Şemsiyenin parçalarını gruplayıp taşıyın, ardından iki arkadaşın da sığması için şemsiyeyi genişletin.</td>
+  </tr>
+</table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: Yakında…
 
 Yeni Code Engine stilleri ve kod tabanlı animasyonlar hazırlanıyor. [Projeye yıldız verin](#road-to-10000-stars--creator-ecosystem) ve gelecek güncellemeleri takip edin!
 

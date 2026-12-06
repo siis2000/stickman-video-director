@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Send your AI agent one message — get back a finished stickman video.**<br>
-Script, voiceover, captions & sound · 17 battle-tested styles · For Claude Code, Codex & more
+Script, voiceover, captions & sound · 18 battle-tested styles · For Claude Code, Codex & more
 
 💬 One message → ✅ Approve script & preview → 🎬 Finished video
 
@@ -124,7 +124,12 @@ Script, voiceover, captions & sound · 17 battle-tested styles · For Claude Cod
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -186,6 +191,10 @@ Still deciding on a style? Below, you’ll find detailed descriptions, suggested
 #### API Partners · [Support this project ↗](https://telegram.me/CrazyKaomei)
 
 <table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime logo" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime offers pay-as-you-go API access to leading Chinese AI models—generate animated and stick-figure clips with Seedance (from $0.028/s at 480p) or MiniMax H3, plus DeepSeek, GLM, Kimi, and Qwen.</p><p>Limited-time offer: 1:1 matching credits on eligible top-ups — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">get up to $15 in bonus API credits</a>.</p></td>
+</tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="Official SJolt logo" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>SJolt brings image, video, and audio generation models together through one API. Compare output quality and cost in the playground, then bring the same request flow into your project—from experimentation to integration, without switching tools.</p><p>Track asynchronous tasks and pay by usage, with one balance across supported models. <a href="https://sjolt.ai/">Explore SJolt</a> to browse models and try the playground.</p></td>
@@ -662,9 +671,41 @@ A branch turns to gold, and dinner becomes a crisis. The visual style is inspire
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: Coming soon…
+### B9: Whiteboard Animation
+
+Watch an idea take shape as it is explained. The visual style is inspired by YouTube's [@abettermind](https://www.youtube.com/@abettermind) (**about 40K subscribers**). Stick figures, objects, arrows, and notes are drawn stroke by stroke into a growing diagram, with readable selections, text edits, and dragging that show how the explanation is built.
+
+- **Visual identity**: A clean white canvas, fine hand-drawn black lines, restrained color accents, and gray handwritten single-line captions. Characters and objects share the same pen treatment.
+- **Diagrams in motion**: New marks build on earlier ones to reveal actions, comparisons, and cause and effect. Meaningful edits and native landscape or portrait composition keep the relationships easy to follow.
+- **Best for**: Knowledge explainers, psychology and everyday habits, processes, comparisons, and ideas that benefit from a visual demonstration.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Example 1: Bridging the Gap</th>
+    <th width="50%" align="center">Example 2: One Umbrella for Two</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="Example 1: Bridging the Gap" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="Example 2: One Umbrella for Two" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Copy a plank, drag it across the gap and align the joint.</td>
+    <td align="center">Group the umbrella, move it and widen it to shelter both friends.</td>
+  </tr>
+</table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: Coming soon…
 
 New Code Engine styles and procedural animations are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.
 

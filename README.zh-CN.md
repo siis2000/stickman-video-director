@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>
-脚本、配音、字幕与音效全包 · 17 款实操验证的画风 · 支持 Claude Code、Codex 等
+脚本、配音、字幕与音效全包 · 18 款实操验证的画风 · 支持 Claude Code、Codex 等
 
 💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片
 
@@ -124,7 +124,12 @@
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>白板图解风</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · 白板图解风" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -186,6 +191,10 @@
 #### API 合作伙伴 · [支持本项目 ↗](https://telegram.me/CrazyKaomei)
 
 <table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime Logo" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime 提供国产主流 AI 模型按量计费 API，支持 Seedance（480p 低至约 $0.028/秒）、MiniMax H3 生成动画与火柴人片段，以及 DeepSeek、GLM、Kimi、Qwen 等模型。</p><p>限时福利：符合条件的充值享 1:1 赠金，<a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">领取最高 $15 API 额度</a>。</p></td>
+</tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt 官方 Logo" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>SJolt 通过一套 API 接入多种图片、视频与音频生成模型。先在 Playground 中比较效果与成本，再将同一套请求流程接入你的项目，减少从试验到开发的切换。</p><p>支持异步任务查询与按用量计费，通过一个余额管理不同模型的使用。前往 <a href="https://sjolt.ai/">SJolt 官网</a>探索模型与在线试用。</p></td>
@@ -662,9 +671,41 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9：待更新…
+### B9：白板图解风
+
+像有人边讲边画，把一个道理逐步解释清楚。画风灵感来自 YouTube [@abettermind](https://www.youtube.com/@abettermind)（**约 4 万订阅者**）。火柴人、物件、箭头与文字逐笔出现，累积成完整的解释图；选中、改字、拖动与对齐的过程清楚可读，让观众看见思路如何建立。
+
+- **画面质感**：干净白底、细黑手绘线条、少量强调色与灰色手写单行字幕，人物和物件保持统一笔触。
+- **图解表现**：新笔迹接续已有内容，逐步建立动作、对比与因果；必要的现场编辑服务理解，横竖版分别原生构图，保住关系与阅读顺序。
+- **适合内容**：知识解释、心理与生活习惯、流程步骤、前后对比，以及适合用画面演示的抽象概念。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">样片 1：补上半座桥</th>
+    <th width="50%" align="center">样片 2：一把伞，两个人</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="样片 1：补上半座桥" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="样片 2：一把伞，两个人" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">复制木板，拖过缺口，把接缝对齐桥墩。</td>
+    <td align="center">组合伞面和伞柄，移动、拉宽雨伞，让两个人都躲进伞下。</td>
+  </tr>
+</table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10：待更新…
 
 新的代码引擎画风与代码动画正在准备中。[为项目点个 Star](#road-to-10000-stars--creator-ecosystem)，关注后续更新。
 
