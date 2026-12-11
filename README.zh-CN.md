@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [**🇨🇳 简中**](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
+[🇺🇸 EN](README.en.md) · [**🇨🇳 简中**](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>
-脚本、配音、字幕与音效全包 · 18 款实操验证的画风 · 支持 Claude Code、Codex 等
+脚本、配音、字幕与音效全包 · 20 款实操验证的画风 · 支持 Claude Code、Codex 等
 
 💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片
 
@@ -131,6 +131,20 @@
 </td>
 <!-- b9:hero:end -->
 </tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>纸艺定格风</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 纸艺定格风" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>生活哲思风</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 生活哲思风" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
+</tr>
 </table>
 
 <a id="creation-modes"></a>
@@ -196,12 +210,8 @@
 <td><p>DeepTime 提供国产主流 AI 模型按量计费 API，支持 Seedance（480p 低至约 $0.028/秒）、MiniMax H3 生成动画与火柴人片段，以及 DeepSeek、GLM、Kimi、Qwen 等模型。</p><p>限时福利：符合条件的充值享 1:1 赠金，<a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">领取最高 $15 API 额度</a>。</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt 官方 Logo" width="64"><br><strong>SJolt</strong></a></td>
-<td><p>SJolt 通过一套 API 接入多种图片、视频与音频生成模型。先在 Playground 中比较效果与成本，再将同一套请求流程接入你的项目，减少从试验到开发的切换。</p><p>支持异步任务查询与按用量计费，通过一个余额管理不同模型的使用。前往 <a href="https://sjolt.ai/">SJolt 官网</a>探索模型与在线试用。</p></td>
-</tr>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/apimart.png" alt="APIMart 项目赞助" width="110"></a></td>
-<td><p>APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过此<a href="https://go.apimart.ai/tw-stickman-video-director">注册链接</a>注册即可开用。</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart 项目赞助" width="110"></a></td>
+<td><p>感谢 APIMart 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.0085/张，1 美元可出图 115+ 张。Nano Banana 2 低至 $0.012/张，1 美元可出图 80+ 张，出图快且长期稳定。</p><p>图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过此<a href="https://go.apimart.ai/tw-stickman-video-director">注册链接</a>注册即可开用。</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
@@ -434,6 +444,22 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 方块沙盒风 · 样片 1：屋顶风车" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风 · 样片 2：蘑菇林点灯" width="360"></a> |
 | 暖色屋顶 · 手摇风车引水浇花 | 发光蘑菇林 · 能量方块点亮小路 |
+
+---
+
+<a id="a10"></a>
+
+### A10：纸艺定格风
+
+圆头火柴人在层层剪贴的手工纸景里活动，像一座能动起来的微缩剧场。纸片的折叠、回弹和展开都有手摆定格的节奏。道具的变化和小人的反应，就能讲清一个俏皮的转折。
+
+- **视觉亮点**：象牙白纸片圆头、纤细的炭黑纸条四肢，搭配看得见的纸纤维、剪边和层叠阴影。
+- **适合内容**：生活小童话、无对白短片，以及由道具互动推动的小喜剧和反转故事。
+
+| 样片 1：他把乌云晾了起来 | 样片 2：雪夜里的飞信 |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · 纸艺定格风 · 样片 1：他把乌云晾了起来"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · 纸艺定格风 · 样片 2：雪夜里的飞信"></a> |
+| 暖色室内 · 夹云落雨，枯花展开 | 雪夜纸景 · 信封折成飞鸟 |
 
 <a id="b-styles"></a>
 
@@ -703,9 +729,33 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10：待更新…
+### B10：生活哲思风
+
+把日常的分心、拖延与选择，演成看得见后果的小故事。深色夜景与暖色生活场景各有氛围，用人物动作、短字幕和声音推进叙事，默认不加旁白，**竖屏效果更好**。
+
+- **画面质感**：圆润、实心白色的无脸人物，置于有层次的二维生活场景；冷色夜景搭配冷白人物与淡青柔光，暖色场景搭配柔白人物与克制暖光。
+- **剧情表现**：自然的握持、放下与反应接续发生，让动作带出后果；短字幕按语义切换并有克制微动画，同步音效、背景乐与环境声配合剧情节奏。
+- **适合内容**：生活习惯、注意力、拖延、个人选择，以及围绕行为与后果展开的短故事。
+
+<table width="100%">
+  <tr><th width="50%">样片 1：深色夜景</th><th width="50%">样片 2：暖色生活</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="样片 1：深色夜景"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="样片 2：暖色生活"></a></td>
+  </tr>
+  <tr><td align="center">冷色光影 · 人物动作叙事 · 氛围配乐</td><td align="center">暖色生活场景 · 字幕微动画 · 同步音效</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11：待更新…
 
 新的代码引擎画风与代码动画正在准备中。[为项目点个 Star](#road-to-10000-stars--creator-ecosystem)，关注后续更新。
 
@@ -826,10 +876,10 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 - [x] **1,000 Stars**：已推出模型引擎 + 5 种核心画风
 - [x] **3,000 Stars**：已推出代码引擎，从脚本到成片自动完成
 - [x] **6,000 Stars**：已上线 10+ 优质新画风
-- [ ] **🔥 10,000 Stars**：
+- [x] **10,000 Stars**：
   - 提供 A/B 模式通用的 1,000+ 条 YouTube 脚本提示词库
   - [B 模式声音素材库](skills/directing-stickman-videos/references/b-audio-library.md)：已上线，含 774 款音效/声音转场、31 首背景乐和 85 条短音乐句，附授权，可直接使用
-- [ ] **20,000 Stars**：
+- [ ] **🔥 20,000 Stars**：
   - 频道自动驾驶——给出你的频道方向，一次生成一周可直接发布的视频，并配好封面和标题
   - 推出 Stickman AI 视频工作台——开源桌面应用：粘贴脚本、选择画风，在可视化时间线上预览和调整每个镜头，然后渲染成片，无需使用终端
   - 更多惊喜，一起期待吧～
@@ -867,6 +917,17 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 - **作品展示**：用这个工具制作了视频？发送作品链接，就有机会在本 README 和官方 YouTube 频道中展示！
 
 🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新教程、视频制作流程、自动化工具与频道增长技巧。**
+
+🧊 **需要三维空间、数据可视化或产品发布短片？** 欢迎体验姊妹开源项目 **[Explainer Video](https://github.com/kaomei/explainer-video)** —— 100 套纯代码 `Three.js` / `WebGL` 动态模板，`$0` API 成本本地渲染（**[60fps 在线画廊 ↗](https://kaomei.github.io/explainer-video/)**）。
+
+| 创作场景 / 付费软件开源平替 | 推荐选择 | 核心原因 |
+| :--- | :--- | :--- |
+| 每月 `$50` 不露脸短视频 SaaS（`Autoshorts`、`InVideo AI`）的免费开源平替 | **本火柴人视频 Skill（`A` + `B`）** | MIT 免费开源，20 款稳定 2D 角色画风、20 秒有声样片确认门禁、内置 890+ 音效与配乐 |
+| 手绘白板动画软件（`VideoScribe`、`Doodly`）的免费开源平替 | **本火柴人视频 Skill（`B9` 白板）** | 纯代码逐笔手绘白板动画，本地 `ffmpeg` 直出高清 MP4（`0` 生图 API 调用） |
+| 3D `Three.js` / `WebGL` 数据视效与一行命令生成仓库发布大片 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | 姊妹 MIT 开源引擎，100 款纯代码 3D 模板、`$0` API 账单（[60fps 在线体验 ↗](https://kaomei.github.io/explainer-video/)） |
+| 程序员从零手写定制 React / 数学几何动画代码 | **Remotion / Manim** | 适合希望全程自行编写组件代码、而非用一句话驱动 Agent 出片的开发场景 |
+
+🔒 **安全边界与 AI 索引**：本地调用 Python、Node.js 与 `ffmpeg` 渲染（零遥测上报）；可选第三方密钥仅从本地环境变量读取（仅在配置后按需访问 `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com`）。AI 检索摘要：**[官方静态概览页 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**。
 
 ## 📄 许可证
 

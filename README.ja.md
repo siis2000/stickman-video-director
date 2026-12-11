@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [**🇯🇵 日本語**](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
+[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [**🇯🇵 日本語**](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>
-台本・音声・字幕・効果音までおまかせ · 実戦検証済みの18画風 · Claude Code・Codex 対応
+台本・音声・字幕・効果音までおまかせ · 実戦検証済みの20画風 · Claude Code・Codex 対応
 
 💬 ひと言送る → ✅ 台本とプレビューを確認 → 🎬 完成動画
 
@@ -131,6 +131,20 @@
 </td>
 <!-- b9:hero:end -->
 </tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>ペーパーストップモーション風</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · ペーパーストップモーション風" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>日常系</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 日常系" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
+</tr>
 </table>
 
 <a id="creation-modes"></a>
@@ -196,12 +210,8 @@
 <td><p>DeepTime は中国の主要 AI モデルを従量課金で使える API プラットフォームです。Seedance（480p 約 $0.028/秒〜）や MiniMax H3 でのアニメ・棒人間動画生成に加え、DeepSeek・GLM・Kimi・Qwen なども利用できます。</p><p>期間限定特典：対象チャージで 1:1 の同額クレジットを付与 — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">最大 $15 のボーナス API クレジットを受け取る</a>。</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
-<td><p>SJolt は、画像・動画・音声の生成モデルを1つの API で利用できるプラットフォームです。Playground で品質とコストを比較してから、同じリクエストの流れをプロジェクトに組み込めるため、試作から開発へスムーズに移れます。</p><p>非同期タスクの状況確認と従量課金に対応し、対応モデルの利用を共通の残高で管理できます。 <a href="https://sjolt.ai/">SJolt 公式サイト</a> でモデルを探し、Playground を試せます。</p></td>
-</tr>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
-<td><p>APIMart は AI 画像・動画生成に特化した低価格 API プラットフォームです。GPT-Image-2 は1枚 $0.006 から、1ドルで160枚以上。画像と動画を共通の非同期 API で処理し、タスクを送信して ID を受け取り、ポーリングまたはコールバックで結果を取得できます。数万枚の一括生成でもタイムアウトせず、モデルを変えてもコードの変更は不要。月額料金なしの従量課金です。 <a href="https://go.apimart.ai/tw-stickman-video-director">登録リンク</a> から登録して利用を始められます。</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
+<td><p>本プロジェクトをスポンサーとしてご支援いただいている APIMart に心より御礼申し上げます！APIMart は AI 画像・動画生成に特化した低価格 API プラットフォームです。GPT-Image-2 は1枚 $0.0085 から（1ドルで115枚以上）、Nano Banana 2 は1枚 $0.012 から（1ドルで80枚以上）利用でき、高速生成と長期的な安定性を兼ね備えています。</p><p>画像と動画を共通の非同期 API で処理し、タスクを送信して ID を受け取り、コールバックで結果を取得できます。数万枚の一括生成でもタイムアウトせず、モデルを変えてもコードの変更は不要。月額料金なしの従量課金です — こちらの<a href="https://go.apimart.ai/tw-stickman-video-director">登録リンク</a>から登録してすぐ利用を始められます。</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
@@ -434,6 +444,22 @@ A1、A2、A3…の順に追加し、各画風に対応するアニメーショ�
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · ボクセルサンドボックス風 · サンプル 1：屋上の風車" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · ボクセルサンドボックス風 · サンプル 2：キノコの森に灯をともす" width="360"></a> |
 | 夕暮れの屋上 · ハンドルを回して花壇に水を送る | 光るキノコの森 · エネルギーブロックで道を照らす |
+
+---
+
+<a id="a10"></a>
+
+### A10：ペーパーストップモーション風
+
+丸い頭の棒人間が、切り紙を重ねて作ったミニチュアの舞台で動きます。紙が折れたり、弾んだり、開いたりするたびに、手で一コマずつ動かしたようなリズムが生まれます。道具の変化と人物の反応が、小さな驚きを伝えます。
+
+- **映像の特徴**：アイボリーの紙でできた丸い頭と、チャコール色の細い紙の手足。紙の繊維や切り口、重なりに落ちる影が見えます。
+- **向いている題材**：日常を描く小さな童話、セリフのない短編、道具とのやり取りから生まれる小さなコメディや意外な展開。
+
+| サンプル 1：雨雲を干してみた | サンプル 2：雪の夜に飛んだ手紙 |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · ペーパーストップモーション風 · サンプル 1：雨雲を干してみた"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · ペーパーストップモーション風 · サンプル 2：雪の夜に飛んだ手紙"></a> |
+| 暖色の室内 · 雨雲がしおれた花に水をやる | 雪の紙の村 · 封筒が折れて鳥になる |
 
 <a id="b-styles"></a>
 
@@ -703,9 +729,33 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: 近日公開…
+### B10：日常系
+
+日常のよそ見や先延ばし、選択を、結果が目に見える短い物語にします。暗い夜景と暖かな生活空間の二つの雰囲気を、人物の動作、短い字幕、音で描きます。標準ではナレーションを加えません。**縦長画面のほうが映えます**。
+
+- **画面の質感**：奥行きのある2Dの生活風景に、丸みのある白い塗りの顔なし人物を配置。寒色の夜景には冷たい白と淡いシアンの光、暖色の場面には柔らかな白と控えめな暖光を合わせます。
+- **物語の動き**：自然なつかみ方、物を置く動作、反応が因果関係を伝えます。意味のまとまりで切り替える短い字幕には控えめで見える微細な動きを加え、同期した効果音、BGM、環境音で展開を支えます。
+- **向いている内容**：生活習慣、注意力、先延ばし、個人の選択と、その結果を描く短編。
+
+<table width="100%">
+  <tr><th width="50%">サンプル1：暗い夜景</th><th width="50%">サンプル2：暖かな日常</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="サンプル1：暗い夜景"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="サンプル2：暖かな日常"></a></td>
+  </tr>
+  <tr><td align="center">寒色の光と影 · 人物の動作で語る物語 · 雰囲気を支える音楽</td><td align="center">暖かな日常風景 · 字幕の微細アニメーション · 同期効果音</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: 近日公開…
 
 新しい Code Engine の画風とコードアニメーションを準備中です。[プロジェクトに Star を付けて](#road-to-10000-stars--creator-ecosystem)、今後の更新をチェックしてください！
 
@@ -826,10 +876,10 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 - [x] **1,000 Stars**：Model Engine + 5つの基本画風を公開
 - [x] **3,000 Stars**：台本から完成動画まで自動で仕上げるCode Engineを公開
 - [x] **6,000 Stars**：高品質な新しい画風を10種類以上公開済み
-- [ ] **🔥 10,000 Stars**：
+- [x] **10,000 Stars**：
   - A/B 両モードで使える1,000本以上のYouTube台本プロンプト集
   - [Bモードのサウンドライブラリ](skills/directing-stickman-videos/references/b-audio-library.md)：公開済み。効果音・トランジション 774 点、BGM 31 曲、短いジングル 85 点を、ライセンス付きですぐに使えます
-- [ ] **20,000 Stars**：
+- [ ] **🔥 20,000 Stars**：
   - Channel Autopilot — チャンネルのジャンルを伝えるだけで、サムネイルとタイトル付きの公開用動画を1週間分まとめて制作
   - Stickman AI Studioを公開 — オープンソースのデスクトップアプリ。台本を貼り付けて画風を選び、ビジュアルタイムラインで各シーンをプレビュー・調整してレンダリング。ターミナル不要
   - これからのサプライズも、一緒に楽しみにしましょう～
@@ -867,6 +917,17 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 - **作品を紹介**：このツールで動画を作りましたか？リンクを送ると、このREADMEや公式YouTubeチャンネルで紹介できます！
 
 🔔 **Xで [@AveryRunsAI](https://x.com/AveryRunsAI) をフォローして、最新のチュートリアル、動画制作フロー、自動化ツール、チャンネル成長のコツをチェック。**
+
+🧊 **2Dキャラクターではなく、3Dワールド・データ可視化・リポジトリ紹介映像が必要ですか？** 姉妹プロジェクト **[Explainer Video](https://github.com/kaomei/explainer-video)** もぜひご覧ください — API費用 `$0` で使える100種類の純コード `Three.js` & `WebGL` テンプレート（**[60fps ライブスタジオ ↗](https://kaomei.github.io/explainer-video/)**）。
+
+| 用途・有料ツールの無料オープンソース代替 | おすすめの選択 | 理由 |
+| :--- | :--- | :--- |
+| 月額 `$50` の顔出しなし動画 SaaS（`Autoshorts`、`InVideo AI`）の無料代替 | **Stickman Video Director（`A` + `B`）** | MIT 無料公開、一貫した20種類の2D画風、20秒の音声付きプレビュー確認、890以上の効果音・BGM同梱 |
+| ホワイトボード動画ソフト（`VideoScribe`、`Doodly`）の無料代替 | **Stickman Video Director（`B9`）** | 純コードによる一筆ずつのホワイトボード描画をローカル `ffmpeg` で MP4 出力（画像 API 呼び出しゼロ） |
+| 3D `Three.js` / `WebGL` データ演出・GitHub リポジトリ紹介動画 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API コスト・100種の純コード 3D スタイルを備えた姉妹 MIT エンジン（[60fps ライブ体験 ↗](https://kaomei.github.io/explainer-video/)） |
+| React / 数式アニメーションを一から手動コーディング | **Remotion / Manim** | AI エージェントへの指示ではなく、全フレームを自分でコード記述したい開発者向け |
+
+🔒 **セキュリティと AI インデックス**：ローカルの Python・Node.js・`ffmpeg` で実行（テレメトリなし）。API キーは環境変数からのみ読み込まれます（設定時のみ `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` に接続）。機械可読サマリー：**[公式 Web 概要 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**。
 
 ## 📄 ライセンス
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [**🇫🇷 FR**](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
+[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [**🇫🇷 FR**](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -10,7 +10,7 @@
 ![Licence MIT](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Un seul message à votre agent IA — et votre vidéo de bonshommes bâtons est prête.**<br>
-Script, voix off, sous-titres et son · 18 styles éprouvés · Pour Claude Code, Codex et plus
+Script, voix off, sous-titres et son · 20 styles éprouvés · Pour Claude Code, Codex et plus
 
 💬 Un message → ✅ Validez le script et l’aperçu → 🎬 Vidéo terminée
 
@@ -131,6 +131,20 @@ Script, voix off, sous-titres et son · 18 styles éprouvés · Pour Claude Code
 </td>
 <!-- b9:hero:end -->
 </tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Animation image par image en papier</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Animation image par image en papier" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Tranches de vie</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Tranches de vie" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
+</tr>
 </table>
 
 <a id="creation-modes"></a>
@@ -196,12 +210,8 @@ Vous hésitez encore sur le style ? Retrouvez ci-dessous une présentation déta
 <td><p>DeepTime offre un accès API à l’usage aux principaux modèles d’IA chinois : générez des clips animés et stickman avec Seedance (dès 0,028 $/s en 480p) ou MiniMax H3, ainsi que DeepSeek, GLM, Kimi et Qwen.</p><p>Offre limitée : crédits doublés (1:1) sur les recharges éligibles — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">obtenez jusqu’à 15 $ de crédits API offerts</a>.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
-<td><p>SJolt réunit des modèles de génération d’images, de vidéos et d’audio dans une seule API. Comparez la qualité et le coût dans le Playground, puis intégrez le même flux de requêtes à votre projet, sans changer d’outils entre expérimentation et développement.</p><p>Suivez les tâches asynchrones et payez à l’usage, avec un solde commun aux modèles pris en charge. <a href="https://sjolt.ai/">Découvrez SJolt</a> pour explorer les modèles et essayer le Playground.</p></td>
-</tr>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
-<td><p>APIMart est une plateforme API à bas prix dédiée à la génération d’images et de vidéos par IA : GPT-Image-2 à partir de 0,006 $ par image, soit plus de 160 images par dollar. Une API asynchrone commune couvre les images et les vidéos : soumettez une tâche, recevez un identifiant, puis récupérez les résultats par interrogation périodique ou callback. Générez des dizaines de milliers d’images par lots sans expiration et changez de modèle sans modifier le code. Paiement à l’usage, sans abonnement mensuel : <a href="https://go.apimart.ai/tw-stickman-video-director">inscrivez-vous ici</a> pour commencer.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
+<td><p>Merci à APIMart de sponsoriser ce projet ! APIMart est une plateforme API à bas prix dédiée à la génération d’images et de vidéos par IA. GPT-Image-2 démarre à 0,0085 $ par image (115+ images par dollar) et Nano Banana 2 démarre à 0,012 $ par image (80+ images par dollar), avec une génération rapide et une stabilité durable.</p><p>Une seule API asynchrone couvre les images et les vidéos : soumettez une tâche, recevez un identifiant et récupérez les résultats par callback. Générez des dizaines de milliers d’images par lots sans expiration et changez de modèle sans modifier le code. Paiement à l’usage, sans abonnement mensuel — inscrivez-vous via ce <a href="https://go.apimart.ai/tw-stickman-video-director">lien d’inscription</a> pour commencer.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
@@ -434,6 +444,22 @@ Un bonhomme à tête cubique court, saute et actionne des mécanismes dans un mo
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Bac à sable voxel · Exemple 1 : Le moulin sur le toit" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Bac à sable voxel · Exemple 2 : Lumière dans le bois aux champignons" width="360"></a> |
 | Toits au coucher du soleil · Une manivelle amène l’eau jusqu’aux fleurs | Champignons lumineux · Un bloc d’énergie éclaire le chemin |
+
+---
+
+<a id="a10"></a>
+
+### A10 : Animation image par image en papier
+
+Un bonhomme à tête ronde évolue dans un théâtre miniature fait de couches de papier découpé. Plis, rebonds et déploiements suivent le rythme d’une animation posée à la main, image par image. Un accessoire se transforme, le personnage réagit et la surprise se joue à l’écran.
+
+- **À l’écran** Une tête ronde en papier ivoire et des membres fins en papier anthracite. Les fibres, les bords découpés et les ombres entre les couches restent visibles.
+- **Idéal pour** : Fables du quotidien, courts métrages sans dialogue, petites comédies et rebondissements déclenchés par un accessoire.
+
+| Exemple 1 : Il a étendu un nuage de pluie | Exemple 2 : La lettre qui s’est envolée |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Animation image par image en papier · Exemple 1 : Il a étendu un nuage de pluie"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Animation image par image en papier · Exemple 2 : La lettre qui s’est envolée"></a> |
+| Intérieur aux tons chauds · Un nuage arrose les fleurs fanées | Village de papier sous la neige · Une enveloppe devient un oiseau |
 
 <a id="b-styles"></a>
 
@@ -703,9 +729,33 @@ Une idée se dessine au fil de l’explication. Le style visuel s’inspire de [
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10 : Bientôt disponible…
+### B10 : Tranches de vie
+
+Les distractions et les choix du quotidien deviennent de courtes histoires aux conséquences visibles. Scènes nocturnes sombres et lieux de vie chaleureux proposent deux ambiances, portées par les gestes, des textes courts et le son. Sans narration par défaut. **Meilleur rendu au format vertical.**
+
+- **Identité visuelle** : Des personnages arrondis, blancs et sans visage dans des décors 2D en plusieurs plans. Les nuits froides associent un blanc froid à un léger halo cyan ; les scènes chaudes, un blanc doux à une lumière chaude discrète.
+- **Récit en mouvement** : Prises, objets déposés et réactions restent naturels et rendent les liens de cause à effet lisibles. Des textes courts, découpés par unités de sens et subtilement animés, accompagnent des bruitages synchronisés, une musique de fond et une ambiance sonore.
+- **Idéal pour** : Les habitudes, l’attention, la procrastination, les choix personnels et leurs conséquences.
+
+<table width="100%">
+  <tr><th width="50%">Exemple 1 : Nuit sombre</th><th width="50%">Exemple 2 : Quotidien chaleureux</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Exemple 1 : Nuit sombre"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Exemple 2 : Quotidien chaleureux"></a></td>
+  </tr>
+  <tr><td align="center">Éclairage aux tons froids · Récit par les gestes · Musique d’ambiance</td><td align="center">Décors chaleureux du quotidien · Sous-titres subtilement animés · Bruitages synchronisés</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11 : Bientôt disponible…
 
 De nouveaux styles Code Engine et de nouvelles animations par code sont en préparation. [Ajoutez une étoile au projet](#road-to-10000-stars--creator-ecosystem) pour suivre les prochaines mises à jour !
 
@@ -826,10 +876,10 @@ Vous n’avez pas besoin d’écrire du code vous-même ni d’acheter un GPU ha
 - [x] **1,000 Stars** : lancement du mode Model Engine + 5 styles visuels de base
 - [x] **3,000 Stars** : lancement du mode Code Engine, du script à la vidéo finale
 - [x] **6,000 Stars** : plus de 10 nouveaux styles visuels de qualité déjà disponibles
-- [ ] **🔥 10,000 Stars** :
+- [x] **10,000 Stars** :
   - Plus de 1,000 prompts de scripts YouTube communs aux modes A et B
   - [Bibliothèque audio B](skills/directing-stickman-videos/references/b-audio-library.md) : déjà disponible — 774 effets et transitions, 31 musiques et 85 jingles courts, avec licences, prêts à l’emploi
-- [ ] **20,000 Stars** :
+- [ ] **🔥 20,000 Stars** :
   - Channel Autopilot — indiquez votre niche et obtenez en une seule fois une semaine de vidéos prêtes à publier, avec miniatures et titres
   - Lancement de Stickman AI Studio — une application de bureau open source : collez un script, choisissez un style, prévisualisez et ajustez chaque scène sur une timeline visuelle, puis lancez le rendu. Aucun terminal nécessaire
   - D’autres surprises nous attendent — découvrons-les ensemble
@@ -867,6 +917,17 @@ Une idée de style ou envie d’être mis à l’honneur ? Rejoignez notre [comm
 - **Présenter votre travail** : vous avez créé une vidéo avec cet outil ? Envoyez votre lien pour la présenter dans ce README et sur notre chaîne YouTube officielle !
 
 🔔 **Suivez [@AveryRunsAI](https://x.com/AveryRunsAI) sur X pour les nouveaux tutoriels, des workflows vidéo, des outils d’automatisation et des conseils pour faire grandir votre chaîne.**
+
+🧊 **Besoin d’univers 3D, de dataviz ou de vidéos de lancement produit plutôt que de personnages 2D ?** Découvrez notre projet frère **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 styles `Three.js` et `WebGL` en pur code à `0 $` de coût d’API (**[Studio live 60fps ↗](https://kaomei.github.io/explainer-video/)**).
+
+| Cas d’usage / Alternative open-source gratuite | Meilleur choix | Pourquoi |
+| :--- | :--- | :--- |
+| Alternative gratuite aux SaaS vidéo sans visage à `50 $/mois` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Licence MIT gratuite, 20 styles 2D cohérents, validation sur aperçu parlé de 20 s, 890+ SFX et musiques inclus |
+| Alternative open-source aux logiciels whiteboard (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animation tableau blanc tracée trait par trait en pur code et rendue localement via `ffmpeg` (`0` appel API image) |
+| Mondes 3D `Three.js` / `WebGL`, data-viz et vidéos de lancement GitHub | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Moteur frère MIT avec 100 styles 3D pur code à `0 $` d’API ([Studio 60fps en direct ↗](https://kaomei.github.io/explainer-video/)) |
+| Coder manuellement des vidéos React / mathématiques de zéro | **Remotion / Manim** | Idéal si vous préférez programmer chaque scène à la main plutôt que de piloter un Agent Skill |
+
+🔒 **Sécurité et index IA** : exécution locale via Python, Node.js et `ffmpeg` (zéro télémétrie) ; les clés API sont lues uniquement depuis les variables d’environnement (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` selon configuration). Résumé lisible par IA : **[Aperçu Web officiel ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
 
 ## 📄 Licence
 

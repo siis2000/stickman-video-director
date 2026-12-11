@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [**🇮🇩 ID**](README.id.md)
+[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [**🇮🇩 ID**](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Kirim satu pesan ke agen AI Anda, dapatkan video stickman yang sudah jadi.**<br>
-Naskah, voiceover, subtitle & suara · 18 gaya teruji · Untuk Claude Code, Codex & lainnya
+Naskah, voiceover, subtitle & suara · 20 gaya teruji · Untuk Claude Code, Codex & lainnya
 
 💬 Satu pesan → ✅ Setujui naskah & pratinjau → 🎬 Video jadi
 
@@ -131,6 +131,20 @@ Naskah, voiceover, subtitle & suara · 18 gaya teruji · Untuk Claude Code, Code
 </td>
 <!-- b9:hero:end -->
 </tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Stop Motion Kertas</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Stop Motion Kertas" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Keseharian</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Keseharian" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
+</tr>
 </table>
 
 <a id="creation-modes"></a>
@@ -196,12 +210,8 @@ Belum menentukan gaya? Di bawah ini tersedia penjelasan setiap gaya, topik yang 
 <td><p>DeepTime menyediakan akses API bayar-sesuai-pakai ke model AI terkemuka Tiongkok—buat klip animasi dan stickman dengan Seedance (mulai $0,028/detik di 480p) atau MiniMax H3, plus DeepSeek, GLM, Kimi, dan Qwen.</p><p>Penawaran terbatas: bonus kredit 1:1 untuk isi saldo yang memenuhi syarat — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">dapatkan bonus kredit API hingga $15</a>.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
-<td><p>SJolt menyatukan model pembuat gambar, video, dan audio melalui satu API. Bandingkan kualitas hasil dan biaya di Playground, lalu gunakan alur permintaan yang sama di proyek Anda, tanpa berganti alat dari eksperimen ke integrasi.</p><p>Pantau tugas asinkron dan bayar sesuai penggunaan, dengan satu saldo untuk berbagai model yang didukung. <a href="https://sjolt.ai/">Jelajahi SJolt</a> untuk melihat model dan mencoba Playground.</p></td>
-</tr>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
-<td><p>APIMart adalah platform API berbiaya rendah untuk pembuatan gambar dan video AI — GPT-Image-2 mulai dari US$0,006 per gambar, lebih dari 160 gambar per dolar. Satu API asinkron mencakup gambar dan video: kirim tugas, dapatkan ID, lalu ambil hasil lewat polling atau callback. Proses puluhan ribu gambar sekaligus tanpa timeout dan ganti model tanpa mengubah kode. Bayar sesuai pemakaian, tanpa biaya bulanan — <a href="https://go.apimart.ai/tw-stickman-video-director">daftar di sini</a> untuk mulai menggunakan.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
+<td><p>Terima kasih kepada APIMart yang telah mensponsori proyek ini! APIMart adalah platform API berbiaya rendah untuk pembuatan gambar dan video AI. GPT-Image-2 mulai dari $0,0085 per gambar (115+ gambar per dolar) dan Nano Banana 2 mulai dari $0,012 per gambar (80+ gambar per dolar), dengan pembuatan cepat dan stabilitas jangka panjang.</p><p>Satu API asinkron mencakup gambar dan video: kirim tugas, dapatkan ID, dan ambil hasil lewat callback. Proses puluhan ribu gambar sekaligus tanpa timeout, dan ganti model tanpa mengubah kode. Bayar sesuai pemakaian, tanpa biaya bulanan — daftar melalui <a href="https://go.apimart.ai/tw-stickman-video-director">tautan pendaftaran</a> ini untuk memulai.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
@@ -434,6 +444,22 @@ Tokoh berkepala kubus berlari, melompat, dan mengoperasikan mekanisme di dunia y
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Dunia Sandbox Voxel · Contoh 1: Kincir Angin di Atap" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Dunia Sandbox Voxel · Contoh 2: Menyalakan Lampu di Hutan Jamur" width="360"></a> |
 | Atap saat senja · Engkol mengalirkan air ke petak bunga | Hutan jamur bercahaya · Blok energi menerangi jalan |
+
+---
+
+<a id="a10"></a>
+
+### A10: Stop Motion Kertas
+
+Tokoh berkepala bulat bergerak di panggung mini yang tersusun dari lapisan potongan kertas. Lipatan, pantulan, dan gerak membuka mengikuti ritme stop motion yang diatur dengan tangan. Perubahan pada benda dan reaksi tokoh menghadirkan kejutan kecil yang jenaka.
+
+- **Ciri visual**: Kepala bundar dari kertas gading dan lengan serta kaki dari potongan kertas arang yang tipis. Serat, tepi potongan, dan bayangan antarlapisan terlihat jelas.
+- **Cocok untuk**: Dongeng sehari-hari, film pendek tanpa dialog, serta komedi dan kejutan cerita yang muncul saat tokoh menggunakan benda.
+
+| Contoh 1: Dia Menjemur Awan Hujan | Contoh 2: Surat yang Terbang |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Stop Motion Kertas · Contoh 1: Dia Menjemur Awan Hujan"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Stop Motion Kertas · Contoh 2: Surat yang Terbang"></a> |
+| Interior kertas bernuansa hangat · Awan menyirami bunga layu | Desa kertas bersalju · Amplop terlipat menjadi burung |
 
 <a id="b-styles"></a>
 
@@ -703,9 +729,33 @@ Lihat sebuah gagasan terbentuk sambil dijelaskan. Gaya visualnya terinspirasi da
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: Segera hadir…
+### B10: Keseharian
+
+Gangguan dan pilihan sehari-hari menjadi cerita pendek dengan konsekuensi yang terlihat. Adegan malam bernuansa gelap dan ruang kehidupan bernuansa hangat menghadirkan dua suasana; gerakan tokoh, teks singkat, dan suara membawa alur cerita. Tanpa narasi secara default. **Hasilnya lebih baik dalam format vertikal.**
+
+- **Ciri visual**: Tokoh putih solid, membulat, dan tanpa wajah dalam lingkungan 2D berlapis. Adegan malam dingin memakai tokoh putih dingin dengan cahaya sian lembut; adegan hangat memakai putih lembut dan cahaya hangat yang tidak berlebihan.
+- **Gerak cerita**: Genggaman, peletakan benda, dan reaksi alami memperjelas sebab-akibat. Teks singkat dipisah berdasarkan makna dengan animasi halus yang terlihat, didukung SFX sinkron, musik latar, dan suara lingkungan.
+- **Cocok untuk**: Kebiasaan sehari-hari, perhatian, penundaan, pilihan pribadi, dan konsekuensinya.
+
+<table width="100%">
+  <tr><th width="50%">Contoh 1: Malam Gelap</th><th width="50%">Contoh 2: Kehidupan Hangat</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Contoh 1: Malam Gelap"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Contoh 2: Kehidupan Hangat"></a></td>
+  </tr>
+  <tr><td align="center">Pencahayaan bernuansa dingin · Cerita melalui gerak tokoh · Musik atmosferis</td><td align="center">Latar keseharian bernuansa hangat · Animasi teks halus · Efek suara sinkron</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: Segera hadir…
 
 Gaya Code Engine dan animasi berbasis kode yang baru sedang disiapkan. [Beri Star pada proyek ini](#road-to-10000-stars--creator-ecosystem) untuk mengikuti pembaruan selanjutnya!
 
@@ -826,10 +876,10 @@ Anda tidak perlu menulis kode sendiri atau membeli GPU kelas atas. Mode A dapat 
 - [x] **1,000 Stars**: Model Engine + 5 gaya visual inti telah dirilis
 - [x] **3,000 Stars**: Code Engine untuk membuat video dari naskah hingga jadi telah dirilis
 - [x] **6,000 Stars**: Lebih dari 10 gaya visual baru berkualitas tinggi telah dirilis
-- [ ] **🔥 10,000 Stars**:
+- [x] **10,000 Stars**:
   - Koleksi 1,000+ prompt naskah YouTube untuk mode A dan B
   - [Pustaka audio B](skills/directing-stickman-videos/references/b-audio-library.md): sudah tersedia — 774 SFX/transisi, 31 musik latar, dan 85 jingle singkat, berlisensi dan siap dipakai
-- [ ] **20,000 Stars**:
+- [ ] **🔥 20,000 Stars**:
   - Channel Autopilot — sebutkan niche channel Anda, lalu dapatkan video siap tayang untuk satu minggu, lengkap dengan thumbnail dan judul, sekaligus
   - Peluncuran Stickman AI Studio — aplikasi desktop open source: tempel naskah, pilih gaya, pratinjau dan sesuaikan setiap adegan di linimasa visual, lalu render. Tanpa terminal
   - Kejutan lainnya menanti — yuk, kita nantikan bersama
@@ -867,6 +917,17 @@ Punya ide gaya atau ingin ditampilkan? Bergabunglah dengan [komunitas Telegram k
 - **Tampilkan karya**: sudah membuat video dengan alat ini? Kirim tautannya untuk ditampilkan di README ini dan channel YouTube resmi kami!
 
 🔔 **Ikuti [@AveryRunsAI](https://x.com/AveryRunsAI) di X untuk tutorial terbaru, alur produksi video, alat otomatisasi, dan tips pertumbuhan channel.**
+
+🧊 **Butuh dunia 3D, visualisasi data, atau video peluncuran produk alih-alih karakter 2D?** Jelajahi proyek saudara kami **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 gaya `Three.js` & `WebGL` murni berbasis kode dengan biaya API `$0` (**[Studio Live 60fps ↗](https://kaomei.github.io/explainer-video/)**).
+
+| Skenario / Alternatif Open-Source Gratis | Pilihan Terbaik | Mengapa |
+| :--- | :--- | :--- |
+| Alternatif gratis untuk SaaS video tanpa wajah `$50/bulan` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Gratis berlisensi MIT, 20 gaya karakter 2D konsisten, pratinjau bersuara 20 detik, 890+ SFX & musik bawaan |
+| Alternatif open-source untuk software whiteboard (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animasi papan tulis goresan demi goresan murni kode yang dirender secara lokal lewat `ffmpeg` (`0` panggilan API gambar) |
+| Dunia 3D `Three.js` / `WebGL`, visualisasi data & video rilis repo GitHub | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Mesin saudara MIT dengan 100 gaya 3D murni kode seharga `$0` API ([Studio 60fps Langsung ↗](https://kaomei.github.io/explainer-video/)) |
+| Menulis animasi React / matematika manual dari nol | **Remotion / Manim** | Cocok bagi engineer yang ingin menulis seluruh kode komponen sendiri daripada memandu Agent Skill |
+
+🔒 **Keamanan & Indeks AI**: Berjalan secara lokal dengan Python, Node.js, dan `ffmpeg` (tanpa telemetri); kunci API hanya dibaca dari variabel lingkungan (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` bila dikonfigurasi). Ringkasan ramah AI: **[Ikhtisar Web Resmi ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
 
 ## 📄 Lisensi
 

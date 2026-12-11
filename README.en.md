@@ -1,6 +1,6 @@
 <div align="center">
 
-[**🇺🇸 EN**](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
+[**🇺🇸 EN**](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Send your AI agent one message — get back a finished stickman video.**<br>
-Script, voiceover, captions & sound · 18 battle-tested styles · For Claude Code, Codex & more
+Script, voiceover, captions & sound · 20 battle-tested styles · For Claude Code, Codex & more
 
 💬 One message → ✅ Approve script & preview → 🎬 Finished video
 
@@ -131,6 +131,20 @@ Script, voiceover, captions & sound · 18 battle-tested styles · For Claude Cod
 </td>
 <!-- b9:hero:end -->
 </tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Paper Stop Motion</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Paper Stop Motion" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Slice of Life</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Slice of Life" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
+</tr>
 </table>
 
 <a id="creation-modes"></a>
@@ -196,12 +210,8 @@ Still deciding on a style? Below, you’ll find detailed descriptions, suggested
 <td><p>DeepTime offers pay-as-you-go API access to leading Chinese AI models—generate animated and stick-figure clips with Seedance (from $0.028/s at 480p) or MiniMax H3, plus DeepSeek, GLM, Kimi, and Qwen.</p><p>Limited-time offer: 1:1 matching credits on eligible top-ups — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">get up to $15 in bonus API credits</a>.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="Official SJolt logo" width="64"><br><strong>SJolt</strong></a></td>
-<td><p>SJolt brings image, video, and audio generation models together through one API. Compare output quality and cost in the playground, then bring the same request flow into your project—from experimentation to integration, without switching tools.</p><p>Track asynchronous tasks and pay by usage, with one balance across supported models. <a href="https://sjolt.ai/">Explore SJolt</a> to browse models and try the playground.</p></td>
-</tr>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/apimart.png" alt="APIMart project sponsor" width="110"></a></td>
-<td><p>APIMart is a low-cost API platform for AI image &amp; video generation — GPT-Image-2 from $0.006/image, 160+ images per dollar. One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts, switch models without changing code. Pay-as-you-go with no monthly fee — <a href="https://go.apimart.ai/tw-stickman-video-director">sign up here</a> to get started.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart project sponsor" width="110"></a></td>
+<td><p>Thanks to APIMart for sponsoring this project! APIMart is a low-cost API platform for AI image and video generation. GPT-Image-2 starts at $0.0085 per image, or 115+ images per dollar. Nano Banana 2 starts at $0.012 per image, or 80+ images per dollar, with fast generation and long-term stability.</p><p>One async API covers both image and video: submit a task, get an ID, and fetch results via callback. Batch tens of thousands of images without timeouts, and switch models without changing code. Pay as you go, with no monthly fee — sign up through this <a href="https://go.apimart.ai/tw-stickman-video-director">registration link</a> to get started.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
@@ -434,6 +444,22 @@ A cube-headed stick figure runs, jumps and operates mechanisms in a world built 
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Voxel Sandbox · Example 1: The Rooftop Windmill" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox · Example 2: Lighting the Mushroom Grove" width="360"></a> |
 | Sunset rooftops · A hand crank brings water to the flowerbed | Glowing mushroom grove · Power block and a trail of light |
+
+---
+
+<a id="a10"></a>
+
+### A10: Paper Stop Motion
+
+A round-headed stick figure moves through a miniature theater built from layers of cut paper. Each fold, bounce, and unfurl has the rhythm of hand-posed stop motion. A prop changes shape, the character reacts, and a small surprise plays out on screen.
+
+- **The look**: An ivory paper head and thin charcoal paper limbs, with visible fibers, cut edges, and shadows between layers.
+- **Made for**: Everyday fables, dialogue-free shorts, and playful twists driven by what a character does with a prop.
+
+| Example 1: He Hung Up the Rain Cloud | Example 2: The Letter That Flew |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Paper Stop Motion · Example 1: He Hung Up the Rain Cloud"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Paper Stop Motion · Example 2: The Letter That Flew"></a> |
+| Warm paper interior · A cloud waters wilted flowers | Snowy paper village · An envelope folds into a bird |
 
 <a id="b-styles"></a>
 
@@ -703,9 +729,33 @@ Watch an idea take shape as it is explained. The visual style is inspired by You
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: Coming soon…
+### B10: Slice of Life
+
+Everyday distractions and choices become small stories with visible consequences. Dark nighttime scenes and warm living spaces offer two moods, with character actions, short captions, and sound carrying the story. No narration by default. **Looks better in portrait.**
+
+- **Visual identity**: Rounded, solid-white faceless figures in layered 2D environments. Cool night scenes pair cold-white figures with a soft cyan glow; warm scenes use soft-white figures and restrained warm light.
+- **Story in motion**: Natural grips, releases, and reactions make cause and effect clear. Short semantic captions include subtle visible animation, while synchronized SFX, background music, and ambience support each story beat.
+- **Best for**: Everyday habits, attention, procrastination, personal choices, and stories about their consequences.
+
+<table width="100%">
+  <tr><th width="50%">Example 1: Dark Night</th><th width="50%">Example 2: Warm Everyday Life</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Example 1: Dark Night"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Example 2: Warm Everyday Life"></a></td>
+  </tr>
+  <tr><td align="center">Cool-toned lighting · Storytelling through character actions · Atmospheric music</td><td align="center">Warm everyday settings · Subtle caption animation · Synced SFX</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: Coming soon…
 
 New Code Engine styles and procedural animations are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.
 
@@ -826,10 +876,10 @@ You don’t need to write code yourself or buy a high-end GPU. In Model Engine (
 - [x] **1,000 Stars**: Model Engine + 5 core visual styles
 - [x] **3,000 Stars**: Code Engine for end-to-end video generation
 - [x] **6,000 Stars**: 10+ high-quality new visual styles
-- [ ] **🔥 10,000 Stars**:
+- [x] **10,000 Stars**:
   - 1,000+ YouTube script prompts shared by modes A and B
   - [B sound library](skills/directing-stickman-videos/references/b-audio-library.md) — already available: 774 sound effects and transitions, 31 music tracks and 85 short musical stingers, licensed and ready to use
-- [ ] **20,000 Stars**:
+- [ ] **🔥 20,000 Stars**:
   - Channel Autopilot — give it your niche and get a week of ready-to-publish videos, with thumbnails and titles, in one run
   - Stickman AI Studio — an open-source desktop app: paste a script, pick a style, preview and tweak every scene on a visual timeline, then render. No terminal needed.
   - More surprises ahead — let’s discover them together
@@ -867,6 +917,17 @@ Got a style idea or want to get featured? Join our [Telegram Community](https://
 - **Get Featured**: Made a video with this tool? Send your link to be showcased in this README and on our official YouTube channel!
 
 🔔 **Follow [@AveryRunsAI](https://x.com/AveryRunsAI) on X for new tutorials, video workflows, automation tools, and channel growth tips.**
+
+🧊 **Need 3D worlds, data visualizations, or repo launch films instead of 2D characters?** Explore our sister project **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 pure-code `Three.js` & `WebGL` styles at `$0` API cost (**[Live 60fps Studio ↗](https://kaomei.github.io/explainer-video/)**).
+
+| Use Case / Paid Tool Alternative | Best Choice | Why |
+| :--- | :--- | :--- |
+| Free open-source alternative to `$50/mo` faceless video SaaS (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | MIT-free, 20 consistent 2D character styles, 20s voiced preview gate, 890+ bundled SFX & music cues |
+| Free open-source alternative to whiteboard software (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Pure-code stroke-by-stroke whiteboard animation rendered locally via `ffmpeg` (`$0` image API calls) |
+| 3D `Three.js` / `WebGL` data worlds & 1-command GitHub repo launch films | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Sister MIT engine with 100 pure-code 3D styles at `$0` API cost ([Live 60fps Studio ↗](https://kaomei.github.io/explainer-video/)) |
+| Hand-coding custom React / math animations from scratch | **Remotion / Manim** | Ideal when engineers prefer writing every scene frame manually instead of prompting an Agent Skill |
+
+🔒 **Security & AI Index**: Runs locally with Python, Node.js, and `ffmpeg` (zero telemetry); optional API keys are read strictly from environment variables (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` only when configured). Machine-readable summary: **[Official Web Overview ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
 
 ## 📄 License
 

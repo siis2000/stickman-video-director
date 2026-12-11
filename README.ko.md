@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [**🇰🇷 한국어**](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
+[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [**🇰🇷 한국어**](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>
-대본·내레이션·자막·사운드까지 한 번에 · 검증된 18가지 스타일 · Claude Code, Codex 등 지원
+대본·내레이션·자막·사운드까지 한 번에 · 검증된 20가지 스타일 · Claude Code, Codex 등 지원
 
 💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상
 
@@ -131,6 +131,20 @@
 </td>
 <!-- b9:hero:end -->
 </tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>종이 스톱모션</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 종이 스톱모션" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>일상풍</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 일상풍" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
+</tr>
 </table>
 
 <a id="creation-modes"></a>
@@ -196,12 +210,8 @@
 <td><p>DeepTime은 중국 주요 AI 모델을 종량제로 제공하는 API 플랫폼입니다. Seedance(480p 초당 약 $0.028부터)와 MiniMax H3로 애니메이션·스틱맨 영상을 생성하고, DeepSeek, GLM, Kimi, Qwen 등도 함께 활용할 수 있습니다.</p><p>기간 한정 혜택: 조건 충족 충전 시 1:1 동일 크레딧 지급 — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">최대 $15 보너스 API 크레딧 받기</a>.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
-<td><p>SJolt는 이미지·영상·음성 생성 모델을 하나의 API로 제공합니다. Playground에서 결과의 품질과 비용을 비교한 뒤 같은 요청 흐름을 프로젝트에 연결할 수 있어, 실험에서 개발로 넘어가는 과정이 간편합니다.</p><p>비동기 작업 조회와 사용량 기반 결제를 지원하며, 하나의 잔액으로 지원 모델의 사용을 관리합니다. <a href="https://sjolt.ai/">SJolt 공식 사이트</a> 에서 모델을 살펴보고 Playground를 체험해 보세요.</p></td>
-</tr>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
-<td><p>APIMart는 AI 이미지·영상 생성에 특화된 저가 API 플랫폼입니다. GPT-Image-2는 장당 $0.006부터, 1달러로 160장 이상 생성할 수 있습니다. 이미지와 영상을 하나의 비동기 API로 처리하며, 작업을 제출해 ID를 받고 폴링이나 콜백으로 결과를 가져옵니다. 수만 장을 일괄 생성해도 타임아웃 없이 처리하고, 모델을 바꿔도 코드를 변경할 필요가 없습니다. 월 요금 없이 사용량만큼 결제합니다. <a href="https://go.apimart.ai/tw-stickman-video-director">가입 링크</a> 에서 등록하고 시작하세요.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
+<td><p>이 프로젝트를 후원해 주신 APIMart에 감사드립니다! APIMart는 AI 이미지·영상 생성에 특화된 저가 API 플랫폼입니다. GPT-Image-2는 장당 $0.0085부터(1달러당 115장 이상), Nano Banana 2는 장당 $0.012부터(1달러당 80장 이상) 제공하며 빠른 생성 속도와 장기적인 안정성을 갖추고 있습니다.</p><p>하나의 비동기 API로 이미지와 영상을 모두 처리하며, 작업을 제출해 ID를 받고 콜백으로 결과를 가져옵니다. 수만 장을 일괄 생성해도 타임아웃이 없고, 모델을 바꿔도 코드를 변경할 필요가 없습니다. 월 요금 없는 종량제 방식 — 이 <a href="https://go.apimart.ai/tw-stickman-video-director">가입 링크</a>를 통해 등록하고 바로 시작하세요.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
@@ -434,6 +444,22 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 복셀 샌드박스 · 샘플 1: 옥상 풍차" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스 · 샘플 2: 버섯 숲에 불을 켜다" width="360"></a> |
 | 노을빛 옥상 · 손잡이를 돌려 화단에 물을 댄다 | 빛나는 버섯 숲 · 에너지 블록이 길을 밝힌다 |
+
+---
+
+<a id="a10"></a>
+
+### A10: 종이 스톱모션
+
+둥근 머리의 스틱맨이 오려낸 종이를 겹쳐 만든 미니어처 무대에서 움직입니다. 종이가 접히고, 튀고, 펼쳐질 때마다 손으로 한 프레임씩 움직이는 스톱모션 특유의 리듬이 느껴집니다. 소품의 변화와 인물의 반응이 장난스러운 반전을 보여줍니다.
+
+- **시각적 특징**: 아이보리색 종이로 만든 둥근 머리와 짙은 회색의 가느다란 종이 팔다리. 종이 섬유와 잘린 가장자리, 겹 사이의 그림자가 선명하게 보입니다.
+- **어울리는 소재**: 일상 동화, 대사 없는 단편, 소품과의 상호작용이 이끄는 짧은 코미디와 반전 이야기.
+
+| 샘플 1: 비구름을 빨랫줄에 걸었다 | 샘플 2: 눈 오는 밤에 날아간 편지 |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · 종이 스톱모션 · 샘플 1: 비구름을 빨랫줄에 걸었다"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · 종이 스톱모션 · 샘플 2: 눈 오는 밤에 날아간 편지"></a> |
+| 따뜻한 실내 · 비구름이 시든 꽃에 물을 준다 | 눈 내린 종이 마을 · 봉투가 접혀 새가 된다 |
 
 <a id="b-styles"></a>
 
@@ -703,9 +729,33 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: 곧 공개…
+### B10: 일상풍
+
+일상의 산만함과 미루기, 선택을 결과가 눈에 보이는 짧은 이야기로 풀어냅니다. 어두운 밤 풍경과 따뜻한 생활 공간이라는 두 분위기에서 인물 동작, 짧은 자막, 소리로 이야기를 전개합니다. 기본적으로 내레이션은 넣지 않습니다. **세로 화면에서 더 돋보입니다**.
+
+- **화면 질감**: 깊이감 있는 2D 생활 공간에 둥글고 흰색으로 채워진 얼굴 없는 인물을 배치합니다. 차가운 밤 장면은 차가운 흰색과 은은한 청록빛을, 따뜻한 장면은 부드러운 흰색과 절제된 따뜻한 빛을 사용합니다.
+- **이야기 표현**: 자연스러운 잡기, 내려놓기, 반응으로 원인과 결과를 전달합니다. 짧은 자막은 의미 단위로 바뀌며 눈에 보이는 미세 애니메이션을 담고, 동기화된 효과음과 배경 음악, 환경음이 장면의 흐름을 돕습니다.
+- **적합한 콘텐츠**: 생활 습관, 주의력, 미루기, 개인의 선택과 그 결과를 다루는 짧은 이야기.
+
+<table width="100%">
+  <tr><th width="50%">샘플 1: 어두운 밤</th><th width="50%">샘플 2: 따뜻한 일상</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="샘플 1: 어두운 밤"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="샘플 2: 따뜻한 일상"></a></td>
+  </tr>
+  <tr><td align="center">차가운 색감의 빛과 그림자 · 인물 동작으로 전하는 이야기 · 분위기 음악</td><td align="center">따뜻한 일상 공간 · 은은한 자막 애니메이션 · 동기화 효과음</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: 곧 공개…
 
 새로운 Code Engine 스타일과 코드 애니메이션을 준비하고 있습니다. [프로젝트에 Star를 누르고](#road-to-10000-stars--creator-ecosystem) 앞으로의 업데이트를 확인해 주세요!
 
@@ -826,10 +876,10 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 - [x] **1,000 Stars**: Model Engine + 5가지 핵심 스타일 출시
 - [x] **3,000 Stars**: 대본부터 완성 영상까지 자동으로 만드는 Code Engine 출시
 - [x] **6,000 Stars**: 10가지 이상의 고품질 신규 스타일 출시 완료
-- [ ] **🔥 10,000 Stars**:
+- [x] **10,000 Stars**:
   - A/B 모드 공용 YouTube 대본 프롬프트 1,000개 이상
   - [B 오디오 라이브러리](skills/directing-stickman-videos/references/b-audio-library.md): 이미 사용 가능. 효과음/전환음 774개, 배경음악 31곡, 짧은 징글 85개를 라이선스와 함께 바로 쓸 수 있습니다
-- [ ] **20,000 Stars**:
+- [ ] **🔥 20,000 Stars**:
   - Channel Autopilot — 채널 주제만 알려 주면 썸네일과 제목까지 갖춘 게시용 영상 일주일 치를 한 번에 제작
   - Stickman AI Studio 출시 — 오픈소스 데스크톱 앱: 대본을 붙여 넣고 스타일을 고른 뒤, 비주얼 타임라인에서 장면마다 미리 보고 조정해 렌더링. 터미널 불필요
   - 더 많은 놀라움, 함께 기대해요~
@@ -867,6 +917,17 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 - **작품 소개**: 이 도구로 영상을 만드셨나요? 링크를 보내 주시면 이 README와 공식 YouTube 채널에서 소개할 수 있습니다!
 
 🔔 **X에서 [@AveryRunsAI](https://x.com/AveryRunsAI)를 팔로우하고 최신 튜토리얼, 영상 제작 워크플로, 자동화 도구, 채널 성장 팁을 확인하세요.**
+
+🧊 **2D 캐릭터 대신 3D 월드, 데이터 시각화, 제품 런칭 영상이 필요하신가요?** 자매 오픈소스 프로젝트 **[Explainer Video](https://github.com/kaomei/explainer-video)**를 확인해 보세요 — API 비용 `$0`으로 렌더링하는 100가지 순수 코드 `Three.js` & `WebGL` 스타일(**[60fps 라이브 스튜디오 ↗](https://kaomei.github.io/explainer-video/)**).
+
+| 제작 목적 / 유료 툴 무료 오픈소스 대안 | 추천 선택 | 핵심 이유 |
+| :--- | :--- | :--- |
+| 월 `$50` 얼굴 없는 영상 SaaS(`Autoshorts`, `InVideo AI`) 무료 오픈소스 대안 | **Stickman Video Director (`A` + `B`)** | MIT 무료 라이선스, 일관된 20가지 2D 캐릭터 화풍, 20초 음성 미리보기 검수, 890개 이상 효과음·배경음 내장 |
+| 화이트보드 애니메이션 소프트웨어(`VideoScribe`, `Doodly`) 무료 대안 | **Stickman Video Director (`B9`)** | 순수 코드로 한 획씩 그리는 화이트보드 영상을 로컬 `ffmpeg`로 MP4 렌더링(이미지 API 호출 0회) |
+| 3D `Three.js` / `WebGL` 데이터 시각화 및 GitHub 저장소 런칭 영상 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API 비용의 100가지 순수 코드 3D 스타일 자매 MIT 엔진([60fps 라이브 스튜디오 ↗](https://kaomei.github.io/explainer-video/)) |
+| React / 수학 애니메이션을 처음부터 직접 코딩 | **Remotion / Manim** | 에이전트 프롬프트 대신 개발자가 직접 모든 씬 코드를 작성할 때 적합 |
+
+🔒 **보안 및 AI 인덱스**: 로컬 Python, Node.js, `ffmpeg` 기반으로 실행되며(텔레메트리 없음), API 키는 환경 변수에서만 읽습니다(설정 시에만 `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` 연결). 기계 판독 요약: **[공식 웹 개요 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
 
 ## 📄 라이선스
 
