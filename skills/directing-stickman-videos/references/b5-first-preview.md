@@ -1,5 +1,11 @@
 # B5 first preview: default execution
 
+开工先读[动作检查 B5](b-action-review.md)。双手通常在画外，口型和眨眼独立驱动。先用空手势表，在确需提示的转折处加一次短手势再收回。不要逐词举手。
+
+Fresh projects remove the sample’s three timed head reactions and its automatic sad expression. Subtle nods follow the active gesture. Author changes of emotion to suit the present story. Inspect face, hand and wrist visibility at the selected framing. For the stock rig, populate `scene/presenter-cues.json` with brief actions on selected words of this recording. Replace sample timings, caption groups and glyph atlas together. For instance, with “tabs” at index 1 in the actual timing file, use `[{"word_index":1,"word":"tabs","meaning":"point toward the tabs","right":[790,651],"rightStyle":"point"}]` in rig coordinates. Coordinates belong to this rig. Adapt to the host. Optional timing fields are `anticipation`, `attack`, `hold` and `release` in seconds. An empty list keeps hands down.
+
+Inspect `presenter_gestures` on the frame and candidate reports. Resolve missed intended cues, unintended raised hands or missing returns on the actual visible rig. For custom rendering or selected frames, check rest → emphasis → return during the same actual preview. A loaded gesture track may have no visible effect. Preserve historical scaffolds for study.
+
 Use this route for an ordinary requested B5 preview, including a 10-second first-install preview. Keep the approved effect standard; keep the acceptance work proportional to the preview.
 
 ## Read the actual reference once
@@ -56,4 +62,4 @@ Strict local repair may reuse individually passed unchanged evidence through `--
 
 ## Official Word-Flash Caption & Presenter Rig (`scripts/b5-caption-rig-kit.mjs`)
 
-- Use `scripts/b5-caption-rig-kit.mjs` for portable B5 rendering: `#EBE7E1` + `0.48` alpha real `assets/b5/example/assets/paper.png` ground (**ZERO `@handle` watermark, ZERO outer grey border container**), `drawOfficialB5Captions` (`Instrument-Sans-1.ttf` 2-line word-flash `#B5AFA7 -> #1E1C1A` + `4px` snap + `#D7372C` red highlight box tied to continuous `WordBoundary` `words.json`), `buildB5MouthVariants` (`16kHz` RMS 3-state mouth sync with `0.0px` head drift), `drawB5PresenterRig` (single-junction `/|\` below-chin curved shoulders exiting off-screen at rest with zero dangling red balls + foreground vector `drawB5CartoonGlove` on raised word-timed gestures), and `drawB5NormalStickman` / `solveB5LimbIK` (`+90°` downward 2-segment bent-elbow left-stage actors), driving `1` crisp slapstick stickman gag per beat directly on the spoken word onset.
+- Use `scripts/b5-caption-rig-kit.mjs` for portable B5 rendering: `#EBE7E1` + `0.48` alpha real `assets/b5/example/assets/paper.png` ground (**ZERO `@handle` watermark, ZERO outer grey border container**), `drawOfficialB5Captions` (`Instrument-Sans-1.ttf` 2-line word-flash `#B5AFA7 -> #1E1C1A` + `4px` snap + `#D7372C` red highlight box tied to verified word timings in `words.json`), `buildB5MouthVariants` (`16kHz` RMS 3-state mouth sync with `0.0px` head drift), `drawB5PresenterRig` (single-junction `/|\` below-chin curved shoulders exiting off-screen at rest with zero dangling red balls + foreground vector `drawB5CartoonGlove` on raised word-timed gestures), and `drawB5NormalStickman` / `solveB5LimbIK` (`+90°` downward 2-segment bent-elbow left-stage actors), driving `1` crisp slapstick stickman gag per beat directly on the spoken word onset.

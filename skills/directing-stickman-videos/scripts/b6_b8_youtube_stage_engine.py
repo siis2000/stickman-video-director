@@ -6,11 +6,11 @@ Implements the empirically verified YouTube replication standards:
    hyperbolic 3D Z-plane accordion virtual camera (`0.95x <-> 2.25x` whip push-ins,
    pull-backs, whip-pans with 180-deg shutter blend) + rotation-safe chin-anchored meme
    heads (drawn ABOVE arms so zero ink lines ever cross faces) + live-scale Sample-1 limbs.
-2. B8 (@HeyHistorically): 1:2.3 pure chalk-white (#F6F1EC) noseless stickman heads +
-   closed conical sleeveless Greek chitons + solid #0F0D0D 2-bone black stick-arms
-   (`0.235 * body_h` overhead reach) & walking/planted stick-legs + bold-outlined #F6F1EC
-   cartoon mitts + `project_bg_px()` 0.0px-slip registration on 2K inked cel stages +
-   3D portal push-through Greek-key bronze double gates & 2D cel-shaded animated fire.
+2. B8 uses only environment, projection and camera helpers for new work.
+   People come from verified whole-pose artwork, including proposal figures.
+   Procedural B8 limb routines are retained for legacy replay only.
+   Register approved actors and props in the same projection space.
+   Animate portal layers, painted clouds, fire and light separately.
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ import zlib
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
-from scipy import ndimage
+
 
 R = Image.Resampling
 B6_INK = (43, 29, 25)
@@ -118,6 +118,7 @@ class StageCamera25D:
 
     def render_bg(self, stage_rgba: Image.Image, base_fit: float = 0.84) -> Image.Image:
         sw, sh = stage_rgba.size
+        self._rendered_bg = (sw, sh, base_fit)
         x0, y0, vw, vh = self._bg_window(sw, sh, base_fit)
         return stage_rgba.transform(
             (self.out_w, self.out_h),
@@ -126,8 +127,19 @@ class StageCamera25D:
             R.BICUBIC,
         )
 
-    def project_bg_px(self, px_2k: float, py_2k: float, sw: int = 2752, sh: int = 1536, base_fit: float = 0.84) -> tuple[float, float, float]:
+    def project_bg_px(self, px_2k: float, py_2k: float, sw=None, sh=None, base_fit=None) -> tuple[float, float, float]:
         """Project a landmark pixel painted inside a 2K background with 0.0px parallax slip."""
+        last = getattr(self, "_rendered_bg", None)
+        if (sw is None) != (sh is None):
+            raise ValueError("Pass both source dimensions or render_bg first")
+        if sw is None:
+            if last is None and self.out_h > self.out_w:
+                raise ValueError("Portrait: render_bg first or pass *plate.size")
+            sw, sh = last[:2] if last else (2752, 1536)
+        if base_fit is None:
+            base_fit = last[2] if last and last[:2] == (sw, sh) else .84
+        if min(sw, sh, base_fit) <= 0:
+            raise ValueError("Expected positive plate dimensions and fit")
         x0, y0, vw, vh = self._bg_window(sw, sh, base_fit)
         return (px_2k - x0) * (self.out_w / vw), (py_2k - y0) * (self.out_h / vh), (sw * base_fit) / vw
 
@@ -138,19 +150,33 @@ def sanitize_cutout_sprite(
     keep_largest_component: bool = True,
     defringe_white: bool = True,
 ) -> Image.Image:
-    """Close small contour gaps, fill interior white-face holes, strip detached squiggles & white rim."""
+    """Preserve negative space. Optional face backing is confined to one closed upper oval."""
     im = path_or_im.convert("RGBA") if isinstance(path_or_im, Image.Image) else Image.open(path_or_im).convert("RGBA")
     arr = np.asarray(im).copy()
     alpha = arr[:, :, 3] > 26
     if not alpha.any():
         return im
-    closed = cv2.morphologyEx(alpha.astype(np.uint8), cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5))) > 0
-    filled = ndimage.binary_fill_holes(closed)
-    holes = filled & (~alpha)
-    if fill_holes_rgb is not None and np.any(holes):
-        arr[holes, 0], arr[holes, 1], arr[holes, 2] = fill_holes_rgb
-        arr[holes, 3] = 255
-        alpha = arr[:, :, 3] > 26
+    if fill_holes_rgb is not None:
+        # Never close open strokes or re-fill a keyed elbow, handle or clothing gap.
+        ys = np.where(alpha)[0]
+        top, height = ys.min(), ys.max() - ys.min() + 1
+        # 4-connected exterior flood, including disjoint open gaps on each edge.
+        # Avoid importing SciPy inside the authored-scene audit scope on ARM.
+        flood = np.pad(alpha.astype(np.uint8), 1)
+        cv2.floodFill(flood, None, (0, 0), 2, flags=4)
+        holes = flood[1:-1, 1:-1] == 0
+        count, labels, stats, _ = cv2.connectedComponentsWithStats(holes.astype(np.uint8), connectivity=4)
+        heads = []
+        for k in range(1, count):
+            x, y, w, h, area = stats[k]
+            if (y-top < height*.16 and y+h-top <= height*.52 and h > height*.16
+                    and .72 <= w/h <= 1.4 and .50 < area/(w*h) < .86):
+                heads.append(k)
+        if len(heads) == 1:
+            face = (labels == heads[0]) & (arr[:, :, 3] < 16)
+            arr[face, :3] = fill_holes_rgb
+            arr[face, 3] = 255
+            alpha = arr[:, :, 3] > 26
 
     if defringe_white:
         eroded = cv2.erode(alpha.astype(np.uint8), np.ones((3, 3), np.uint8), iterations=1) > 0
@@ -159,6 +185,8 @@ def sanitize_cutout_sprite(
         arr[bright_rim, 3] = 0
         alpha = arr[:, :, 3] > 24
 
+    if not alpha.any():
+        return im
     if keep_largest_component:
         num_l, labels, stats, _ = cv2.connectedComponentsWithStats(alpha.astype(np.uint8), connectivity=8)
         if num_l > 2:
@@ -284,7 +312,7 @@ def build_b8_continuous_arm_curve(
     reach: float,
     outward_sign: int,
 ) -> tuple[np.ndarray, tuple[float, float], float]:
-    """B6-inspired C^inf continuous quadratic Bezier arm path for B8 (zero pole flips, zero 90-deg kinks)."""
+    """Legacy replay only. Do not construct new B8 limbs in code."""
     sx, sy = sh
     tx, ty = wr_target
     dx, dy = tx - sx, ty - sy
@@ -315,7 +343,7 @@ def paint_b8_tapered_limb(
     w_end: float,
     ink_rgb: tuple[int, int, int] = (26, 18, 16),
 ) -> None:
-    """3x-supersampled dark espresso-ink (#1A1210) B8 stick-limb tapering naturally into narrow wrist."""
+    """Legacy replay only. Never patch a new B8 character in code."""
     cw, ch = canvas.size
     pad = max(w_start, w_end) * 2.0 + 8
     x0 = max(0, int(math.floor(pts[:, 0].min() - pad)))

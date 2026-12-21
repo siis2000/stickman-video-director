@@ -92,9 +92,9 @@ Before calling a sample complete, verify:
 
 ## Voice and tempo
 
-Resolve voice by explicit user choice → style default → common fallback. **B7 has no fixed narrator yet**; Brian was accepted for this story, not mandated for every B7 story. Use the selected native voice without extra performance/style descriptions by default. Reuse approved complete recordings by fingerprint; do not regenerate them to solve a picture issue.
+Resolve voice by explicit user choice → style default → common fallback. **B7 has no fixed narrator yet**. Brian is the sample voice and a starting point under [B voice recommendations](b-voice-recommendations.md). Use the selected native voice without extra performance/style descriptions by default. Reuse approved complete recordings by fingerprint; do not regenerate them to solve a picture issue.
 
-Use multiple voices only for actual story roles, not to arbitrarily split one narrator. When new casting is needed, follow the common requirement to **Google-search** suitable voices for the genre/role and relevant popular timbres, verify provider/voice availability and audition actual output. Search recommendations are not proof of a voice's suitability or permission for paid generation. Keep B4's fixed Brian/secondary-role tuning scoped to B4.
+Use multiple voices only for actual story roles, not to arbitrarily split one narrator. When new casting is needed, follow the common requirement to **Google-search** suitable voices within the selected catalog for the genre/role and relevant popular timbres, verify provider/voice availability and audition actual output. Search recommendations are not proof of a voice's suitability or permission for paid generation. Keep B4's fixed Brian/secondary-role tuning scoped to B4.
 
 Build the timeline from actual speech and pauses. The accepted example used an explicitly requested **1.1× whole-film speed-up**: pitch-preserving audio plus synchronized picture, captions, SFX and music timings. Treat its brisk feel as a benchmark, not an automatic rate applied to every new recording. Any retime needs project authorization, synchronized affected layers and a new timing/legibility check; do not add unsupported CLI `voice.speed`.
 
@@ -143,7 +143,7 @@ Use the [B7 evidence/review gate](b7-review.md) before claiming a new film is re
 
 ## Default audiovisual completeness
 
-Selecting B7 automatically requires the [B1–B9 final delivery completeness gate](b-delivery-completeness.md) together with the existing B7 style/creative gates. Produce sample-directed captions, causal SFX and suitable background music by default, then verify each in the actual final MP4. Missing components, unchecked review or unavailable tools block a complete/pass claim. Sidecar captions, downloaded audio or successful encoding are insufficient. Keep the approved pixel font, native portrait short-caption rules, causal pixel Foley and reflective ending sound direction. Document explicit user exemptions and narrative local silence under the shared gate; production difficulty is not an exemption.
+Selecting B7 automatically requires the [B1–B10 final delivery completeness gate](b-delivery-completeness.md) together with the existing B7 style/creative gates. Produce sample-directed captions, causal SFX and suitable background music by default, then verify each in the actual final MP4. Missing components, unchecked review or unavailable tools block a complete/pass claim. Sidecar captions, downloaded audio or successful encoding are insufficient. Keep the approved pixel font, native portrait short-caption rules, causal pixel Foley and reflective ending sound direction. Document explicit user exemptions and narrative local silence under the shared gate; production difficulty is not an exemption.
 
 ```sh
 node scripts/b-delivery-completeness.mjs init --style B7 --ratio 16:9 --media /absolute/candidate.mp4 --output /absolute/completeness-review.json

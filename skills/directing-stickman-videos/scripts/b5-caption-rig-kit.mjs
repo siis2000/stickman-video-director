@@ -2,8 +2,11 @@
 // Portable implementation of assets/b5/example/renderer.cjs word-flash captions,
 // 16kHz RMS 3-state mouth sync (0.0px head drift), real paper.png backdrop (zero box/watermark),
 // and black stickman presenter spine + red-mitten gesturing arms.
+import acting from './b-acting.cjs';
 import { execFileSync } from 'node:child_process';
-import { createCanvas } from '@napi-rs/canvas';
+import { fileURLToPath } from 'node:url';
+import {resolveCaptionFont,fontId} from './b-caption-font.mjs';
+import { createCanvas, GlobalFonts, loadImage } from '@napi-rs/canvas';
 import { clamp, lerp } from './b-code-motion-kit.mjs';
 
 const INK = '#1E1C1A';
@@ -19,19 +22,23 @@ function mixHex(c1, c2, u) {
   return `rgb(${Math.round(lerp(p(c1, 1), p(c2, 1), t))},${Math.round(lerp(p(c1, 3), p(c2, 3), t))},${Math.round(lerp(p(c1, 5), p(c2, 5), t))})`;
 }
 
-export function computeSpeechLevels(audioPath, duration, fps = 30) {
+// Supply the actual leading silence in the mix if the voice stem starts at zero.
+export function computeSpeechLevels(audioPath, duration, fps = 30, leadSeconds = 0) {
+  if (![duration,fps,leadSeconds].every(Number.isFinite) || duration<=0 || fps<=0 || leadSeconds<0)
+    throw Error('Invalid B5 voice timing');
   const raw = execFileSync('ffmpeg', [
     '-v', 'error', '-i', audioPath, '-f', 's16le', '-ac', '1', '-ar', '16000', 'pipe:1',
   ]);
   const totalFrames = Math.ceil(duration * fps);
-  const spf = Math.floor(16000 / fps);
+  const offset = Math.round(16000 * leadSeconds);
   const levels = new Float32Array(totalFrames);
   for (let f = 0; f < totalFrames; f++) {
     let sum = 0;
     let count = 0;
-    const s0 = f * spf;
-    for (let i = 0; i < spf && (s0 + i) * 2 + 1 < raw.length; i++) {
-      const v = raw.readInt16LE((s0 + i) * 2) / 32768;
+    const start = Math.round(f * 16000 / fps) - offset;
+    const end = Math.round((f + 1) * 16000 / fps) - offset;
+    for (let i = Math.max(0,start); i < end && i * 2 + 1 < raw.length; i++) {
+      const v = raw.readInt16LE(i * 2) / 32768;
       sum += v * v;
       count++;
     }
@@ -40,18 +47,36 @@ export function computeSpeechLevels(audioPath, duration, fps = 30) {
   return levels;
 }
 
-// Builds clean skin-matched mid & open mouth head variants from one closed-mouth Mei head sprite (0.0px drift).
-export function buildB5MouthVariants(presClosed) {
+// Builds clean skin-matched mid & open mouth head variants from one preloaded closed-mouth head sprite (0.0px drift).
+// Load before entering the synchronous frame loop. Never assume the example face geometry.
+export async function loadB5Host({closed,mid,open,mouth,masked=false}={}) {
+  if (!closed || !!mid!==!!open || (masked && (mouth||open))) throw Error('Provide closed + mouth, three aligned poses, or closed + masked');
+  const poses=await Promise.all((mid?[closed,mid,open]:[closed]).map(uri=>loadImage(uri)));
+  const {width:w,height:h}=poses[0];
+  for(const im of poses){
+    if(!w||!h||im.width!==w||im.height!==h)throw Error('B5 head poses need identical canvases');
+    const c=createCanvas(w,h).getContext('2d');c.drawImage(im,0,0);
+    const pixels=c.getImageData(0,0,w,h).data;
+    if(!pixels.some((v,i)=>i%4===3&&v>100)||!pixels.some((v,i)=>i%4===3&&v<10))
+      throw Error('Use a visible transparent cutout, never an empty head or opaque rectangle');
+  }
+  if(masked||mid)return {closed:poses[0],mid:poses[1]||poses[0],open:poses[2]||poses[0]};
+  if(!mouth||![mouth.x,mouth.y,mouth.width].every(Number.isFinite))throw Error('Measure mouth center x,y and width relative to the actual head canvas, or provide aligned poses');
+  return buildB5MouthVariants(poses[0],mouth);
+}
+export function buildB5MouthVariants(presClosed,anchor) {
   const w = presClosed.width;
   const h = presClosed.height;
+  const mx=w*(anchor?.x??.505),my=h*(anchor?.y??.749), k=(anchor?.width??.12)/.12;
+  if(![mx,my,k].every(Number.isFinite)||k<=0||mx<w*.095*k||mx>=w*(1-.095*k)||my<h*.06*k||my>=h*(1-.06*k))throw Error('B5 mouth outside head canvas');
   const make = (mode) => {
     const c = createCanvas(w, h);
     const ctx = c.getContext('2d');
     ctx.drawImage(presClosed, 0, 0);
-    const px = ctx.getImageData(Math.round(w * 0.505), Math.round(h * 0.705), 1, 1).data;
+    const px = ctx.getImageData(Math.round(mx), Math.round(my-h*.044*k), 1, 1).data;
     const skinColor = px[3] > 200 ? `rgb(${px[0]}, ${px[1]}, ${px[2]})` : '#F7DAC5';
-    const mx = w * 0.505;
-    const my = h * 0.749;
+    if(anchor&&px[3]<=200)throw Error('B5 mouth anchor samples transparency. Supply aligned poses');
+    ctx.translate(mx,my);ctx.scale(k,k);ctx.translate(-mx,-my);
 
     ctx.fillStyle = skinColor;
     ctx.beginPath();
@@ -109,8 +134,10 @@ export function drawB5PaperBackground(ctx, paperTex = null, width = 1920, height
 
 // Official B5 2-line semantic word-flash caption cards aligned to exact words.json timestamps.
 // captionGroups: [{ lines: [[wordIdx, ...], [wordIdx, ...]], key: keywordWordIdx }, ...]
+const b5Faces=new Set();
 export function drawOfficialB5Captions(ctx, t, words, captionGroups, duration, width = 1920) {
-  const s = width / 1920;
+  const portrait=ctx.canvas && ctx.canvas.height>width;
+  const s = width / (portrait?1080:1920);
   const gi = captionGroups.findIndex((g, i) => {
     const gStart = words[g.lines[0][0]]?.start ?? 0;
     const nextIdx = captionGroups[i + 1]?.lines?.[0]?.[0];
@@ -120,27 +147,43 @@ export function drawOfficialB5Captions(ctx, t, words, captionGroups, duration, w
   if (gi < 0) return;
   const grp = captionGroups[gi];
   const cardStart = words[grp.lines[0][0]]?.start ?? 0;
-  const fontSize = Math.round(52 * s);
-  const lineH = 74 * s;
-  const baseY = 175 * s;
-  const rightCenter = 1520 * s;
+  const phrase=words.map(x=>x.word).join('');
+  const font=resolveCaptionFont(fileURLToPath(new URL('../assets/b5/example/assets/fonts/Instrument-Sans-1.ttf',import.meta.url)),phrase,'B5');
+  const family='B5Instrument'+fontId(font).slice(0,12);
+  if(!b5Faces.has(family)){
+    if(!GlobalFonts.registerFromPath(font,family))throw Error('B5 caption font registration failed');
+    b5Faces.add(family);
+  }
+  const fontSize = Math.round(62 * s);
+  const lineH = 80 * s;
+  const baseY = (portrait?275:grp.lines.length===3?205:230)*s;
+  const left = (portrait?74:1212)*s;
 
   ctx.save();
-  ctx.font = `700 ${fontSize}px "InstrumentSans", "NotoSans", sans-serif`;
+  ctx.letterSpacing = (-1.8*s)+'px';
+  ctx.textAlign = 'left';
+  ctx.font = `700 ${fontSize}px "${family}"`;
   ctx.textBaseline = 'middle';
 
   grp.lines.forEach((lineIndices, li) => {
     const cy = baseY + li * lineH;
     const widths = lineIndices.map(wi => ctx.measureText(words[wi]?.word || '').width);
-    const spaceW = 14 * s;
-    const totalW = widths.reduce((a, b) => a + b, 0) + Math.max(0, widths.length - 1) * spaceW;
-    let cx = rightCenter - totalW / 2;
+    const spaceW = lineIndices.some(i=>/[\p{Script=Han}\p{Script=Kana}\p{Script=Hira}]/u.test(words[i]?.word))?0:14*s;
+    // Preserve connected CJK writing. Give only the highlighted word a gutter.
+    const gapAfter = pos => spaceW || (lineIndices[pos]===grp.key || lineIndices[pos+1]===grp.key ? 13*s : 0);
+    const totalW = widths.reduce((a, b) => a + b, 0) + widths.slice(1).reduce((a,_,pos)=>a+gapAfter(pos),0);
+    if (left+totalW+10*s > width-64*s) {
+      ctx.restore();
+      throw Error('B5 caption exceeds card. Regroup at a spoken phrase boundary');
+    }
+    let cx = left;
 
     lineIndices.forEach((wi, pos) => {
       const wObj = words[wi];
-      if (!wObj) return;
+      if (!wObj) throw Error('B5 missing word in caption card');
       const wW = widths[pos];
-      const u = clamp((t - wObj.start) / 0.14);
+      if(t < wObj.start) { cx+=wW+gapAfter(pos); return; }
+      const u = clamp((t - wObj.start) / 0.2);
       const isKey = wi === grp.key;
       const yOff = (1 - easeOutCubic(clamp((t - cardStart) / 0.12))) * 6 * s + (1 - easeOutCubic(u)) * 4 * s;
 
@@ -149,14 +192,17 @@ export function drawOfficialB5Captions(ctx, t, words, captionGroups, duration, w
         ctx.globalAlpha = clamp(u * 1.4);
         ctx.fillStyle = HIGHLIGHT_RED;
         ctx.beginPath();
-        ctx.roundRect(cx - 10 * s, cy + yOff - 32 * s, wW + 20 * s, 64 * s, 4 * s);
+        const m=ctx.measureText(wObj.word);
+        const above=spaceW ? 32*s : Math.max(32*s,m.actualBoundingBoxAscent+6*s);
+        const below=spaceW ? 32*s : Math.max(32*s,m.actualBoundingBoxDescent+6*s);
+        ctx.roundRect(cx - 10 * s, cy + yOff - above, wW + 20 * s, above+below, 4 * s);
         ctx.fill();
         ctx.restore();
       }
 
       ctx.fillStyle = isKey && u > 0.35 ? '#FFFFFF' : mixHex(MUTED_WORD, INK, easeOutCubic(u));
       ctx.fillText(wObj.word, cx, cy + yOff);
-      cx += wW + spaceW;
+      cx += wW + gapAfter(pos);
     });
   });
 
@@ -164,12 +210,12 @@ export function drawOfficialB5Captions(ctx, t, words, captionGroups, duration, w
 }
 
 // Draw authentic B5 cartoon red vector glove (point / palm / fist) matching assets/b5/example/renderer.cjs.
-export function drawB5CartoonGlove(ctx, x, y, rotDeg = 0, scale = 1, style = 'palm') {
+export function drawB5CartoonGlove(ctx, x, y, rotDeg = 0, scale = 1, style = 'palm', color = '#DE4438') {
   ctx.save();
   ctx.translate(x, y);
   ctx.rotate((rotDeg * Math.PI) / 180);
   ctx.scale(scale, scale);
-  ctx.fillStyle = '#DE4438';
+  ctx.fillStyle = color;
   ctx.strokeStyle = INK;
   ctx.lineWidth = 5;
   ctx.lineJoin = 'round';
@@ -498,6 +544,34 @@ export function drawB5NormalStickman(ctx, {
 
 // Renders fixed-origin right-corner Mei presenter (0.0px head drift, RMS 3-state mouth,
 // official /|\ single-junction below-chin curved shoulders, off-screen rest hands, and foreground red gloves on gestures).
+// A neutral source crop must stop above the first branch of the shoulder.
+// Remove only border-connected paper, keeping the interior whites and all face art.
+export function isolatePresenterHead(image,{cropHeight,firstBranch,backgroundTolerance=22}) {
+  if(!Number.isInteger(cropHeight)||!Number.isInteger(firstBranch)||firstBranch<cropHeight||cropHeight<1||firstBranch>image.height)
+    throw Error('Choose a neutral pose and crop above both arm branches');
+  const w=image.width,h=cropHeight,c=createCanvas(w,h),ctx=c.getContext('2d');
+  ctx.drawImage(image,0,0);
+  const rgba=ctx.getImageData(0,0,w,h),d=rgba.data,bg=d.slice(0,4),stack=[],seen=new Uint8Array(w*h);
+  function visit(i){
+    if(seen[i])return;
+    seen[i]=1;
+    if(d[4*i+3]&&(!bg[3]||[0,1,2].some(k=>Math.abs(d[4*i+k]-bg[k])>backgroundTolerance)))return;
+    d[4*i+3]=0;
+    stack.push(i);
+  }
+  for(let x=0;x<w;x++){visit(x);visit(w*(h-1)+x)}
+  for(let y=0;y<h;y++){visit(w*y);visit(w*y+w-1)}
+  while(stack.length){
+    const i=stack.pop();
+    if(i%w)visit(i-1);
+    if(i%w<w-1)visit(i+1);
+    if(i>=w)visit(i-w);
+    if(i<w*(h-1))visit(i+w);
+  }
+  ctx.putImageData(rgba,0,0);
+  return c;
+}
+
 export function drawB5PresenterRig(ctx, t, frameIdx, {
   closed,
   mid,
@@ -509,7 +583,9 @@ export function drawB5PresenterRig(ctx, t, frameIdx, {
   headH: customHeadH,
   headTop: customHeadTop,
   shoulderY: customShoulderY,
+  embeddedArms = [], gloveColor, strokeWidth = 14, pose, blinkHeads, blinking = false,
 }) {
+  acting.armSlots(embeddedArms);
   const s = width / 1920;
   const anchorX = (customAnchorX ?? 1595) * s;
   const headH = (customHeadH ?? 425) * s;
@@ -518,7 +594,11 @@ export function drawB5PresenterRig(ctx, t, frameIdx, {
   const shoulderY = (customShoulderY ?? 957) * s;
 
   const lv = speechLevels ? (speechLevels[Math.min(frameIdx, speechLevels.length - 1)] || 0) : 0;
-  const mouthImg = lv > 0.38 ? open : lv > 0.14 ? mid : closed;
+  const state = lv > 0.38 ? 'open' : lv > 0.14 ? 'mid' : 'closed';
+  const head = {open,mid,closed}[state];
+  const mouthImg = blinking ? blinkHeads?.[state] : head;
+  if (blinking && (!mouthImg || mouthImg.width!==head.width || mouthImg.height!==head.height))
+    throw Error('Match blinking head crops to the current mouth state');
 
   const restPose = {
     left: [anchorX - 98 * s, 1108 * s],
@@ -531,6 +611,7 @@ export function drawB5PresenterRig(ctx, t, frameIdx, {
 
   const gActive = gestures.find(g => t >= g.start && t <= g.end);
   const handPose = (side) => {
+    if(pose) return {x:pose[side][0]*s, y:pose[side][1]*s, rot:pose[side+'Rotation']??0, style:pose[side+'Style']??'palm'};
     const isLeft = side === 'left';
     let hx = restPose[side][0];
     let hy = restPose[side][1];
@@ -556,7 +637,7 @@ export function drawB5PresenterRig(ctx, t, frameIdx, {
   // 1) Slightly curved vertical black spine behind chin & 2) /|\ curved shoulders below chin/hair (zero horizontal T-bar)
   ctx.save();
   ctx.strokeStyle = INK;
-  ctx.lineWidth = 14 * s;
+  ctx.lineWidth = strokeWidth * s;
   ctx.lineCap = 'round';
   ctx.lineJoin = 'round';
 
@@ -594,9 +675,9 @@ export function drawB5PresenterRig(ctx, t, frameIdx, {
 
   // 4) Foreground cartoon red gloves ONLY when raised into frame (zero dangling red balls at rest!)
   if (leftHand.y < 1068 * s) {
-    drawB5CartoonGlove(ctx, leftHand.x, leftHand.y, leftHand.rot, 0.84 * s, leftHand.style);
+    drawB5CartoonGlove(ctx, leftHand.x, leftHand.y, leftHand.rot, 0.84 * s, leftHand.style, gloveColor);
   }
   if (rightHand.y < 1068 * s) {
-    drawB5CartoonGlove(ctx, rightHand.x, rightHand.y, rightHand.rot, 0.84 * s, rightHand.style);
+    drawB5CartoonGlove(ctx, rightHand.x, rightHand.y, rightHand.rot, 0.84 * s, rightHand.style, gloveColor);
   }
 }

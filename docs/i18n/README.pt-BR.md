@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [**🇧🇷 PT-BR**](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
+[🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [**🇧🇷 PT-BR**](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md) · [🇪🇬 العربية](README.ar-EG.md)
 
 # 🎬 Stickman Video Director
 
@@ -16,7 +16,7 @@ Roteiro, locução, legendas e som · 20 estilos testados · Para Claude Code, C
 
 **Chega de sofrer no After Effects. Sem taxa de US$ 50/mês em SaaS. Poste todo dia sem esgotamento.**
 
-[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Comunidade](#community)
+[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Miniaturas](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Comunidade](#community)
 
 *⭐ Deixe uma estrela no projeto para acompanhar os próximos estilos e novidades.*
 
@@ -214,6 +214,10 @@ Ainda não escolheu um estilo? Veja abaixo a apresentação detalhada de cada um
 <td><p>Obrigado à APIMart por patrocinar este projeto! A APIMart é uma plataforma de API de baixo custo para geração de imagens e vídeos com IA. O GPT-Image-2 começa em US$ 0,0085 por imagem (115+ imagens por dólar) e o Nano Banana 2 começa em US$ 0,012 por imagem (80+ imagens por dólar), com geração rápida e estabilidade a longo prazo.</p><p>Uma única API assíncrona atende imagem e vídeo: envie uma tarefa, receba um ID e obtenha os resultados via callback. Gere dezenas de milhares de imagens em lote sem timeouts e troque de modelo sem alterar o código. Pagamento por uso, sem mensalidade — cadastre-se por este <a href="https://go.apimart.ai/tw-stickman-video-director">link de cadastro</a> para começar.</p></td>
 </tr>
 <tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/?r=403259&amp;s=stickman"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@bb67f6a9bffb8868d04c8a8130c9253488cc86a6/assets/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
+<td><p>OpenSpeaker é uma API acessível de locução e áudio com IA multiproveedora feita para criadores e agentes de IA — acesse vozes da ElevenLabs, MiniMax, Fish Audio, Vbee e Edge por uma única API ou servidor MCP (Claude Code / Codex / Cursor), com alinhamento de legendas SRT integrado.</p><p>Pague conforme o uso, sem assinatura mensal — <strong>a partir de $5 para 1,000,000 de créditos</strong>. <a href="https://openspeaker.ai/?r=403259&amp;s=stickman">Começar com OpenSpeaker&nbsp;→</a></p></td>
+</tr>
+<tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
 <td><p>Cenas realistas, apresentadores de IA ou anúncios de produtos? Envie uma referência ou ideia ao Renoise AI: os melhores modelos de vídeo IA em uma única assinatura, com personagens consistentes.</p><p>O Cutting Room edita legendas e som automaticamente em minutos na web, no celular ou no Claude Code / Codex via MCP — vídeo 1080p a partir de US$ 0,033/s.</p><p>🔥 <strong>Plano anual Advanced com 79% OFF por tempo limitado — menos de US$ 1,40/dia e modelos populares ilimitados para novos membros.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">Liberar Ilimitado + 79% OFF&nbsp;→</a></p></td>
 </tr>
@@ -282,13 +286,17 @@ após minha aprovação, conclua automaticamente a preparação dos elementos, a
 
 ### Step 3: Gere a miniatura e os textos de publicação com um único pedido
 
-Quando estiver satisfeito com o vídeo final, continue com o [kit de miniatura e publicação](#thumbnail-publishing-kit). Basta enviar esta frase à IA:
+Depois de aprovar o vídeo, você pode preparar o [kit para YouTube](#thumbnail-publishing-kit). Basta enviar esta mensagem à IA.
 
 ```text
 Gere uma miniatura e os textos de publicação para o vídeo anterior, mantendo o estilo aprovado.
 ```
 
 A IA gera uma miniatura no mesmo estilo, o título do vídeo, a descrição e o texto do comentário fixado, sem trocar de modo nem reconfigurar as ferramentas.
+
+> **B8 × T05 × B7**
+>
+> Mantenha meu vídeo B8 como está. Use a composição T05 e o estilo pixel art B7 apenas na miniatura.
 
 <a id="style-gallery"></a>
 
@@ -762,39 +770,26 @@ Novos estilos Code Engine e animações por código estão em preparação. [Dê
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Kit de thumbnails de alto CTR e publicação
+## 🖼️ Kit para YouTube · Miniaturas, títulos e descrições
 
-**Até um ótimo vídeo precisa conquistar o clique primeiro.** Depois de concluir a animação, prepare no mesmo fluxo thumbnails com o visual certo, títulos de alto CTR e ganchos para engajar o público.
+Escolha um dos **20 modelos de miniatura**. A IA sugere cinco títulos, escreve a descrição do vídeo e cria uma pergunta para você fixar nos comentários e puxar conversa com o público.
 
-Um pacote de finalização integrado para **Model Engine e Code Engine**: gera ganchos visuais alinhados ao personagem e ao estilo aprovados do vídeo, com metadados do YouTube prontos para publicar.
-
-<table width="100%">
-  <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — boneco expressivo desenhado à mão e câmera riscada" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — personagem pré-histórico diante de um enorme obstáculo de pedra" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — samurai em cel shading, rua de Edo e letras serifadas inspiradas em xilogravura" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">Uma pergunta simples e um símbolo claro.</td>
-    <td align="center">Uma história que começa com um obstáculo enorme.</td>
-    <td align="center">Traje de época, cenário e tipografia de destaque.</td>
-  </tr>
-</table>
+A miniatura combina a composição (T) escolhida com o estilo do vídeo. Se preferir, escolha outro estilo (A/B) só para ela.
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — pequeno boneco preto enfrentando uma versão gigante de si mesmo, com um discreto detalhe vermelho" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — personagem de gorro vermelho sobrecarregado por cartões de tarefas em contraste com uma única tarefa clara" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — rolagem no celular de madrugada, luz azul da tela e letras suaves feitas à mão" width="280"></a></td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#pt-BR/T03"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#pt-BR/T05"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#pt-BR/T10"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td align="center">Um conflito contado por uma diferença extrema de escala.</td>
-    <td align="center">Ocupado ou eficaz: dá para entender de relance.</td>
-    <td align="center">Uma cena familiar, luz pintada e letras à mão.</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#pt-BR/T11"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#pt-BR/T15"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#pt-BR/T17"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-*Todos os conceitos de thumbnail seguem princípios comprovados de apresentação no YouTube: contradições visuais marcantes, silhuetas limpas e tipografia legível no celular.*
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#pt-BR"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/browse-pt-BR.svg" width="274" alt="Ver os 20 modelos"></a></p>
 
 ### O que o kit entrega:
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [**🇹🇷 TR**](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
+[🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [**🇹🇷 TR**](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md) · [🇪🇬 العربية](README.ar-EG.md)
 
 # 🎬 Stickman Video Director
 
@@ -16,7 +16,7 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 20 stil · Claude Code, 
 
 **Karmaşık After Effects kurgularına son. Aylık 50$'lık SaaS vergisi yok. Tükenmeden her gün yayınlayın.**
 
-[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)
+[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [Küçük resim](#thumbnail-publishing-kit) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)
 
 *⭐ Yeni stil güncellemelerini ve özellikleri kaçırmamak için projeye Star verin.*
 
@@ -214,6 +214,10 @@ Hangi stili seçeceğinize henüz karar vermediniz mi? Aşağıda her stilin ayr
 <td><p>Bu projeye sponsor olduğu için APIMart’a teşekkürler! APIMart, yapay zekâyla görsel ve video üretimine yönelik düşük maliyetli bir API platformudur. GPT-Image-2 görsel başına 0,0085 $’dan (dolar başına 115+ görsel), Nano Banana 2 ise görsel başına 0,012 $’dan (dolar başına 80+ görsel) başlar; hızlı üretim ve uzun vadeli kararlılık sunar.</p><p>Tek bir asenkron API hem görseli hem videoyu kapsar: görev gönderin, ID alın ve sonuçları callback ile getirin. On binlerce görseli zaman aşımı olmadan toplu üretin ve kodu değiştirmeden model değiştirin. Aylık ücret olmadan kullandıkça ödeyin — başlamak için bu <a href="https://go.apimart.ai/tw-stickman-video-director">kayıt bağlantısı</a> üzerinden kaydolun.</p></td>
 </tr>
 <tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/?r=403259&amp;s=stickman"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@bb67f6a9bffb8868d04c8a8130c9253488cc86a6/assets/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
+<td><p>OpenSpeaker, içerik üreticileri ve yapay zekâ ajanları için geliştirilmiş uygun maliyetli çok sağlayıcılı bir yapay zekâ seslendirme ve ses API’sidir — tek bir birleşik API veya MCP sunucusu (Claude Code / Codex / Cursor) üzerinden ElevenLabs, MiniMax, Fish Audio, Vbee ve Edge seslerine yerleşik SRT altyazı hizalamasıyla erişin.</p><p>Aylık abonelik olmadan kullandıkça ödeyin — <strong>1,000,000 kredi için $5’dan başlayan fiyatlarla</strong>. <a href="https://openspeaker.ai/?r=403259&amp;s=stickman">OpenSpeaker ile Başlayın&nbsp;→</a></p></td>
+</tr>
+<tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
 <td><p>Gerçekçi görüntüler, yapay zekâ sunucular veya ürün reklamları mı lazım? Bir referans ya da fikir bırakın: en iyi yapay zekâ video modelleri tek abonelikte, tutarlı karakterlerle Renoise AI’da.</p><p>Cutting Room altyazı ve sesi web, mobil veya MCP ile Claude Code / Codex üzerinde dakikalar içinde otomatik kurgular — 1080p video saniyesi 0,033 $’dan başlar.</p><p>🔥 <strong>Advanced yıllık planda sınırlı süre %79 indirim — günde 1,40 $’ın altında, yeni üyelere popüler modellerde sınırsız üretim.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">Sınırsız Üretim + %79 İndirimi Aç&nbsp;→</a></p></td>
 </tr>
@@ -282,13 +286,17 @@ onayımdan sonra tüm görsel öğelerin hazırlanmasını, kodlamayı ve yerel 
 
 ### Step 3: Kapak ve yayın metinlerini tek istekle oluşturun
 
-Tamamlanan videodan memnun kaldığınızda [kapak ve yayın paketini](#thumbnail-publishing-kit) hazırlamaya devam edebilirsiniz. AI'a şu cümleyi gönderin:
+Videoyu onayladıktan sonra [YouTube yayın paketini](#thumbnail-publishing-kit) de hazırlayabilirsiniz. Bunun için yapay zekâ asistanınıza şu mesajı gönderin.
 
 ```text
 Az önceki video için, onaylanan görsel stili koruyarak kapak ve yayın metinleri oluştur.
 ```
 
 AI, mod değiştirmeye veya yeniden yapılandırmaya gerek kalmadan stile uygun kapak görselini, video başlığını, açıklamayı ve sabitlenecek yorum metnini tek istekle hazırlar.
+
+> **B8 × T05 × B7**
+>
+> B8 videomu olduğu gibi bırak. Yalnızca küçük resim için T05 kompozisyonunu ve B7 piksel sanatı tarzını kullan.
 
 <a id="style-gallery"></a>
 
@@ -762,39 +770,26 @@ Yeni Code Engine stilleri ve kod tabanlı animasyonlar hazırlanıyor. [Projeye 
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Yüksek Tıklanma Oranlı Küçük Resim ve Yayınlama Kiti
+## 🖼️ YouTube yayın paketi · Küçük resim, başlık ve açıklama
 
-**En iyi video bile önce tıklanmayı hak etmelidir.** Animasyon tamamlandığında aynı iş akışında görsel stile uygun küçük resimler, yüksek tıklanma oranını hedefleyen başlıklar ve izleyici etkileşimi sağlayan kancalar hazırlayın.
+**20 küçük resim şablonu** arasından videonuza en uygun olanı seçin. Yapay zekâ beş başlık önerisi, video açıklaması ve sabitlenmiş yorumda izleyicilere sorabileceğiniz bir soru hazırlar.
 
-Hem **Model Engine hem de Code Engine** için entegre bir son dokunuş paketi: videonuzun onaylanmış karakterine ve görsel stiline uygun görsel kancalar ile yayına hazır YouTube meta verileri üretir.
-
-<table width="100%">
-  <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — etkileyici yüz ifadeli el çizimi çöp adam ve üzeri çizilmiş kamera" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — dev bir taş engelle karşılaşan tarih öncesi karakter" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — cel shading samuray, Edo sokağı ve ahşap baskı esintili serif yazılar" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">Basit bir soru ve tek, net bir simge.</td>
-    <td align="center">Dev bir engelle kurulan hikâye.</td>
-    <td align="center">Dönem kıyafeti, dekor ve başlık tipografisi.</td>
-  </tr>
-</table>
+Seçtiğiniz kompozisyona (T) varsayılan olarak videonun çizim tarzı uygulanır. İsterseniz yalnızca küçük resim için farklı bir tarz (A/B) seçebilirsiniz.
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — devasa benliğiyle yüzleşen minik siyah çöp adam ve ölçülü kırmızı vurgu" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — iş akışı kartları altında kalan kırmızı bereli karaktere karşı tek ve net bir görev" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — gece geç saatte telefon kaydırma, mavi ekran ışığı ve yumuşak el yazısı" width="280"></a></td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#tr/T03"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#tr/T05"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#tr/T10"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td align="center">Aşırı ölçek farkıyla anlatılan tek çatışma.</td>
-    <td align="center">Meşgul mü, verimli mi? Bir bakışta anlaşılır.</td>
-    <td align="center">Tanıdık bir sahne, resimsel ışık ve el yazısı.</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#tr/T11"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#tr/T15"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#tr/T17"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-*Tüm küçük resim konseptleri, YouTube’da kanıtlanmış sunum psikolojisine dayanır: güçlü görsel çelişkiler, net siluetler ve mobilde okunaklı tipografi.*
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#tr"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/browse-tr.svg" width="274" alt="20 şablonun tümünü gör"></a></p>
 
 ### Kitin içeriği:
 
