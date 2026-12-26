@@ -11,7 +11,25 @@ import {canonicalJson} from './canonical-json.mjs';
 import {writeRuntime} from './b-simulation.mjs';
 const [command, ...args] = process.argv.slice(2);
 const option = (flag, fallback) => args.includes(flag) ? args[args.indexOf(flag) + 1] : fallback;
+function captionAlignerStatus() {
+  const python = option('--python', process.env.B6_PYTHON || 'python3');
+  const note = 'Whisper is optional. You can supply already aligned captions.';
+  try {
+    const probe = spawnSync(python, ['-B', path.join(ROOT, 'scripts/align_captions.py'), '--doctor'],
+      {encoding: 'utf8', timeout: 15000, windowsHide: true});
+    if (probe.status === 0) {
+      const {whisper_importable, cached_models} = JSON.parse(probe.stdout.trim().split('\n').at(-1));
+      return {whisper_importable, cached_models, note};
+    }
+  } catch { /* A failed optional probe must not block other workflows. */ }
+  return {whisper_importable: null, cached_models: null, note: 'Python probe unavailable. ' + note};
+}
+
 async function main() {
+  if (option('--style')==='B6' && !option('--example') && option('--engine')!=='legacy' && ['doctor','init'].includes(command)) {
+    const {studio}=await import('./b6-studio.mjs');
+    console.log(JSON.stringify(await studio(command,args,option),null,2));return;
+  }
   if (command==='simulate') {
     const {simulate}=await import('./b-simulation.mjs');
     console.log(JSON.stringify(simulate(args[0],{style:option('--style'),ratio:option('--ratio'),script:option('--script'),request:option('--request')}),null,2));
@@ -19,8 +37,10 @@ async function main() {
   }
   if (command==='caption-check') {
     const {checkCaptions}=await import('./b-caption-check.mjs');
-    console.log(JSON.stringify(checkCaptions({style:option('--style'),ratio:option('--ratio'),media:option('--media'),
-      script:option('--script'),cues:option('--cues'),words:option('--words'),output:option('--output')}),null,2));
+    const check=()=>checkCaptions({style:option('--style'),ratio:option('--ratio'),media:option('--media'),
+      script:option('--script'),cues:option('--cues'),words:option('--words'),output:option('--output')});
+    const result=option('--style')==='B6'?(await import('./b6-studio-profile.mjs')).b6Mode.run(option('--engine'),check):check();
+    console.log(JSON.stringify(result,null,2));
     return;
   }
   if (args[0] && ['review-preview','approve','render','deliver','preview','validate','proposal','keyposes','test-review'].includes(command)) {
@@ -33,6 +53,14 @@ async function main() {
       const p=fs.existsSync(file)?json(file):null;
       if(command==='review-preview' && !['B1','B2','B3','B4'].includes(p?.style))throw Error('Use native checks for this mode');
       testState(dir,p && ['B1','B2','B3','B4','B8'].includes(p.style)?p:null);
+    }
+  }
+  if (args[0] && ['validate','draft','preflight','probe','preview','review-pack','check-review','approve','render'].includes(command)) {
+    const candidate=path.resolve(args[0]);
+    const file=fs.existsSync(candidate)&&fs.statSync(candidate).isDirectory()?path.join(candidate,'project.json'):candidate;
+    if(path.basename(file)==='project.json' && fs.existsSync(file) && json(file).renderer==='b6-studio-62') {
+      const {studio}=await import('./b6-studio.mjs');
+      console.log(JSON.stringify(await studio(command,args,option),null,2));return;
     }
   }
   // B8 owns drawn-cel production; never alias it to the generic still-image painter.
@@ -76,9 +104,9 @@ async function main() {
     for (const flag of ['--style', '--ratio', '--media', '--output', '--beats']) {
       if (args.includes(flag) && (!option(flag) || option(flag).startsWith('--'))) throw Error('Missing value for ' + flag);
     }
-    console.log(JSON.stringify(styleCheck({beats: args.includes('--beats')?option('--beats'):undefined, style: option('--style'), ratio: option('--ratio'), media: option('--media'), output: option('--output')}), null, 2));
+    console.log(JSON.stringify(styleCheck({engine:option('--engine'),beats: args.includes('--beats')?option('--beats'):undefined, style: option('--style'), ratio: option('--ratio'), media: option('--media'), output: option('--output')}), null, 2));
   } else if (command === 'workflow') {
-    console.log(JSON.stringify(installedWorkflow({style: option('--style'), ratio: option('--ratio', '16:9'), project: option('--project')}), null, 2));
+    console.log(JSON.stringify(installedWorkflow({engine:option('--engine'),style: option('--style'), ratio: option('--ratio', '16:9'), project: option('--project')}), null, 2));
   } else if (command === 'doctor') {
     const checks = {node: Number(process.versions.node.split('.')[0]) >= 20};
     for (const [name, exe] of [['ffmpeg', FFMPEG], ['ffprobe', FFPROBE]]) try { run(exe, ['-version']); checks[name] = true; } catch { checks[name] = false; }
@@ -103,13 +131,15 @@ print("ok")`,path.join(ROOT,'scripts')], {encoding: 'utf8'});
       const {checkPack} = await import('./b6-dynamic-meme.mjs');
       try { checks.b6_complete_pack = checkPack().ok; } catch { checks.b6_complete_pack = false; }
     }
-    console.log(JSON.stringify({checks, ...(!checks.canvas || !checks.sharp ? {setup: 'From this Skill directory with Node 20+ run npm ci --prefer-offline --no-audit, then repeat doctor. Installation may need network access.'} : {}), gemini_key_present: Boolean(process.env.GEMINI_API_KEY), network_checked: false, note: 'Key presence is not quota/billing verification'}, null, 2));
+    console.log(JSON.stringify({checks, ...(!checks.canvas || !checks.sharp ? {setup: 'From this Skill directory with Node 20+ run npm ci --prefer-offline --no-audit, then repeat doctor. Installation may need network access.'} : {}),
+      caption_aligner: captionAlignerStatus(), gemini_key_present: Boolean(process.env.GEMINI_API_KEY),
+      network_checked: false, note: 'Key presence is not quota/billing verification'}, null, 2));
     if (Object.values(checks).some(v => !v)) process.exitCode = 1;
   } else if (command === 'probe') console.log(JSON.stringify(probe(path.resolve(args[0])), null, 2));
   else if (command === 'init') {
     if (!args[0]) throw new Error('Project directory required');
     const style = option('--style', 'B1');
-    if (style === 'B6') { const {initB6} = await import('./b6-dynamic-meme.mjs'); const result = initB6(args[0], option('--ratio'), option('--example')); if(!option('--example'))writeRuntime(args[0]); console.log(JSON.stringify({...result, next_workflow: workflowHint(style, option('--ratio'))})); return; }
+    if (style === 'B6') { const {initB6} = await import('./b6-dynamic-meme.mjs'); const result = initB6(args[0], option('--ratio'), option('--example')); if(!option('--example'))writeRuntime(args[0]); const hint=workflowHint(style,option('--ratio')); for(const cmd of hint.commands)cmd.push('--engine','legacy'); console.log(JSON.stringify({...result,next_workflow:hint})); return; }
     if (style === 'B5') {
       if (args.includes('--ratio')) throw new Error('B5 init has no ratio conversion; author native scene/config.json and scene code, then use workflow --style B5 --ratio 16:9 or 9:16');
       const {initB5} = await import('./character-explainer.mjs');
