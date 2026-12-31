@@ -56,7 +56,7 @@ node scripts/autopilot.mjs workflow --style B6 --ratio 16:9 --project DIR
 node scripts/autopilot.mjs simulate DIR --style B6 --ratio 16:9 --script STORY.txt
 ```
 
-依赖 Node、带 libx264 的 FFmpeg、ffprobe、Python 3.12、可用的 WebGPU 适配器和[固定库版本](../assets/b6/studio/requirements.txt)。本地自动检测 ~/.local/share/directing-stickman-videos/b6/venv，或指定 B6_PYTHON。其他机器用独立虚拟环境安装依赖后先跑 doctor，再做抽帧。已在 Apple Silicon Metal 测试。Windows x64 和 Linux x64 的库已编译，仍需目标机验证。缺库、权限或显卡时说明具体情况，保持原工程，禁止静默降级或把旧片当新片。不要在项目包内改引擎、替换清单或写产物。
+依赖 Node、带 libx264 的 FFmpeg、ffprobe、Python 3.12、可用的 WebGPU 适配器和[固定库版本](../assets/b6/studio/requirements.txt)。本地自动检测 ~/.local/share/directing-stickman-videos/b6/venv，或指定 B6_PYTHON。首次制作由代理运行[按需安装](b-setup.md) `node scripts/autopilot.mjs setup --style B6 --install`，通过 doctor 再做抽帧。已在 Apple Silicon Metal 测试。Windows x64 和 Linux x64 的库已编译，仍需目标机验证。缺库、权限或显卡时说明具体情况，保持原工程，禁止静默降级或把旧片当新片。不要在项目包内改引擎、替换清单或写产物。
 
 ## 先用内置工具排镜
 
@@ -133,6 +133,8 @@ python -IB scripts/b6_author/kit.py example race DEMO_TALL --ratio 9:16 --previe
 ```
 
 ## 预览与验收
+
+只看开头可运行 `node scripts/autopilot.mjs preview PROJECT --seconds 1`。时长至少一帧，按 30 fps 就近取整。短于全片时单独写入 `preview-short.mp4` 和 `preview-short.json`，不能用于审片或批准。省略时长或达到全长时仍生成完整的 `preview.mp4` 和 `preview.json`。预览和正式渲染会在标准错误流显示帧数进度，标准输出保留 JSON。
 
 按 workflow 顺序跑 preflight、probe --times、preview。时间用逗号分隔，包含每个接触点和切点前后、运镜极值。preflight 校验逐帧参数和音频范围，不判断画面。probe 看静帧，preview 为短边 540 的带声预览。重做前归档旧版本和证据。
 
